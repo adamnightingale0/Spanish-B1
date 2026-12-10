@@ -90,8 +90,11 @@ describe('irregular indefinido flashcards', async () => {
     const q = buildCardQueue(indefCards, [], 'study');
     expect(q.length).toBeGreaterThan(5);
     for (let i = 1; i < q.length; i++) if (new Set(q.map((c) => c.verb)).size > 1) expect(q[i].verb === q[i - 1].verb && q.some((c, j) => j > i && c.verb !== q[i].verb)).toBe(false);
-    const all = interleave(indefCards.filter((c) => c.verb === 'tener' || c.verb === 'hacer' || c.verb === 'decir'));
-    for (let i = 1; i < all.length; i++) expect(all[i].verb).not.toBe(all[i - 1].verb);
+    for (let run = 0; run < 300; run++) {
+      const verbs = ['tener', 'hacer', 'decir', 'pedir', 'buscar', 'ser'].slice(0, 2 + (run % 5));
+      const all = interleave(indefCards.filter((c) => verbs.includes(c.verb)));
+      for (let i = 1; i < all.length; i++) expect(all[i].verb).not.toBe(all[i - 1].verb);
+    }
   });
   it('a card you get wrong comes back much sooner than one you always get right', () => {
     const t0 = Date.now() - 30 * 24 * H;
