@@ -46,10 +46,12 @@ ok((await page.locator('.feedback .verdict').innerText()).includes('8/12'), 'sel
 
 // ---- Full written mock ----
 await page.goto(url + '#/mock');
+await page.waitForSelector('button:has-text("Empezar el simulacro")');
+ok((await page.locator('.screen').innerText()).includes('Simulacro 1 de 3'), 'a fresh profile gets mock set 1');
 await page.click('button:has-text("Empezar el simulacro")');
-// Reading: perfect answers (fresh profile → tasks 01 of each format)
+// Reading: perfect answers (fresh profile → mock set 1, texts held back from practice)
 await page.click('button:has-text("Empezar la prueba")');
-const mcq = json('reading/read-mcq-01.json'), match = json('reading/read-match-01.json'), ins = json('reading/read-insert-01.json');
+const mcq = json('reading/mock1-read-mcq.json'), match = json('reading/mock1-read-match.json'), ins = json('reading/mock1-read-insert.json');
 await page.click('.tabs >> nth=1 >> button >> nth=1'); // Preguntas
 for (let i = 0; i < 7; i++) await page.locator('.q-card').nth(i).locator('.opt').nth(mcq.questions[i].answer).click();
 await page.click('button:has-text("Siguiente tarea")');
@@ -62,7 +64,7 @@ await page.click('button:has-text("Entregar")');
 // Listening: perfect answers
 await page.waitForSelector('text=Comprensión auditiva');
 await page.click('button:has-text("Empezar la prueba")');
-const L = ['listening/listen-reply-01.json', 'listening/listen-speakers-01.json', 'listening/listen-interview-01.json'].map(json);
+const L = ['listening/mock1-listen-reply.json', 'listening/mock1-listen-speakers.json', 'listening/mock1-listen-interview.json'].map(json);
 for (let t = 0; t < 3; t++) {
   if (t === 0) await page.click('button:has-text("Empezar")');
   await page.waitForSelector('button:has-text("Empezar ya el audio")', { timeout: 15000 });

@@ -47,6 +47,7 @@ HELPERS = dict(g=g, c=c, t=t, e=e, o=o, m=m, cz=cz)
 def pack_path(unit):
     if unit == 'focus': return os.path.join(ROOT, 'content', 'focus', 'past-tenses.json'), 'pt'
     if unit == 'tenses': return os.path.join(ROOT, 'content', 'tenses', 'practice.json'), 'tn'
+    if unit == 'ortografia': return os.path.join(ROOT, 'content', 'ortografia', 'ortografia.json'), 'or'
     if unit == 0: return os.path.join(ROOT, 'content', 'units', 'programa.json'), 'prog'
     return os.path.join(ROOT, 'content', 'units', f'u{unit:02d}.json'), f'u{unit:02d}'
 

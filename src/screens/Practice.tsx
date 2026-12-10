@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks';
 import { useApp, navigate } from '../state';
-import { allItems, focus, units, gpById, unitLabel, TYPE_LABELS, isFocusItem } from '../lib/content';
-import { buildDrill, buildWeakSpots, masteryBySubPoint, weakPoints } from '../lib/session';
+import { allItems, focus, units, gpById, unitLabel, TYPE_LABELS, isFocusItem, ortografiaItems, ortografiaPoints } from '../lib/content';
+import { buildDrill, buildWeakSpots, masteryByPoint, masteryBySubPoint, weakPoints } from '../lib/session';
 import { Header, MasteryBar } from '../components/common';
 import type { DrillItem } from '../lib/schema';
 
@@ -13,6 +13,7 @@ export function Practice() {
   const [type, setType] = useState('all');
   const [count, setCount] = useState(20);
   const sub = masteryBySubPoint(attempts);
+  const byPoint = masteryByPoint(attempts);
   const weak = weakPoints(attempts);
 
   const start = (title: string, items: DrillItem[], n = count) => app.startSession({ title, items: buildDrill(items, attempts, n) }, 'practice');
@@ -76,6 +77,24 @@ export function Practice() {
             Todo mezclado
           </button>
         </div>
+      </div>
+
+      <h2>✏️ Ortografía</h2>
+      <div class="card">
+        <p class="small muted">Tildes, mayúsculas, puntuación y letras, punto por punto de cada unidad. Cuentan en la expresión escrita, así que aquí las tildes siempre se corrigen.</p>
+        {ortografiaPoints.map((g) => (
+          <div class="row" style={{ padding: '6px 0' }}>
+            <div class="grow">
+              <MasteryBar m={byPoint.get(g.id)} label={`U${g.unit} · ${g.title.replace('Ortografía: ', '')}`} />
+            </div>
+            <button class="btn-small" onClick={() => start(g.title, ortografiaItems.filter((i) => i.grammarPoint === g.id))}>
+              ▶
+            </button>
+          </div>
+        ))}
+        <button class="btn-block" style={{ marginTop: 10 }} onClick={() => start('Ortografía: todo', ortografiaItems)}>
+          Todo mezclado ({ortografiaItems.length})
+        </button>
       </div>
 
       <h2>Drill a medida</h2>

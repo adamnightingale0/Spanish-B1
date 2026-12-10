@@ -1,0 +1,1265 @@
+{
+ "id": "ortografia",
+ "title": "Ortografía",
+ "items": [
+  {
+   "id": "or-f-001",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 1,
+   "feedback": "Days of the week and languages are lower case in Spanish.",
+   "contrast": "Monday, German → el lunes, el alemán",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "El Lunes empiezo las clases de Alemán.",
+    "El lunes empiezo las clases de alemán.",
+    "El lunes empiezo las clases de Alemán."
+   ],
+   "answers": [
+    "El lunes empiezo las clases de alemán."
+   ]
+  },
+  {
+   "id": "or-f-002",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 1,
+   "feedback": "Months are lower case.",
+   "contrast": "en marzo, en agosto",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Nací el 12 de Octubre de 1995.",
+    "Nací el 12 de octubre de 1995.",
+    "Nací el 12 De Octubre de 1995."
+   ],
+   "answers": [
+    "Nací el 12 de octubre de 1995."
+   ]
+  },
+  {
+   "id": "or-f-003",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 1,
+   "feedback": "Nationalities and languages are lower case.",
+   "contrast": "un chico francés, el español",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Mi compañera de piso es Italiana y habla Inglés.",
+    "Mi Compañera de piso es italiana y habla inglés.",
+    "Mi compañera de piso es italiana y habla inglés."
+   ],
+   "answers": [
+    "Mi compañera de piso es italiana y habla inglés."
+   ]
+  },
+  {
+   "id": "or-f-004",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 1,
+   "feedback": "Seasons are lower case; place names take a capital.",
+   "contrast": "en invierno, en Granada",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "En verano vamos siempre a Cádiz.",
+    "En Verano vamos siempre a cádiz.",
+    "En verano vamos siempre a cádiz."
+   ],
+   "answers": [
+    "En verano vamos siempre a Cádiz."
+   ]
+  },
+  {
+   "id": "or-f-005",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 2,
+   "feedback": "In titles of books and films, only the first word (and names) take a capital.",
+   "contrast": "«El laberinto del fauno»",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "He leído «Cien Años De Soledad».",
+    "He leído «Cien años de soledad».",
+    "He leído «cien años de soledad»."
+   ],
+   "answers": [
+    "He leído «Cien años de soledad»."
+   ]
+  },
+  {
+   "id": "or-f-006",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 1,
+   "feedback": "Nationalities are lower case, also as nouns; the first word of a sentence takes a capital.",
+   "contrast": "los ingleses, las italianas",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Los Españoles suelen cenar muy tarde.",
+    "Los españoles suelen cenar muy tarde.",
+    "los españoles suelen cenar muy tarde."
+   ],
+   "answers": [
+    "Los españoles suelen cenar muy tarde."
+   ]
+  },
+  {
+   "id": "or-f-007",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 2,
+   "feedback": "Titles and jobs (rey, presidente, ministra) are lower case; cities take a capital.",
+   "contrast": "la presidenta del Gobierno",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "El Rey visitó Sevilla el Martes.",
+    "El rey visitó Sevilla el martes.",
+    "El rey visitó sevilla el martes."
+   ],
+   "answers": [
+    "El rey visitó Sevilla el martes."
+   ]
+  },
+  {
+   "id": "or-f-008",
+   "type": "choice",
+   "grammarPoint": "orto-mayusculas",
+   "difficulty": 2,
+   "feedback": "Institutions take capitals; the word calle (avenida, plaza) is lower case, the street name is not.",
+   "contrast": "la plaza Nueva, el Ministerio de Sanidad",
+   "unit": 1,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Trabajo en la Universidad de Sevilla, en la calle San Fernando.",
+    "Trabajo en la universidad de Sevilla, en la Calle San Fernando.",
+    "Trabajo en la Universidad de sevilla, en la calle san Fernando."
+   ],
+   "answers": [
+    "Trabajo en la Universidad de Sevilla, en la calle San Fernando."
+   ]
+  },
+  {
+   "id": "or-f-009",
+   "type": "choice",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 1,
+   "feedback": "An either/or question is one question: ¿ at the start, ? at the end, no comma before o.",
+   "contrast": "¿Té o café?",
+   "unit": 2,
+   "prompt": "Elige la pregunta bien escrita.",
+   "options": [
+    "¿Vienes al cine, o te quedas en casa?",
+    "¿Vienes al cine o te quedas en casa?",
+    "Vienes al cine o te quedas en casa?"
+   ],
+   "answers": [
+    "¿Vienes al cine o te quedas en casa?"
+   ]
+  },
+  {
+   "id": "or-f-010",
+   "type": "choice",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 1,
+   "feedback": "One ¿ and one ? around the whole question; the opening ¿ is never left out.",
+   "contrast": "¿Vamos en coche o en tren?",
+   "unit": 2,
+   "prompt": "Elige la pregunta bien escrita.",
+   "options": [
+    "¿Lo quieres con leche o sin leche?",
+    "¿Lo quieres con leche? o ¿sin leche?",
+    "Lo quieres con leche o sin leche?"
+   ],
+   "answers": [
+    "¿Lo quieres con leche o sin leche?"
+   ]
+  },
+  {
+   "id": "or-f-011",
+   "type": "gap",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 1,
+   "feedback": "o becomes u before a word starting with o- or ho-: siete u ocho.",
+   "contrast": "mujeres u hombres",
+   "unit": 2,
+   "prompt": "Llegaremos dentro de siete ___ ocho días.",
+   "answers": [
+    "u"
+   ]
+  },
+  {
+   "id": "or-f-012",
+   "type": "gap",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 1,
+   "feedback": "o becomes u before o-: uno u otro.",
+   "contrast": "ayer u hoy",
+   "unit": 2,
+   "prompt": "¿Te quedas con uno ___ otro?",
+   "answers": [
+    "u"
+   ]
+  },
+  {
+   "id": "or-f-013",
+   "type": "gap",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 2,
+   "feedback": "y becomes e before a word starting with i- or hi-: padres e hijos.",
+   "contrast": "Francia e Italia (but agua y hielo)",
+   "unit": 2,
+   "prompt": "En la reunión estaban todos: padres ___ hijos.",
+   "answers": [
+    "e"
+   ]
+  },
+  {
+   "id": "or-f-014",
+   "type": "choice",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 2,
+   "feedback": "o between numbers no longer takes an accent; u is only for words starting with o-.",
+   "contrast": "10 o 12 personas",
+   "unit": 2,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Tardaré 2 ó 3 días en contestarte.",
+    "Tardaré 2 o 3 días en contestarte.",
+    "Tardaré 2 u 3 días en contestarte."
+   ],
+   "answers": [
+    "Tardaré 2 o 3 días en contestarte."
+   ]
+  },
+  {
+   "id": "or-f-015",
+   "type": "choice",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 2,
+   "feedback": "Huelva starts with hue-, not with an o sound, so o stays o; o never takes an accent.",
+   "contrast": "¿Sevilla u Oviedo?",
+   "unit": 2,
+   "prompt": "Elige la pregunta bien escrita.",
+   "options": [
+    "¿Eres de Sevilla o de Huelva?",
+    "¿Eres de Sevilla u de Huelva?",
+    "¿Eres de Sevilla ó de Huelva?"
+   ],
+   "answers": [
+    "¿Eres de Sevilla o de Huelva?"
+   ]
+  },
+  {
+   "id": "or-f-016",
+   "type": "error",
+   "grammarPoint": "orto-disyuntivas",
+   "difficulty": 2,
+   "feedback": "The conjunction o has no accent.",
+   "contrast": "¿Playa o montaña?",
+   "unit": 2,
+   "prompt": "¿Prefieres ir a la playa ó a la montaña?",
+   "errorIndex": 5,
+   "answers": [
+    "o"
+   ]
+  },
+  {
+   "id": "or-f-017",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "Stress on the second-to-last syllable (llana) ending in -l, not a vowel, -n or -s → accent: ár-bol.",
+   "contrast": "fácil, lápiz",
+   "unit": 3,
+   "prompt": "Hay un ___ (arbol) enorme en el patio.",
+   "answers": [
+    "árbol"
+   ]
+  },
+  {
+   "id": "or-f-018",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "Llana ending in -l → accent: fá-cil.",
+   "contrast": "difícil, útil",
+   "unit": 3,
+   "prompt": "Este ejercicio es muy ___ (facil).",
+   "answers": [
+    "fácil"
+   ]
+  },
+  {
+   "id": "or-f-019",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "Stress on the third-to-last syllable (esdrújula) → always an accent: mú-si-ca.",
+   "contrast": "rápido, teléfono",
+   "unit": 3,
+   "prompt": "Me encanta la ___ (musica) clásica.",
+   "answers": [
+    "música"
+   ]
+  },
+  {
+   "id": "or-f-020",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 2,
+   "feedback": "exa-men is llana ending in -n (no accent), but e-xá-me-nes is esdrújula → accent.",
+   "contrast": "joven → jóvenes",
+   "unit": 3,
+   "prompt": "Mañana tengo dos ___ (examenes).",
+   "answers": [
+    "exámenes"
+   ]
+  },
+  {
+   "id": "or-f-021",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 2,
+   "feedback": "jó-ve-nes is esdrújula → accent (joven has none).",
+   "contrast": "examen → exámenes",
+   "unit": 3,
+   "prompt": "Los ___ (jovenes) de mi barrio juegan al fútbol en la plaza.",
+   "answers": [
+    "jóvenes"
+   ]
+  },
+  {
+   "id": "or-f-022",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 2,
+   "feedback": "can-ción is aguda ending in -n (accent), but can-cio-nes is llana ending in -s → no accent.",
+   "contrast": "avión → aviones",
+   "unit": 3,
+   "prompt": "En la fiesta pusieron ___ (canciónes) de los años ochenta.",
+   "answers": [
+    "canciones"
+   ]
+  },
+  {
+   "id": "or-f-023",
+   "type": "gap",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "Pa-rís is aguda (stress on the last syllable) ending in -s → accent.",
+   "contrast": "inglés, autobús",
+   "unit": 3,
+   "prompt": "Mi hermano vive en ___ (Paris) desde hace dos años.",
+   "answers": [
+    "París"
+   ]
+  },
+  {
+   "id": "or-f-024",
+   "type": "choice",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "e-xa-men: llana ending in -n → no accent.",
+   "contrast": "joven, imagen",
+   "unit": 3,
+   "prompt": "¿Qué palabra está bien escrita?",
+   "options": [
+    "exámen",
+    "examen",
+    "éxamen"
+   ],
+   "answers": [
+    "examen"
+   ]
+  },
+  {
+   "id": "or-f-025",
+   "type": "choice",
+   "grammarPoint": "orto-silaba-tonica",
+   "difficulty": 1,
+   "feedback": "re-loj: aguda ending in -j (not a vowel, -n or -s) → no accent.",
+   "contrast": "pared, feliz",
+   "unit": 3,
+   "prompt": "¿Qué palabra está bien escrita?",
+   "options": [
+    "relój",
+    "reloj",
+    "réloj"
+   ],
+   "answers": [
+    "reloj"
+   ]
+  },
+  {
+   "id": "or-f-026",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 1,
+   "feedback": "Never put a comma between the subject and its verb, even when the subject is long.",
+   "contrast": "Mis amigos de la universidad vienen mañana.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Los vecinos del tercero, han vuelto de vacaciones.",
+    "Los vecinos del tercero han vuelto de vacaciones."
+   ],
+   "answers": [
+    "Los vecinos del tercero han vuelto de vacaciones."
+   ]
+  },
+  {
+   "id": "or-f-027",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 1,
+   "feedback": "Comma before pero (and aunque), not after it.",
+   "contrast": "Es caro, aunque merece la pena.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Quería ir a la fiesta pero, estaba muy cansado.",
+    "Quería ir a la fiesta, pero estaba muy cansado.",
+    "Quería ir a la fiesta, pero, estaba muy cansado."
+   ],
+   "answers": [
+    "Quería ir a la fiesta, pero estaba muy cansado."
+   ]
+  },
+  {
+   "id": "or-f-028",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 1,
+   "feedback": "A comma follows connectors such as sin embargo, además or por lo tanto at the start of a sentence.",
+   "contrast": "Además, es muy barato.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Sin embargo no llegó a tiempo.",
+    "Sin embargo, no llegó a tiempo.",
+    "Sin embargo no, llegó a tiempo."
+   ],
+   "answers": [
+    "Sin embargo, no llegó a tiempo."
+   ]
+  },
+  {
+   "id": "or-f-029",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 1,
+   "feedback": "Commas separate items in a list, but no comma before the final y.",
+   "contrast": "rojo, verde y azul",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Compré pan, leche, y huevos.",
+    "Compré pan, leche y huevos.",
+    "Compré pan leche y huevos."
+   ],
+   "answers": [
+    "Compré pan, leche y huevos."
+   ]
+  },
+  {
+   "id": "or-f-030",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 2,
+   "feedback": "The name of the person you speak to goes between commas.",
+   "contrast": "Hola, Ana. / Mira, Juan, esto es lo que pasa.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Gracias Pedro por tu ayuda.",
+    "Gracias, Pedro, por tu ayuda.",
+    "Gracias, Pedro por tu ayuda."
+   ],
+   "answers": [
+    "Gracias, Pedro, por tu ayuda."
+   ]
+  },
+  {
+   "id": "or-f-031",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 1,
+   "feedback": "The name of the person you call is followed by a comma.",
+   "contrast": "Chicos, a cenar.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Ana ven aquí un momento.",
+    "Ana, ven aquí un momento.",
+    "Ana, ven, aquí un momento."
+   ],
+   "answers": [
+    "Ana, ven aquí un momento."
+   ]
+  },
+  {
+   "id": "or-f-032",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 2,
+   "feedback": "Extra information goes between two commas: open one, close the other.",
+   "contrast": "Sevilla, que es mi ciudad, es preciosa.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Mi hermana, que vive en Londres, viene en Navidad.",
+    "Mi hermana que vive en Londres, viene en Navidad.",
+    "Mi hermana, que vive en Londres viene en Navidad."
+   ],
+   "answers": [
+    "Mi hermana, que vive en Londres, viene en Navidad."
+   ]
+  },
+  {
+   "id": "or-f-033",
+   "type": "choice",
+   "grammarPoint": "orto-coma",
+   "difficulty": 2,
+   "feedback": "When a time clause comes first, a comma can separate it from the main clause.",
+   "contrast": "Si llueve, nos quedamos.",
+   "unit": 4,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Cuando llegué a casa, me duché.",
+    "Cuando llegué a casa me, duché.",
+    "Cuando, llegué a casa me duché."
+   ],
+   "answers": [
+    "Cuando llegué a casa, me duché."
+   ]
+  },
+  {
+   "id": "or-f-034",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "tu = your (no accent); tú = you.",
+   "contrast": "Tú eres muy simpático.",
+   "unit": 5,
+   "prompt": "___ (Tu / Tú) hermano es muy simpático.",
+   "answers": [
+    "Tu"
+   ]
+  },
+  {
+   "id": "or-f-035",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "mí = me after a preposition; mi = my.",
+   "contrast": "mi regalo",
+   "unit": 5,
+   "prompt": "Este regalo es para ___ (mi / mí).",
+   "answers": [
+    "mí"
+   ]
+  },
+  {
+   "id": "or-f-036",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "sé = I know; se = pronoun.",
+   "contrast": "Se llama Ana.",
+   "unit": 5,
+   "prompt": "No ___ (se / sé) dónde he dejado las llaves.",
+   "answers": [
+    "sé"
+   ]
+  },
+  {
+   "id": "or-f-037",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "té = tea; te = you (pronoun).",
+   "contrast": "Te quiero.",
+   "unit": 5,
+   "prompt": "¿Quieres un ___ (te / té) con limón?",
+   "answers": [
+    "té"
+   ]
+  },
+  {
+   "id": "or-f-038",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 2,
+   "feedback": "sí = yes; si = if.",
+   "contrast": "Si quieres, vamos.",
+   "unit": 5,
+   "prompt": "Le pregunté si venía a la fiesta y me dijo que ___ (si / sí).",
+   "answers": [
+    "sí"
+   ]
+  },
+  {
+   "id": "or-f-039",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 2,
+   "feedback": "dé = give (subjunctive of dar); de = of / from.",
+   "contrast": "la casa de Ana",
+   "unit": 5,
+   "prompt": "Quiero que me ___ (de / dé) una respuesta hoy.",
+   "answers": [
+    "dé"
+   ]
+  },
+  {
+   "id": "or-f-040",
+   "type": "gap",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "él = he; el = the.",
+   "contrast": "El problema es serio.",
+   "unit": 5,
+   "prompt": "___ (El / Él) no sabe nada del problema.",
+   "answers": [
+    "Él"
+   ]
+  },
+  {
+   "id": "or-f-041",
+   "type": "choice",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 1,
+   "feedback": "más = more (with an accent).",
+   "contrast": "más o menos",
+   "unit": 5,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Necesito mas tiempo para terminar.",
+    "Necesito más tiempo para terminar."
+   ],
+   "answers": [
+    "Necesito más tiempo para terminar."
+   ]
+  },
+  {
+   "id": "or-f-042",
+   "type": "error",
+   "grammarPoint": "orto-tilde-diacritica",
+   "difficulty": 2,
+   "feedback": "ti never takes an accent: there is no other ti to tell it apart from.",
+   "contrast": "para mí, para ti",
+   "unit": 5,
+   "prompt": "Este libro es para tí.",
+   "errorIndex": 4,
+   "answers": [
+    "ti"
+   ]
+  },
+  {
+   "id": "or-f-043",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "c → qu before e to keep the /k/ sound: busqué.",
+   "contrast": "sacar → saqué",
+   "unit": 6,
+   "prompt": "Ayer ___ (buscar, yo) piso todo el día.",
+   "answers": [
+    "busqué"
+   ]
+  },
+  {
+   "id": "or-f-044",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "z → c before e: empecé.",
+   "contrast": "organizar → organicé",
+   "unit": 6,
+   "prompt": "La semana pasada ___ (empezar, yo) un curso de cocina.",
+   "answers": [
+    "empecé"
+   ]
+  },
+  {
+   "id": "or-f-045",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "g → gu before e to keep the hard g: llegué.",
+   "contrast": "pagar → pagué",
+   "unit": 6,
+   "prompt": "Anoche ___ (llegar, yo) muy tarde a casa.",
+   "answers": [
+    "llegué"
+   ]
+  },
+  {
+   "id": "or-f-046",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "z → c before e: lápiz → lápices.",
+   "contrast": "luz → luces, vez → veces",
+   "unit": 6,
+   "prompt": "Tengo tres ___ (lápiz, plural) en la mochila.",
+   "answers": [
+    "lápices"
+   ]
+  },
+  {
+   "id": "or-f-047",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 2,
+   "feedback": "gü: the u is pronounced before e, so it needs a diaeresis.",
+   "contrast": "pingüino, bilingüe",
+   "unit": 6,
+   "prompt": "Me da mucha ver___enza hablar en público.",
+   "answers": [
+    "gü"
+   ]
+  },
+  {
+   "id": "or-f-048",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 2,
+   "feedback": "c → qu before e: practiquéis.",
+   "contrast": "tocar → toquéis",
+   "unit": 6,
+   "prompt": "Es importante que ___ (practicar, vosotros) todos los días.",
+   "answers": [
+    "practiquéis"
+   ]
+  },
+  {
+   "id": "or-f-049",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "g → gu before e: pagué.",
+   "contrast": "jugar → jugué",
+   "unit": 6,
+   "prompt": "El mes pasado ___ (pagar, yo) el alquiler con retraso.",
+   "answers": [
+    "pagué"
+   ]
+  },
+  {
+   "id": "or-f-050",
+   "type": "gap",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 1,
+   "feedback": "z → c before e: pez → peces.",
+   "contrast": "voz → voces",
+   "unit": 6,
+   "prompt": "En la playa vimos dos ___ (pez, plural) enormes.",
+   "answers": [
+    "peces"
+   ]
+  },
+  {
+   "id": "or-f-051",
+   "type": "choice",
+   "grammarPoint": "orto-mismo-sonido",
+   "difficulty": 2,
+   "feedback": "averiguar: the u keeps sounding before e, so it takes a diaeresis: averigües.",
+   "contrast": "averigüé",
+   "unit": 6,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Quiero que lo averigües.",
+    "Quiero que lo averigues.",
+    "Quiero que lo averiges."
+   ],
+   "answers": [
+    "Quiero que lo averigües."
+   ]
+  },
+  {
+   "id": "or-f-052",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 1,
+   "feedback": "In Spanish, a letter greeting ends with a colon (not a comma, as in English), and the text starts with a capital.",
+   "contrast": "Hola, Juan:",
+   "unit": 7,
+   "prompt": "Elige el comienzo correcto de un correo a una amiga.",
+   "options": [
+    "Querida Ana, ¿qué tal estás?",
+    "Querida Ana: ¿Qué tal estás?",
+    "Querida Ana; ¿qué tal estás?"
+   ],
+   "answers": [
+    "Querida Ana: ¿Qué tal estás?"
+   ]
+  },
+  {
+   "id": "or-f-053",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 1,
+   "feedback": "Formal greeting + colon; the letter then starts with a capital.",
+   "contrast": "Estimada señora:",
+   "unit": 7,
+   "prompt": "Elige el comienzo correcto de una carta formal.",
+   "options": [
+    "Estimado señor García: Le escribo para…",
+    "Estimado señor García, le escribo para…",
+    "Estimado señor García. le escribo para…"
+   ],
+   "answers": [
+    "Estimado señor García: Le escribo para…"
+   ]
+  },
+  {
+   "id": "or-f-054",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 1,
+   "feedback": "A colon introduces someone's exact words, and the quotation starts with a capital.",
+   "contrast": "Pensé: «Ya es tarde».",
+   "unit": 7,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Mi madre me dijo: «No llegues tarde».",
+    "Mi madre me dijo, «No llegues tarde».",
+    "Mi madre me dijo: «no llegues tarde»."
+   ],
+   "answers": [
+    "Mi madre me dijo: «No llegues tarde»."
+   ]
+  },
+  {
+   "id": "or-f-055",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 1,
+   "feedback": "A colon introduces a list that has been announced (tres cosas: …).",
+   "contrast": "Hay dos opciones: quedarse o irse.",
+   "unit": 7,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Para el viaje necesitas tres cosas: pasaporte, dinero y paciencia.",
+    "Para el viaje necesitas tres cosas, pasaporte, dinero y paciencia.",
+    "Para el viaje necesitas: tres cosas pasaporte, dinero y paciencia."
+   ],
+   "answers": [
+    "Para el viaje necesitas tres cosas: pasaporte, dinero y paciencia."
+   ]
+  },
+  {
+   "id": "or-f-056",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 2,
+   "feedback": "No colon between a verb and its object: the list follows the verb directly.",
+   "contrast": "Compré pan, leche y huevos.",
+   "unit": 7,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Necesito: pan, leche y huevos.",
+    "Necesito pan, leche y huevos."
+   ],
+   "answers": [
+    "Necesito pan, leche y huevos."
+   ]
+  },
+  {
+   "id": "or-f-057",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 2,
+   "feedback": "After a colon inside a sentence, carry on in lower case (capitals only after a greeting or before a quotation).",
+   "contrast": "Lo tengo claro: me quedo.",
+   "unit": 7,
+   "prompt": "Elige la frase bien escrita.",
+   "options": [
+    "Te lo diré claramente: no puedo prestarte el dinero.",
+    "Te lo diré claramente: No puedo prestarte el dinero."
+   ],
+   "answers": [
+    "Te lo diré claramente: no puedo prestarte el dinero."
+   ]
+  },
+  {
+   "id": "or-f-058",
+   "type": "choice",
+   "grammarPoint": "orto-dos-puntos",
+   "difficulty": 2,
+   "feedback": "Comma before the name you greet, colon after the greeting, capital to start the text.",
+   "contrast": "Querido Pablo:",
+   "unit": 7,
+   "prompt": "Elige el comienzo correcto de un correo informal.",
+   "options": [
+    "Hola, Juan: Te escribo porque…",
+    "Hola Juan, te escribo porque…",
+    "Hola Juan; Te escribo porque…"
+   ],
+   "answers": [
+    "Hola, Juan: Te escribo porque…"
+   ]
+  },
+  {
+   "id": "or-f-059",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 1,
+   "feedback": "Indirect question (No sé…) → dónde with an accent.",
+   "contrast": "Vivo donde vivía mi abuela.",
+   "unit": 9,
+   "prompt": "No sé ___ (donde / dónde) he dejado el móvil.",
+   "answers": [
+    "dónde"
+   ]
+  },
+  {
+   "id": "or-f-060",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 1,
+   "feedback": "cuando links two clauses here (it isn't a question) → no accent.",
+   "contrast": "¿Cuándo sales?",
+   "unit": 9,
+   "prompt": "Te llamo ___ (cuando / cuándo) salga del trabajo.",
+   "answers": [
+    "cuando"
+   ]
+  },
+  {
+   "id": "or-f-061",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 1,
+   "feedback": "Direct question → cómo with an accent.",
+   "contrast": "Hazlo como quieras.",
+   "unit": 9,
+   "prompt": "¿___ (Como / Cómo) se dice «window» en español?",
+   "answers": [
+    "Cómo"
+   ]
+  },
+  {
+   "id": "or-f-062",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 1,
+   "feedback": "que joining two clauses → no accent.",
+   "contrast": "¿Qué crees?",
+   "unit": 9,
+   "prompt": "Creo ___ (que / qué) va a llover.",
+   "answers": [
+    "que"
+   ]
+  },
+  {
+   "id": "or-f-063",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 1,
+   "feedback": "Exclamations take an accent: ¡Qué…!",
+   "contrast": "¡Cuánta gente!",
+   "unit": 9,
+   "prompt": "¡___ (Que / Qué) calor hace hoy!",
+   "answers": [
+    "Qué"
+   ]
+  },
+  {
+   "id": "or-f-064",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 2,
+   "feedback": "Echo question: you repeat what you were asked, starting with que (no accent); the question word keeps its accent.",
+   "contrast": "¿Que si quiero café? ¡Claro!",
+   "unit": 9,
+   "prompt": "—¿Dónde vives? —¿___ (Que / Qué) dónde vivo? En Triana.",
+   "answers": [
+    "Que"
+   ]
+  },
+  {
+   "id": "or-f-065",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 2,
+   "feedback": "Indirect question (Pregúntale…) → cuánto with an accent.",
+   "contrast": "Come cuanto quieras.",
+   "unit": 9,
+   "prompt": "Pregúntale ___ (cuanto / cuánto) cuesta la entrada.",
+   "answers": [
+    "cuánto"
+   ]
+  },
+  {
+   "id": "or-f-066",
+   "type": "gap",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 2,
+   "feedback": "como = the way / as (not a question) → no accent.",
+   "contrast": "No sé cómo hacerlo.",
+   "unit": 9,
+   "prompt": "Lo he hecho ___ (como / cómo) me explicaste.",
+   "answers": [
+    "como"
+   ]
+  },
+  {
+   "id": "or-f-067",
+   "type": "error",
+   "grammarPoint": "orto-interrogativos",
+   "difficulty": 2,
+   "feedback": "Indirect question → por qué (why), two words with an accent. porque = because.",
+   "contrast": "No te llamé porque estaba ocupado.",
+   "unit": 9,
+   "prompt": "No entiendo porque no me has llamado.",
+   "errorIndex": 2,
+   "answers": [
+    "por qué"
+   ]
+  },
+  {
+   "id": "or-f-068",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 1,
+   "feedback": "Words ending in -aje are written with j: viaje, garaje, paisaje.",
+   "contrast": "mensaje, equipaje",
+   "unit": 11,
+   "prompt": "Este verano hicimos un via___e precioso a Portugal.",
+   "answers": [
+    "j"
+   ]
+  },
+  {
+   "id": "or-f-069",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 1,
+   "feedback": "Words in -jero / -jera take j: extranjero, pasajera.",
+   "contrast": "consejero",
+   "unit": 11,
+   "prompt": "Mi vecino es extran___ero, de Rumanía.",
+   "answers": [
+    "j"
+   ]
+  },
+  {
+   "id": "or-f-070",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 1,
+   "feedback": "Verbs in -ger change g → j before o and a to keep the sound: cojo, coja.",
+   "contrast": "proteger → protejo",
+   "unit": 11,
+   "prompt": "Mañana ___ (coger, yo) el tren de las ocho.",
+   "answers": [
+    "cojo"
+   ]
+  },
+  {
+   "id": "or-f-071",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 2,
+   "feedback": "elegir: e → i and g → j before o: elijo.",
+   "contrast": "corregir → corrijo",
+   "unit": 11,
+   "prompt": "Siempre ___ (elegir, yo) la misma película.",
+   "answers": [
+    "elijo"
+   ]
+  },
+  {
+   "id": "or-f-072",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 1,
+   "feedback": "Words ending in -gía are written with g: biología, energía.",
+   "contrast": "psicología, tecnología",
+   "unit": 11,
+   "prompt": "Estudio biolo___ía en la universidad.",
+   "answers": [
+    "g"
+   ]
+  },
+  {
+   "id": "or-f-073",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 1,
+   "feedback": "Words ending in -gente take g: urgente, gente, inteligente.",
+   "contrast": "agente",
+   "unit": 11,
+   "prompt": "Llámame, es ur___ente.",
+   "answers": [
+    "g"
+   ]
+  },
+  {
+   "id": "or-f-074",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 2,
+   "feedback": "traer has an irregular preterite with j: traje, trajiste, trajeron.",
+   "contrast": "decir → dije",
+   "unit": 11,
+   "prompt": "Ayer les ___ (traer, yo) un regalo a mis sobrinos.",
+   "answers": [
+    "traje"
+   ]
+  },
+  {
+   "id": "or-f-075",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 2,
+   "feedback": "Preterites with j drop the i: dijeron (not dijieron).",
+   "contrast": "condujeron, trajeron",
+   "unit": 11,
+   "prompt": "Ellos me ___ (decir) que no vendrían.",
+   "answers": [
+    "dijeron"
+   ]
+  },
+  {
+   "id": "or-f-076",
+   "type": "gap",
+   "grammarPoint": "orto-g-j",
+   "difficulty": 2,
+   "feedback": "Verbs in -ger: g → j before a: escojas.",
+   "contrast": "recoger → recojas",
+   "unit": 11,
+   "prompt": "Quiero que ___ (escoger, tú) el restaurante.",
+   "answers": [
+    "escojas"
+   ]
+  },
+  {
+   "id": "or-f-077",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "The imperfecto of -ar verbs ends in -aba: jugaba, hablaba.",
+   "contrast": "estaba, cantábamos",
+   "unit": 12,
+   "prompt": "Cuando era pequeño, juga___a en la calle con mis amigos.",
+   "answers": [
+    "b"
+   ]
+  },
+  {
+   "id": "or-f-078",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "The imperfecto of ir is with b: iba, íbamos.",
+   "contrast": "iban",
+   "unit": 12,
+   "prompt": "Los domingos í___amos a casa de mis abuelos.",
+   "answers": [
+    "b"
+   ]
+  },
+  {
+   "id": "or-f-079",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "After n, always v: invierno, enviar, convencer.",
+   "contrast": "invitar",
+   "unit": 12,
+   "prompt": "En in___ierno hace mucho frío en Burgos.",
+   "answers": [
+    "v"
+   ]
+  },
+  {
+   "id": "or-f-080",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "After n, always v: enviar.",
+   "contrast": "conversar",
+   "unit": 12,
+   "prompt": "¿Me puedes en___iar las fotos por correo?",
+   "answers": [
+    "v"
+   ]
+  },
+  {
+   "id": "or-f-081",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "After m, always b: también, cambiar, hombre.",
+   "contrast": "tambor",
+   "unit": 12,
+   "prompt": "Ha sido un año difícil para mí, tam___ién en el trabajo.",
+   "answers": [
+    "b"
+   ]
+  },
+  {
+   "id": "or-f-082",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "Verbs ending in -bir are written with b (except hervir, servir, vivir).",
+   "contrast": "recibir, subir",
+   "unit": 12,
+   "prompt": "Mañana tengo que escri___ir un correo formal.",
+   "answers": [
+    "b"
+   ]
+  },
+  {
+   "id": "or-f-083",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "Adjectives ending in -avo, -eve, -evo, -ivo… are written with v: nuevo, grave, activo.",
+   "contrast": "positiva, breve",
+   "unit": 12,
+   "prompt": "Me he comprado un móvil nue___o.",
+   "answers": [
+    "v"
+   ]
+  },
+  {
+   "id": "or-f-084",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 1,
+   "feedback": "Before another consonant, always b: problema, blanco, obvio.",
+   "contrast": "hablar, abrir",
+   "unit": 12,
+   "prompt": "No tengo ningún pro___lema con eso.",
+   "answers": [
+    "b"
+   ]
+  },
+  {
+   "id": "or-f-085",
+   "type": "gap",
+   "grammarPoint": "orto-b-v",
+   "difficulty": 2,
+   "feedback": "recibir is a -bir verb, so all its forms keep the b: recibo.",
+   "contrast": "escribo, subo",
+   "unit": 12,
+   "prompt": "En mi cumpleaños siempre reci___o muchos mensajes.",
+   "answers": [
+    "b"
+   ]
+  }
+ ]
+}

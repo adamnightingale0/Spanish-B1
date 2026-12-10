@@ -7,7 +7,7 @@ import { clozeRetryItems } from '../lib/clozeRetry';
 import { VocabReview } from './Vocab';
 import { WHY_IDS } from '../lib/why';
 import { checkAnswer, type CheckResult } from '../lib/answer';
-import { WHY_LABELS, TYPE_LABELS, gpById, unitLabel, bookRefFor } from '../lib/content';
+import { WHY_LABELS, TYPE_LABELS, gpById, unitLabel, bookRefFor, isOrtografia } from '../lib/content';
 import type { Attempt } from '../lib/db';
 import { useApp, navigate } from '../state';
 import { BookRef, Speak } from '../components/common';
@@ -89,6 +89,8 @@ export function Drill({ spec }: { spec: SessionSpec }) {
   if (phase === 'done' || !item) return <Summary history={history} spec={spec} />;
 
   const opts = { allowSubjectPronoun: item.type === 'conjugate' };
+  // Spelling items always mark accents strictly: the accent is the point being practised.
+  const accent = isOrtografia(item) ? 'strict' : settings.accent;
 
   function evaluate(given: Record<number, string>): GapResult[] {
     if (item.type === 'error') {
@@ -97,13 +99,13 @@ export function Drill({ spec }: { spec: SessionSpec }) {
       const correction = given[0] ?? '';
       const res: CheckResult =
         inErrorSpan(item, tapped)
-          ? checkAnswer(correction, item.answers, settings.accent)
+          ? checkAnswer(correction, item.answers, accent)
           : { correct: false, accentOnly: false, expected: item.answers[0] };
       return [{ n: 0, given: tapped >= 0 ? `${inErrorSpan(item, tapped) ? errorSpanText(item) : tokens[tapped]} → ${correction}` : correction, res, answers: item.answers, feedback: item.feedback }];
     }
     if (item.type === 'order') {
       const sentence = orderSel.map((i) => orderTokens[i]).join(' ');
-      return [{ n: 0, given: sentence, res: checkAnswer(sentence, item.answers, settings.accent), answers: item.answers, feedback: item.feedback }];
+      return [{ n: 0, given: sentence, res: checkAnswer(sentence, item.answers, accent), answers: item.answers, feedback: item.feedback }];
     }
     if (item.type === 'match') {
       return item.pairs.map((p, i) => ({
@@ -118,17 +120,22 @@ export function Drill({ spec }: { spec: SessionSpec }) {
       return item.gaps.map((g) => ({
         n: g.n,
         given: given[g.n] ?? '',
-        res: checkAnswer(given[g.n] ?? '', g.answers, settings.accent),
+        res: checkAnswer(given[g.n] ?? '', g.answers, accent),
         answers: g.answers,
         why: g.why,
         feedback: g.feedback
       }));
     }
+    if (item.type === 'choice') {
+      // A tapped option is right only if it is exactly the answer: options can differ only in an accent, a capital or a comma.
+      const res: CheckResult = { correct: given[0] === item.answers[0], accentOnly: false, expected: item.answers[0] };
+      return [{ n: 0, given: given[0] ?? '', res, answers: item.answers, why: item.why, feedback: item.feedback }];
+    }
     return [
       {
         n: 0,
         given: given[0] ?? '',
-        res: checkAnswer(given[0] ?? '', item.answers, settings.accent, opts),
+        res: checkAnswer(given[0] ?? '', item.answers, accent, opts),
         answers: item.answers,
         why: item.why,
         feedback: item.feedback

@@ -1,0 +1,155 @@
+{
+ "id": "mock1-listen-interview",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "listen-interview",
+ "title": "Entrevista: una bombera",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una entrevista de radio con Marta Rivas, una de las pocas mujeres bomberas de Andalucía.",
+ "script": [
+  {
+   "speaker": "Entrevistadora",
+   "line": "Buenos días, Marta. Gracias por venir al programa."
+  },
+  {
+   "speaker": "Marta",
+   "line": "Gracias a vosotros. Es la primera vez que me entrevistan en la radio, así que estoy un poco nerviosa."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Usted es una de las pocas mujeres bomberas de Andalucía. ¿Desde cuándo quería dedicarse a esto?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Desde muy pequeña. Mi abuelo era bombero en Cádiz y, cuando yo tenía seis o siete años, me llevaba al parque de bomberos los sábados. Me subía al camión y me sentía la persona más importante del mundo."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Sin embargo, primero estudió otra cosa, ¿verdad?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Sí, estudié Ciencias del Deporte, porque mis padres preferían que tuviera una carrera universitaria. Trabajé cuatro años como entrenadora en un gimnasio, pero nunca dejé de pensar en las oposiciones."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Cómo fue la preparación?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Durísima. Estuve dos años preparándome: por las mañanas estudiaba el temario y por las tardes entrenaba. La prueba física es muy exigente y es la misma para hombres y mujeres, así que tuve que ganar mucha fuerza en los brazos."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Aprobó a la primera?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "No, qué va. La primera vez suspendí la prueba de natación por dos segundos. Lloré muchísimo, pero al año siguiente me presenté otra vez y saqué una de las mejores notas."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Cómo la recibieron sus compañeros?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Muy bien, la verdad. Al principio algunos me trataban con demasiado cuidado, como si me fuera a romper. Eso me molestaba más que cualquier comentario. Pero en cuanto vieron que hacía el mismo trabajo que ellos, se acabó."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Mucha gente piensa que su trabajo consiste sobre todo en apagar incendios."
+  },
+  {
+   "speaker": "Marta",
+   "line": "Es lo que más se ve, pero en realidad pasamos mucho más tiempo en accidentes de tráfico, rescates o ayudando a personas mayores que se han caído en casa. Y también vamos a los colegios a enseñar a los niños qué hacer en caso de incendio."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Ha pasado miedo alguna vez?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Claro. El peor día fue durante un incendio en un edificio de pisos. Había mucho humo y no encontrábamos a una señora que vivía sola. Al final la encontramos en el baño, asustada pero bien. Esa noche no pude dormir."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Por último, ¿qué les diría a las chicas que quieren ser bomberas?"
+  },
+  {
+   "speaker": "Marta",
+   "line": "Que no escuchen a quien les diga que no es un trabajo para ellas. Que entrenen mucho, que estudien y que no se rindan si suspenden la primera vez. A mí me pasó y aquí estoy."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué empezó Marta a interesarse por este trabajo?",
+   "options": [
+    "Porque sus padres eran bomberos.",
+    "Porque su abuelo la llevaba al parque de bomberos.",
+    "Porque vio un incendio cerca de su casa."
+   ],
+   "answer": 1,
+   "evidence": "Mi abuelo era bombero en Cádiz"
+  },
+  {
+   "q": "Antes de ser bombera, Marta…",
+   "options": [
+    "trabajó en el parque de bomberos de Cádiz.",
+    "fue profesora de natación.",
+    "trabajó como entrenadora."
+   ],
+   "answer": 2,
+   "evidence": "Trabajé cuatro años como entrenadora en un gimnasio"
+  },
+  {
+   "q": "Sobre la prueba física, Marta dice que…",
+   "options": [
+    "es igual para todos los candidatos.",
+    "es más fácil para las mujeres.",
+    "solo consiste en nadar."
+   ],
+   "answer": 0,
+   "evidence": "es la misma para hombres y mujeres"
+  },
+  {
+   "q": "La primera vez que se presentó a las oposiciones…",
+   "options": [
+    "no se presentó a la prueba de natación.",
+    "suspendió por muy poco.",
+    "sacó una de las mejores notas."
+   ],
+   "answer": 1,
+   "evidence": "suspendí la prueba de natación por dos segundos"
+  },
+  {
+   "q": "Al principio, lo que más le molestaba de algunos compañeros era que…",
+   "options": [
+    "hacían comentarios sobre su físico.",
+    "no le hablaban.",
+    "la protegían demasiado."
+   ],
+   "answer": 2,
+   "evidence": "algunos me trataban con demasiado cuidado"
+  },
+  {
+   "q": "Según Marta, los bomberos dedican más tiempo a…",
+   "options": [
+    "otras emergencias y servicios.",
+    "apagar incendios.",
+    "dar clases en los colegios."
+   ],
+   "answer": 0,
+   "evidence": "en realidad pasamos mucho más tiempo en accidentes de tráfico, rescates"
+  },
+  {
+   "q": "Su consejo a las chicas que quieren ser bomberas es…",
+   "options": [
+    "que estudien primero Ciencias del Deporte.",
+    "que sigan intentándolo aunque fallen.",
+    "que elijan una profesión más segura."
+   ],
+   "answer": 1,
+   "evidence": "que no se rindan si suspenden la primera vez"
+  }
+ ]
+}

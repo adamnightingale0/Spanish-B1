@@ -1,0 +1,90 @@
+{
+ "id": "mock1-read-mcq",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "read-mcq",
+ "topic": "consumo",
+ "title": "Segunda mano: comprar usado ya no da vergüenza",
+ "text": [
+  "Hace no tanto tiempo, llevar ropa usada era algo que muchos preferían esconder. Si alguien te preguntaba dónde habías comprado tu abrigo, era mejor no decir que venía de un mercadillo. Hoy la situación ha cambiado por completo. Según un estudio de una conocida plataforma de compraventa, seis de cada diez españoles han comprado o vendido algún objeto de segunda mano en el último año, y entre los menores de treinta y cinco años la cifra es todavía más alta.",
+  "Las razones de este cambio son varias. La primera, evidentemente, es el dinero. Con los precios del alquiler y de la comida cada vez más altos, muchas familias buscan formas de ahorrar, y un sofá, una bicicleta o un carrito de bebé usados pueden costar menos de la mitad que nuevos. «Cuando nació mi hija, lo compramos casi todo de segunda mano: la cuna, la ropa, la silla del coche. Los bebés crecen tan rápido que muchas cosas están prácticamente sin usar», cuenta Laura Benítez, una enfermera sevillana de treinta y dos años.",
+  "Pero el ahorro no lo explica todo. Cada vez más consumidores son conscientes del impacto que tiene la moda en el medio ambiente. Fabricar unos vaqueros, por ejemplo, necesita miles de litros de agua, y una gran parte de la ropa que compramos acaba en la basura después de haberla llevado solo unas pocas veces. Para estas personas, comprar usado es una manera de consumir sin sentirse culpables. «No se trata de no comprar nunca nada, sino de alargar la vida de las cosas», resume Marcos Villalba, que dirige una tienda de ropa vintage en el centro de Sevilla.",
+  "Las aplicaciones de móvil han tenido un papel fundamental. Antes, vender un objeto usado significaba poner un anuncio en el periódico o en el tablón del supermercado y esperar semanas. Ahora basta con hacer un par de fotos, escribir una descripción y, a veces, en pocas horas ya hay alguien interesado. Algunas plataformas, además, se encargan del envío y no pagan al vendedor hasta que el comprador confirma que todo está bien, lo que da más seguridad a las dos partes.",
+  "Sin embargo, no todo son ventajas. Las asociaciones de consumidores recuerdan que, cuando la compra se hace entre particulares, el comprador tiene menos protección que en una tienda: si el producto se estropea al mes, normalmente no hay garantía. También advierten de los fraudes. «El truco más habitual es pedir que pagues fuera de la aplicación, por transferencia, con la excusa de que así es más rápido. Si alguien te lo pide, desconfía», aconseja una portavoz de una de estas asociaciones.",
+  "Otro efecto curioso de esta moda es que algunas personas han convertido la compraventa en un pequeño negocio. Recorren mercadillos y rastros los fines de semana, compran muebles antiguos o ropa de marca a buen precio, los limpian o los arreglan y después los venden por internet. Hacienda ya se ha fijado en ellos: ahora las plataformas tienen que informar de los usuarios que hacen más de treinta ventas al año.",
+  "Las tiendas tradicionales también han tomado nota. Varias cadenas de ropa han abierto secciones de segunda mano o aceptan prendas usadas a cambio de descuentos. Para Villalba, esto demuestra que no es una moda pasajera: «Al principio mis clientes eran estudiantes y gente muy concienciada. Ahora entra de todo: jubiladas, oficinistas, turistas. Hay quien viene buscando algo barato y hay quien viene buscando algo que nadie más tenga».",
+  "Laura, por su parte, lo tiene claro. «Ahora, antes de comprar algo nuevo, siempre miro primero si lo encuentro usado. Y cuando algo ya no me sirve, en lugar de tirarlo, lo vendo o lo regalo. Mi casa está más ordenada y mi cuenta del banco, también»."
+ ],
+ "questions": [
+  {
+   "q": "Según el primer párrafo, hace unos años la ropa usada…",
+   "options": [
+    "se compraba sobre todo por internet.",
+    "era más cara que la ropa nueva.",
+    "era algo de lo que la gente no solía presumir."
+   ],
+   "answer": 2,
+   "evidence": "llevar ropa usada era algo que muchos preferían esconder"
+  },
+  {
+   "q": "¿Por qué compró Laura muchas cosas usadas para su hija?",
+   "options": [
+    "Porque los bebés las usan muy poco tiempo.",
+    "Porque se las regalaron sus amigas.",
+    "Porque en las tiendas no encontraba cunas."
+   ],
+   "answer": 0,
+   "evidence": "Los bebés crecen tan rápido que muchas cosas están prácticamente sin usar"
+  },
+  {
+   "q": "Para Marcos Villalba, comprar de segunda mano significa…",
+   "options": [
+    "ahorrar agua en casa.",
+    "hacer que los objetos duren más.",
+    "dejar de comprar cosas nuevas para siempre."
+   ],
+   "answer": 1,
+   "evidence": "sino de alargar la vida de las cosas"
+  },
+  {
+   "q": "Según el texto, algunas plataformas dan seguridad porque…",
+   "options": [
+    "publican también los anuncios en el periódico.",
+    "revisan personalmente cada objeto.",
+    "pagan al vendedor solo cuando el comprador está satisfecho."
+   ],
+   "answer": 2,
+   "evidence": "no pagan al vendedor hasta que el comprador confirma que todo está bien"
+  },
+  {
+   "q": "Las asociaciones de consumidores aconsejan…",
+   "options": [
+    "no pagar fuera de la aplicación.",
+    "comprar solo productos con un mes de garantía.",
+    "pagar por transferencia para ir más rápido."
+   ],
+   "answer": 0,
+   "evidence": "El truco más habitual es pedir que pagues fuera de la aplicación"
+  },
+  {
+   "q": "¿Qué hacen algunas personas para ganar dinero con la segunda mano?",
+   "options": [
+    "Abren secciones en las tiendas de ropa.",
+    "Arreglan objetos comprados en mercadillos y los revenden.",
+    "Trabajan para Hacienda los fines de semana."
+   ],
+   "answer": 1,
+   "evidence": "los limpian o los arreglan y después los venden por internet"
+  },
+  {
+   "q": "Según Villalba, los clientes de su tienda ahora…",
+   "options": [
+    "son sobre todo estudiantes.",
+    "solo buscan precios bajos.",
+    "son muy variados."
+   ],
+   "answer": 2,
+   "evidence": "Ahora entra de todo"
+  }
+ ]
+}
