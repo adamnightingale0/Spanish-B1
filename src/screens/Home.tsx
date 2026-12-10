@@ -108,7 +108,7 @@ export function Home() {
         ▶ Sesión de hoy · {settings.sessionMinutes} min
       </button>
       <p class="tiny muted" style={{ textAlign: 'center' }}>
-        Vocabulario + foco + puntos débiles + unidad {settings.classUnit} + repaso de todas las unidades{toReview ? ` · ${toReview} fallos pendientes` : ''}
+        Vocabulario + foco + puntos débiles + repaso equilibrado de todas las unidades{toReview ? ` · ${toReview} fallos pendientes` : ''}
       </p>
 
       {settings.focus !== 'none' && (

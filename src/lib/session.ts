@@ -88,8 +88,8 @@ export function buildWeakSpots(attempts: Attempt[], count = 20): SessionSpec {
 }
 
 /**
- * Today's session: Focus area ≥ 25% (40% while its mastery is under 80%), weakest grammar points,
- * the class unit, one cloze story, and spread review across all units (units idle for 10+ days first).
+ * Today's session: Focus area ≥ 25% (40% while its mastery is under 80%), one cloze story, the weakest
+ * grammar points, and a review balanced so every unit comes up equally often (see balancedByUnit).
  */
 export const CARD_SECONDS = 10;
 
@@ -119,34 +119,52 @@ export function buildTodaySession(attempts: Attempt[], settings: Settings, now =
   const weak = new Set(weakPoints(attempts, 3));
   out.push(...take(rankItems(allItems.filter((i) => weak.has(i.grammarPoint) && i.type !== 'cloze'), attempts, now), total * 0.2, used));
 
-  // 4. Class unit.
-  out.push(...take(rankItems(allItems.filter((i) => i.unit === settings.classUnit && i.type !== 'cloze'), attempts, now), total * 0.15, used));
-
-  // 5. Spread review across every unit; units with no practice for 10 days are boosted.
-  const lastUnitTs = new Map<number, number>();
-  for (const a of attempts) lastUnitTs.set(a.unit, a.ts);
-  const idle = new Set(
-    [...new Set(allItems.map((i) => i.unit))].filter((u) => now - (lastUnitTs.get(u) ?? 0) > 10 * 864e5)
-  );
+  // 4. Balanced review: the rest of the session goes, one item at a time, to whichever unit has had the fewest
+  //    items in the last 14 days (counting today's picks so far). Over a few days every unit comes up equally.
   const spent = out.reduce((s, i) => s + itemSeconds(i), 0);
-  const rest = rankItems(allItems.filter((i) => i.type !== 'cloze'), attempts, now).sort(
-    (a, b) => Number(idle.has(b.unit)) - Number(idle.has(a.unit))
-  );
-  // Interleave so the boost doesn't pull every item from one unit.
-  out.push(...take(interleaveByUnit(rest), total - spent, used));
+  out.push(...balancedByUnit(attempts, out, total - spent, used, now));
 
   return { title: 'Sesión de hoy', items: interleaveFocus(out), vocabCount };
 }
 
-function interleaveByUnit(items: DrillItem[]): DrillItem[] {
-  const buckets = new Map<number, DrillItem[]>();
-  for (const it of items) {
-    if (!buckets.has(it.unit)) buckets.set(it.unit, []);
-    buckets.get(it.unit)!.push(it);
+export const BALANCE_DAYS = 14;
+
+/** Items per unit in the last 14 days (story gaps count once per story), plus items already picked today. */
+export function unitExposure(attempts: Attempt[], picked: DrillItem[] = [], now = Date.now()): Map<number, number> {
+  const since = now - BALANCE_DAYS * 864e5;
+  const counts = new Map<number, number>([...new Set(allItems.map((i) => i.unit))].map((u) => [u, 0]));
+  const seenStory = new Set<string>();
+  for (const a of attempts) {
+    if (a.ts < since || !counts.has(a.unit)) continue;
+    if (a.itemId.includes('#')) {
+      const k = `${a.itemId.split('#')[0]}@${Math.floor(a.ts / 36e5)}`;
+      if (seenStory.has(k)) continue;
+      seenStory.add(k);
+    }
+    counts.set(a.unit, counts.get(a.unit)! + 1);
   }
-  const lists = [...buckets.values()];
+  for (const i of picked) counts.set(i.unit, (counts.get(i.unit) ?? 0) + 1);
+  return counts;
+}
+
+function balancedByUnit(attempts: Attempt[], picked: DrillItem[], seconds: number, used: Set<string>, now: number): DrillItem[] {
+  const counts = unitExposure(attempts, picked, now);
+  const queues = new Map<number, DrillItem[]>();
+  for (const u of counts.keys()) queues.set(u, rankItems(allItems.filter((i) => i.unit === u && i.type !== 'cloze' && !used.has(i.id)), attempts, now));
   const out: DrillItem[] = [];
-  for (let i = 0; out.length < items.length; i++) for (const l of lists) if (l[i]) out.push(l[i]);
+  let t = 0;
+  while (t < seconds) {
+    const open = [...queues.entries()].filter(([, q]) => q.length);
+    if (!open.length) break;
+    // The least-practised unit (ties broken at random).
+    const [u, q] = open.sort((a, b) => counts.get(a[0])! - counts.get(b[0])! || Math.random() - 0.5)[0];
+    const it = q.shift()!;
+    if (used.has(it.id)) continue;
+    used.add(it.id);
+    out.push(it);
+    counts.set(u, counts.get(u)! + 1);
+    t += itemSeconds(it);
+  }
   return out;
 }
 
