@@ -1,0 +1,101 @@
+{
+ "id": "mock1-read-match",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "read-match",
+ "topic": "tecnología",
+ "title": "Aplicaciones para el día a día",
+ "instruction": "Lee la descripción de ocho aplicaciones y los perfiles de diez personas. Elige la aplicación más adecuada para cada persona. Hay dos personas que no tienen aplicación.",
+ "profiles": [
+  {
+   "id": "A",
+   "text": "Rocío acaba de llegar a Sevilla y quiere saber qué autobús coger y cuándo pasa."
+  },
+  {
+   "id": "B",
+   "text": "Fernando siempre se olvida de tomar sus pastillas para la tensión."
+  },
+  {
+   "id": "C",
+   "text": "Irene comparte piso con tres personas y nunca saben quién debe dinero a quién."
+  },
+  {
+   "id": "D",
+   "text": "Joaquín quiere cocinar con lo que tiene en la nevera, sin tener que ir a comprar."
+  },
+  {
+   "id": "E",
+   "text": "Marina quiere practicar alemán con personas nativas antes de irse de Erasmus."
+  },
+  {
+   "id": "F",
+   "text": "Gonzalo quiere saber cuánto gasta cada mes y en qué se le va el sueldo."
+  },
+  {
+   "id": "G",
+   "text": "Teresa tiene un jardín y no entiende por qué se le secan las plantas."
+  },
+  {
+   "id": "H",
+   "text": "Adrián quiere participar en una carrera popular de diez kilómetros y necesita un plan de entrenamiento."
+  },
+  {
+   "id": "I",
+   "text": "Sofía quiere dormir mejor porque le cuesta mucho relajarse por la noche."
+  },
+  {
+   "id": "J",
+   "text": "Ramón busca a alguien que le arregle un enchufe en casa este fin de semana."
+  }
+ ],
+ "texts": [
+  {
+   "title": "Cuentas claras",
+   "text": "Apunta lo que paga cada uno —la compra, la luz, internet— y la aplicación calcula automáticamente quién debe cuánto. Ideal para pisos compartidos y viajes en grupo.",
+   "answer": "C",
+   "evidence": "calcula automáticamente quién debe cuánto"
+  },
+  {
+   "title": "Nevera Chef",
+   "text": "Escribe los ingredientes que te quedan en casa y te propone recetas fáciles para aprovecharlos. Así no tiras comida ni tienes que salir al supermercado.",
+   "answer": "D",
+   "evidence": "Escribe los ingredientes que te quedan en casa"
+  },
+  {
+   "title": "Tándem Ya",
+   "text": "Conecta a personas que quieren aprender idiomas: tú ayudas a alguien con tu lengua y esa persona te ayuda con la suya. Chats, mensajes de voz y videollamadas.",
+   "answer": "E",
+   "evidence": "tú ayudas a alguien con tu lengua y esa persona te ayuda con la suya"
+  },
+  {
+   "title": "Mi Parada",
+   "text": "Horarios en tiempo real de los autobuses urbanos, rutas para ir de un punto a otro de la ciudad y avisos cuando tu autobús está a punto de llegar.",
+   "answer": "A",
+   "evidence": "Horarios en tiempo real de los autobuses urbanos"
+  },
+  {
+   "title": "Alarma Salud",
+   "text": "Programa recordatorios para cada medicamento, con la dosis y la hora. Si no confirmas que lo has tomado, te vuelve a avisar a los diez minutos.",
+   "answer": "B",
+   "evidence": "Programa recordatorios para cada medicamento"
+  },
+  {
+   "title": "Verde Sano",
+   "text": "Haz una foto a una hoja y la aplicación identifica la planta, detecta enfermedades y te dice cuánta agua y cuánto sol necesita.",
+   "answer": "G",
+   "evidence": "detecta enfermedades y te dice cuánta agua y cuánto sol necesita"
+  },
+  {
+   "title": "Del sofá a la meta",
+   "text": "Programas de ocho semanas para personas que empiezan a correr, con objetivos de cinco y diez kilómetros. Una voz te indica cuándo correr y cuándo caminar.",
+   "answer": "H",
+   "evidence": "con objetivos de cinco y diez kilómetros"
+  },
+  {
+   "title": "Buenas noches",
+   "text": "Sonidos de lluvia, ejercicios de respiración y cuentos tranquilos para adultos que te ayudan a desconectar antes de dormir.",
+   "answer": "I",
+   "evidence": "te ayudan a desconectar antes de dormir"
+  }
+ ]
+}

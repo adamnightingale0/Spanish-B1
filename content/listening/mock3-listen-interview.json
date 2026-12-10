@@ -1,0 +1,147 @@
+{
+ "id": "mock3-listen-interview",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "listen-interview",
+ "title": "Entrevista: una restauradora de azulejos",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una entrevista de radio con Rocío Delgado, restauradora de azulejos en Sevilla.",
+ "script": [
+  {
+   "speaker": "Entrevistador",
+   "line": "Buenos días, Rocío, y gracias por estar con nosotros."
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Buenos días. Es un placer."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "Usted se dedica a restaurar azulejos antiguos. ¿Cómo llegó a este oficio?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Por casualidad. Yo estudié Bellas Artes con la idea de ser pintora. En el último año hice unas prácticas en un taller de cerámica de Triana y me enamoré de los azulejos. Nunca volví a la pintura."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿En qué consiste exactamente su trabajo?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "En recuperar piezas que se han roto o que han perdido el color. A veces es una sola pieza en la fachada de una casa; otras veces, paneles enteros de iglesias o palacios. Primero las limpiamos, después unimos los trozos y, al final, recuperamos el color que falta."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿Y si falta un trozo?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Entonces lo fabricamos nosotros, pero siempre de manera que un experto pueda distinguir lo original de lo nuevo. Es una norma de la restauración: no engañar a nadie."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿Cuánto tiempo puede llevar restaurar una pieza?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Depende muchísimo. Un azulejo sencillo, un par de días. El trabajo más largo que he hecho fue un panel de una capilla con más de trescientas piezas: estuvimos casi dos años."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿Quiénes son sus clientes?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Sobre todo, instituciones, como ayuntamientos o la Iglesia. Pero cada vez vienen más particulares que han comprado una casa antigua y quieren conservar los azulejos de la cocina o del patio en lugar de tirarlos."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿Es un oficio con futuro?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Trabajo no falta, pero quedamos pocos. Muchos talleres han cerrado porque los jóvenes no quieren dedicarse a algo que requiere tanta paciencia y que no está muy bien pagado. Por eso doy clases los sábados en una escuela de oficios."
+  },
+  {
+   "speaker": "Entrevistador",
+   "line": "¿Qué es lo que más le gusta de su trabajo?"
+  },
+  {
+   "speaker": "Rocío",
+   "line": "Tocar con las manos algo que alguien hizo hace cuatrocientos años. A veces encuentro la huella del dedo del artesano en el barro. En esos momentos siento que hablo con él."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Antes de dedicarse a los azulejos, Rocío quería ser…",
+   "options": [
+    "pintora.",
+    "ceramista.",
+    "arquitecta."
+   ],
+   "answer": 0,
+   "evidence": "con la idea de ser pintora"
+  },
+  {
+   "q": "Descubrió los azulejos…",
+   "options": [
+    "en un viaje a Triana.",
+    "durante unas prácticas.",
+    "en una iglesia de su barrio."
+   ],
+   "answer": 1,
+   "evidence": "hice unas prácticas en un taller de cerámica de Triana"
+  },
+  {
+   "q": "Cuando falta un trozo de una pieza, los restauradores…",
+   "options": [
+    "lo copian exactamente para que nadie lo note.",
+    "dejan el hueco vacío.",
+    "lo hacen de forma que se pueda distinguir del original."
+   ],
+   "answer": 2,
+   "evidence": "de manera que un experto pueda distinguir lo original de lo nuevo"
+  },
+  {
+   "q": "El trabajo más largo de Rocío…",
+   "options": [
+    "duró casi dos años.",
+    "fue la fachada de una casa.",
+    "tenía unas treinta piezas."
+   ],
+   "answer": 0,
+   "evidence": "estuvimos casi dos años"
+  },
+  {
+   "q": "Según Rocío, cada vez más particulares quieren…",
+   "options": [
+    "vender sus azulejos antiguos.",
+    "mantener los azulejos de sus casas.",
+    "cambiar los azulejos antiguos por otros modernos."
+   ],
+   "answer": 1,
+   "evidence": "quieren conservar los azulejos de la cocina o del patio"
+  },
+  {
+   "q": "¿Por qué quedan pocos restauradores?",
+   "options": [
+    "Porque no hay trabajo.",
+    "Porque las escuelas de oficios han cerrado.",
+    "Porque es un trabajo lento y no muy bien pagado."
+   ],
+   "answer": 2,
+   "evidence": "requiere tanta paciencia y que no está muy bien pagado"
+  },
+  {
+   "q": "Lo que más emociona a Rocío es…",
+   "options": [
+    "sentir la presencia de los artesanos antiguos.",
+    "ganar premios por su trabajo.",
+    "enseñar a los jóvenes los sábados."
+   ],
+   "answer": 0,
+   "evidence": "A veces encuentro la huella del dedo del artesano en el barro."
+  }
+ ]
+}

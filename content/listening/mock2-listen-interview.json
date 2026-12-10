@@ -1,0 +1,155 @@
+{
+ "id": "mock2-listen-interview",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "listen-interview",
+ "title": "Entrevista: un intérprete de lengua de signos",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una entrevista de radio con Sergio Fuentes, intérprete de lengua de signos española.",
+ "script": [
+  {
+   "speaker": "Entrevistadora",
+   "line": "Buenas tardes, Sergio. Bienvenido al programa."
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Buenas tardes. Muchas gracias por la invitación."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Cómo empezó a interesarse por la lengua de signos?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Pues de una forma muy natural. Mis padres son sordos, así que la lengua de signos fue mi primera lengua. Aprendí a signar antes que a hablar. De niño, muchas veces hacía de intérprete para ellos en el médico o en el banco."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Eso es mucha responsabilidad para un niño."
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Sí, demasiada. Con ocho años tenía que explicar cosas que no entendía, como el contrato de una hipoteca. Por eso ahora defiendo que esa tarea la hagan profesionales y no los hijos."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Cuándo decidió convertirlo en su profesión?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Bastante tarde, la verdad. Primero estudié Turismo y trabajé en un hotel durante cinco años. Pero un día vi en la tele a una intérprete durante las noticias y pensé: eso es lo que yo quiero hacer. Al año siguiente empecé los estudios de interpretación."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Mucha gente cree que la lengua de signos es igual en todo el mundo."
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Es el mito más común. Cada país tiene la suya, e incluso dentro de España hay dos: la lengua de signos española y la catalana. Y, como en cualquier idioma, hay acentos y expresiones de cada región."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Dónde trabaja normalmente?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Un poco en todas partes. Por las mañanas trabajo en un instituto, en las clases de un alumno sordo. Por las tardes hago servicios en hospitales, juicios o reuniones. Y de vez en cuando interpreto en conciertos, que es lo que más me divierte."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿En conciertos?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Sí, y es todo un reto, porque no solo traduces la letra: tienes que transmitir el ritmo y la emoción de la música con el cuerpo. Hay que prepararlo con muchos días de antelación."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "¿Qué es lo más difícil de su trabajo?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Mantener la concentración. Interpretar cansa muchísimo la mente; por eso, en los servicios largos trabajamos en parejas y nos turnamos cada veinte minutos."
+  },
+  {
+   "speaker": "Entrevistadora",
+   "line": "Para terminar, ¿qué le pediría a la sociedad?"
+  },
+  {
+   "speaker": "Sergio",
+   "line": "Que no vea a las personas sordas como personas con un problema, sino como una comunidad con su propia lengua y su propia cultura. Y que más gente aprenda, aunque sea, a saludar en lengua de signos."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Sergio aprendió la lengua de signos…",
+   "options": [
+    "en un curso, ya de adulto.",
+    "en el colegio, con un profesor sordo.",
+    "en su casa, desde muy pequeño."
+   ],
+   "answer": 2,
+   "evidence": "Aprendí a signar antes que a hablar."
+  },
+  {
+   "q": "Sobre su experiencia de niño, Sergio piensa que…",
+   "options": [
+    "los hijos no deberían hacer de intérpretes.",
+    "era una tarea divertida.",
+    "le ayudó a entender las hipotecas."
+   ],
+   "answer": 0,
+   "evidence": "defiendo que esa tarea la hagan profesionales y no los hijos"
+  },
+  {
+   "q": "¿Qué le hizo decidirse por esta profesión?",
+   "options": [
+    "Un consejo de sus padres.",
+    "Ver a una intérprete en la televisión.",
+    "Un compañero del hotel."
+   ],
+   "answer": 1,
+   "evidence": "vi en la tele a una intérprete durante las noticias"
+  },
+  {
+   "q": "Según Sergio, la lengua de signos…",
+   "options": [
+    "es la misma en todos los países.",
+    "no tiene expresiones regionales.",
+    "cambia de un país a otro."
+   ],
+   "answer": 2,
+   "evidence": "Cada país tiene la suya"
+  },
+  {
+   "q": "Por las mañanas, Sergio trabaja…",
+   "options": [
+    "en un centro educativo.",
+    "en un hotel.",
+    "en un hospital."
+   ],
+   "answer": 0,
+   "evidence": "Por las mañanas trabajo en un instituto"
+  },
+  {
+   "q": "Interpretar en un concierto es difícil porque…",
+   "options": [
+    "el público no presta atención.",
+    "hay que transmitir también la música.",
+    "los conciertos son muy largos."
+   ],
+   "answer": 1,
+   "evidence": "tienes que transmitir el ritmo y la emoción de la música con el cuerpo"
+  },
+  {
+   "q": "En los servicios largos, los intérpretes…",
+   "options": [
+    "trabajan solos para no distraerse.",
+    "descansan una hora cada veinte minutos.",
+    "se turnan con un compañero."
+   ],
+   "answer": 2,
+   "evidence": "trabajamos en parejas y nos turnamos cada veinte minutos"
+  }
+ ]
+}

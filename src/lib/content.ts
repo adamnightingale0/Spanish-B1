@@ -5,6 +5,7 @@ import usb1 from '../../content/exam-profiles/us-b1.json';
 import manifest from '../../content/manifest.json';
 import tenseGuideData from '../../content/tenses/guide.json';
 import tensePracticeData from '../../content/tenses/practice.json';
+import ortografiaData from '../../content/ortografia/ortografia.json';
 
 // All unit packs are bundled into the JS, so they are precached with the app and work offline.
 const unitModules = import.meta.glob('../../content/units/*.json', { eager: true, import: 'default' });
@@ -28,7 +29,11 @@ export const cardById = new Map(vocabCards.map((c) => [c.id, c]));
 
 export const tenseGuide = tenseGuideData as unknown as TenseGuideEntry[];
 export const tenseItems = (tensePracticeData as unknown as { items: DrillItem[] }).items;
-export const allItems: DrillItem[] = [...focus.items, ...units.flatMap((u) => u.items), ...tenseItems];
+/** Spelling items (grammar points orto-*), each tagged with the unit whose spelling point it practises. */
+export const ortografiaItems = (ortografiaData as unknown as { items: DrillItem[] }).items;
+export const isOrtografia = (i: { grammarPoint: string }) => i.grammarPoint.startsWith('orto-');
+export const ortografiaPoints = grammarPoints.filter((g) => g.id.startsWith('orto-'));
+export const allItems: DrillItem[] = [...focus.items, ...units.flatMap((u) => u.items), ...tenseItems, ...ortografiaItems];
 export const itemById = new Map(allItems.map((i) => [i.id, i]));
 
 export const PAST_POINTS = new Set(['past-review', 'pluscuamperfecto', 'past-combined']);
@@ -63,9 +68,20 @@ export function bookRefFor(item: DrillItem): { page: number; masEjercicios?: num
 
 const readingModules = import.meta.glob('../../content/reading/*.json', { eager: true, import: 'default' });
 const listeningModules = import.meta.glob('../../content/listening/*.json', { eager: true, import: 'default' });
-export const readingTasks = Object.values(readingModules as Record<string, ReadingTask>).sort((a, b) => a.id.localeCompare(b.id));
-export const listeningTasks = Object.values(listeningModules as Record<string, ListeningTask>).sort((a, b) => a.id.localeCompare(b.id));
-export const skillTaskById = new Map<string, ReadingTask | ListeningTask>([...readingTasks, ...listeningTasks].map((t) => [t.id, t]));
+const allReading = Object.values(readingModules as Record<string, ReadingTask>).sort((a, b) => a.id.localeCompare(b.id));
+const allListening = Object.values(listeningModules as Record<string, ListeningTask>).sort((a, b) => a.id.localeCompare(b.id));
+/** Practice tasks. Tasks with a mockSet are held back for the full written mock, so its texts are always new. */
+export const readingTasks = allReading.filter((t) => !t.mockSet);
+export const listeningTasks = allListening.filter((t) => !t.mockSet);
+export const skillTaskById = new Map<string, ReadingTask | ListeningTask>([...allReading, ...allListening].map((t) => [t.id, t]));
+/** Mock-exam sets (1, 2, 3…), each with one task of every reading and listening format. */
+export const mockSets = [...new Set([...allReading, ...allListening].map((t) => t.mockSet).filter((n): n is number => n !== undefined))].sort((a, b) => a - b);
+/** The tasks of one mock set for a paper, in exam order (task 1, 2, 3). */
+export function mockPaper(set: number, skill: 'reading' | 'listening'): (ReadingTask | ListeningTask)[] {
+  const pool: (ReadingTask | ListeningTask)[] = skill === 'reading' ? allReading : allListening;
+  const formats: readonly string[] = skill === 'reading' ? READING_FORMATS : LISTENING_FORMATS;
+  return formats.map((f) => pool.find((t) => t.mockSet === set && t.taskFormat === f)).filter((t): t is ReadingTask | ListeningTask => !!t);
+}
 
 export const FORMAT_LABELS: Record<string, { title: string; short: string; minutes: number; items: number }> = {
   'read-mcq': { title: 'Tarea 1 · Artículo con preguntas', short: 'Selección múltiple', minutes: 20, items: 7 },

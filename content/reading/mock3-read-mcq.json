@@ -1,0 +1,90 @@
+{
+ "id": "mock3-read-mcq",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "read-mcq",
+ "topic": "ocio",
+ "title": "Juegos de mesa: la vuelta al tablero",
+ "text": [
+  "Un viernes por la noche, en un local del centro de Sevilla, todas las mesas están ocupadas. Pero aquí nadie mira una pantalla: grupos de amigos, parejas y familias tiran dados, mueven fichas y discuten entre risas sobre las reglas. Es una de las muchas ludotecas o bares de juegos de mesa que han abierto en España en los últimos diez años, y que demuestran que este pasatiempo, que muchos consideraban cosa de niños, vive una segunda juventud.",
+  "Las cifras lo confirman. Las ventas de juegos de mesa no han dejado de crecer desde 2015 y cada año se publican cientos de títulos nuevos. Ya no se trata solo del parchís o de la oca: hoy hay juegos de estrategia, de cooperación, de misterio o de preguntas, pensados para todas las edades y para grupos de dos a veinte personas.",
+  "¿Por qué este éxito en plena era digital? Para Raquel Moya, propietaria de la ludoteca, la respuesta está precisamente en las pantallas. «Pasamos el día delante del ordenador y del móvil. La gente tiene ganas de hacer algo con las manos y de mirarse a los ojos. Aquí los móviles se quedan en el bolso, y no porque lo prohibamos, sino porque nadie los echa de menos».",
+  "Los psicólogos también ven ventajas. Jugar en grupo enseña a respetar turnos, a aceptar la derrota y a negociar. En los juegos cooperativos, además, los jugadores no compiten entre sí, sino que tienen que colaborar para ganar al propio juego, algo que, según los expertos, ayuda a reducir los conflictos en las familias con niños pequeños.",
+  "Otro factor importante es el precio. Una tarde en la ludoteca cuesta tres euros por persona, y con eso se puede jugar a cualquiera de los más de seiscientos juegos que hay en las estanterías. «Mucha gente viene a probar antes de comprar», explica Raquel. «Un buen juego puede costar cincuenta euros y nadie quiere gastarse ese dinero en algo que luego no le gusta».",
+  "Algunos aficionados han ido más lejos y diseñan sus propios juegos. Es el caso de Pedro Albarrán, un profesor de matemáticas de Huelva que publicó su primer juego, sobre la construcción de una catedral, gracias a una campaña de micromecenazgo. «En un mes, tres mil personas de todo el mundo pusieron el dinero. No me lo podía creer», recuerda. Hoy su juego se vende en doce países.",
+  "Pero no todos ven este fenómeno con buenos ojos. Algunos padres se quejan de que muchos juegos modernos tienen reglas demasiado complicadas, con manuales de cuarenta páginas que hay que estudiar antes de empezar. Y los propietarios de las ludotecas reconocen que es difícil mantener el negocio: los locales son caros y los clientes pasan muchas horas en la mesa consumiendo poco.",
+  "Aun así, Raquel es optimista. «Los juegos de mesa existen desde hace miles de años, mucho antes que la tele o internet. Han sobrevivido a todo. No creo que vayan a desaparecer ahora»."
+ ],
+ "questions": [
+  {
+   "q": "Según el primer párrafo, en las ludotecas…",
+   "options": [
+    "solo entran niños.",
+    "la gente juega sin pantallas.",
+    "se juega sobre todo a videojuegos."
+   ],
+   "answer": 1,
+   "evidence": "aquí nadie mira una pantalla"
+  },
+  {
+   "q": "Sobre los juegos de mesa actuales, el texto dice que…",
+   "options": [
+    "se venden menos que en 2015.",
+    "casi todos son para niños.",
+    "hay mucha variedad."
+   ],
+   "answer": 2,
+   "evidence": "hoy hay juegos de estrategia, de cooperación, de misterio o de preguntas"
+  },
+  {
+   "q": "En la ludoteca de Raquel, los clientes no usan el móvil porque…",
+   "options": [
+    "no sienten la necesidad.",
+    "está prohibido.",
+    "no hay cobertura."
+   ],
+   "answer": 0,
+   "evidence": "sino porque nadie los echa de menos"
+  },
+  {
+   "q": "En los juegos cooperativos, los jugadores…",
+   "options": [
+    "tienen que inventar las reglas.",
+    "trabajan juntos contra el juego.",
+    "compiten en equipos de dos."
+   ],
+   "answer": 1,
+   "evidence": "tienen que colaborar para ganar al propio juego"
+  },
+  {
+   "q": "Según Raquel, muchas personas van a la ludoteca para…",
+   "options": [
+    "aprender a diseñar juegos.",
+    "comprar juegos más baratos.",
+    "probar un juego antes de comprarlo."
+   ],
+   "answer": 2,
+   "evidence": "Mucha gente viene a probar antes de comprar"
+  },
+  {
+   "q": "¿Cómo consiguió Pedro Albarrán publicar su juego?",
+   "options": [
+    "Con dinero de miles de personas.",
+    "Con la ayuda de su instituto.",
+    "Con un premio de matemáticas."
+   ],
+   "answer": 0,
+   "evidence": "gracias a una campaña de micromecenazgo"
+  },
+  {
+   "q": "¿Qué problema tienen las ludotecas, según sus dueños?",
+   "options": [
+    "Que hay pocos juegos nuevos.",
+    "Que los clientes gastan poco para el tiempo que se quedan.",
+    "Que los juegos se rompen enseguida."
+   ],
+   "answer": 1,
+   "evidence": "los clientes pasan muchas horas en la mesa consumiendo poco"
+  }
+ ]
+}

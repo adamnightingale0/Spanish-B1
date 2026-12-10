@@ -1,5 +1,5 @@
 {
- "version": "2026.11-tenses",
+ "version": "2026.12-mocks-ortografia",
  "packs": [
   "grammar-points.json",
   "focus/past-tenses.json",
@@ -30,6 +30,7 @@
   "vocab/u11.json",
   "vocab/u12.json",
   "tenses/guide.json",
-  "tenses/practice.json"
+  "tenses/practice.json",
+  "ortografia/ortografia.json"
  ]
 }

@@ -1,0 +1,109 @@
+{
+ "id": "mock1-listen-speakers",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "listen-speakers",
+ "title": "La cena de fin de curso",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una conversación entre tres compañeros de la clase de español, Andrea, Borja y Celia, que organizan la cena de fin de curso.",
+ "speakers": {
+  "A": "Andrea",
+  "B": "Borja",
+  "C": "Celia"
+ },
+ "script": [
+  {
+   "speaker": "A",
+   "line": "Bueno, ¿qué hacemos para la cena de fin de curso? Faltan dos semanas y todavía no hemos reservado nada."
+  },
+  {
+   "speaker": "B",
+   "line": "Yo propongo el restaurante peruano de la Alameda. Fui el mes pasado con mi novia y se come genial."
+  },
+  {
+   "speaker": "C",
+   "line": "Ya, pero ese sitio es carísimo. Muchos compañeros son estudiantes y no se pueden gastar cuarenta euros en una cena."
+  },
+  {
+   "speaker": "A",
+   "line": "Tienes razón. ¿Y si hacemos algo en casa de alguien? Cada uno trae un plato típico de su país."
+  },
+  {
+   "speaker": "C",
+   "line": "¡Me encanta! Así probamos la comida de todos. Yo puedo preparar unas empanadas, que me salen muy bien."
+  },
+  {
+   "speaker": "B",
+   "line": "Vale, pero mi piso es muy pequeño. Somos quince personas y no cabemos ni de pie."
+  },
+  {
+   "speaker": "A",
+   "line": "El mío es grande y tiene terraza. Por mí no hay problema, pero mis vecinos se quejan si hay ruido después de las doce."
+  },
+  {
+   "speaker": "B",
+   "line": "Pues terminamos a las doce y luego, quien quiera, sigue en algún bar del centro."
+  },
+  {
+   "speaker": "C",
+   "line": "Perfecto. ¿Y la profesora? ¿La invitamos?"
+  },
+  {
+   "speaker": "A",
+   "line": "Claro que sí. Además, quiero comprarle un regalo de parte de todos. ¿Os parece bien un libro?"
+  },
+  {
+   "speaker": "B",
+   "line": "Un libro está bien, pero yo no sé cuál elegir. Mejor que lo elija Celia, que sabe mucho de literatura."
+  },
+  {
+   "speaker": "C",
+   "line": "Vale, yo me encargo del libro. Borja, ¿tú puedes crear un grupo de mensajes para avisar a todos?"
+  },
+  {
+   "speaker": "B",
+   "line": "Hecho. Esta noche lo creo y pongo la dirección y la hora."
+  },
+  {
+   "speaker": "A",
+   "line": "Y yo compro las bebidas. Luego dividimos lo que cueste entre todos."
+  }
+ ],
+ "statements": [
+  {
+   "s": "Ya ha comido en el restaurante que propone.",
+   "answer": "B",
+   "evidence": "Fui el mes pasado con mi novia y se come genial."
+  },
+  {
+   "s": "Piensa que el restaurante es demasiado caro para algunos.",
+   "answer": "C",
+   "evidence": "ese sitio es carísimo"
+  },
+  {
+   "s": "Va a llevar algo de comer hecho por ella.",
+   "answer": "C",
+   "evidence": "Yo puedo preparar unas empanadas"
+  },
+  {
+   "s": "Ofrece su casa para la cena.",
+   "answer": "A",
+   "evidence": "El mío es grande y tiene terraza."
+  },
+  {
+   "s": "Sugiere continuar la fiesta en otro sitio.",
+   "answer": "B",
+   "evidence": "luego, quien quiera, sigue en algún bar del centro"
+  },
+  {
+   "s": "Va a elegir el regalo para la profesora.",
+   "answer": "C",
+   "evidence": "yo me encargo del libro"
+  },
+  {
+   "s": "Va a pagar todas las bebidas.",
+   "answer": "N",
+   "evidence": "Luego dividimos lo que cueste entre todos."
+  }
+ ]
+}

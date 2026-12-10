@@ -42,6 +42,12 @@ An offline-first iPhone PWA for the University of Seville Instituto de Idiomas B
 - Full timed written mock with the `us-b1` profile: reading 60' → listening 30' → 20' break → writing 70', then self-assessment and the pass rules (≥ 50 % overall and ≥ 50 % in each skill, otherwise SUSPENSO, 3). Resumes where it was if the app is closed. Results and history in the Exam tab.
 - Skill diagnosis: writing estimate from self-assessment; skills under 60 % flagged at the top of Home; the "task of the day" comes from the skill with the biggest (1 − estimate) × weight; placement check part 2 (one short reading and one short listening task); weekly 15-minute check on Sundays with a trend line on Progress, switching to a full mock every 2 weeks from 15 December.
 
+## Mock-exam texts and Ortografía
+
+- **Separate texts for the full mocks**: three mock sets (`mock1`–`mock3`), each with one task of every reading and listening format (`content/reading/mockN-*.json`, `content/listening/mockN-*.json`, source in `scripts/skills-src/mock*.py`). Tasks with a `mockSet` never appear in practice, the full practice papers, the weekly check or the task of the day. Each full mock takes the next unused set ("Simulacro 1 de 3"); once all three are done it repeats the one taken longest ago and warns that the reading and listening scores may be inflated. `validate-content` checks that every set is complete.
+- **Ortografía** (Practicar → ✏️ Ortografía, and on each unit's page): 85 items over 10 points, the spelling and pronunciation points of units 1–7, 9, 11 and 12 that can be checked in writing (capitals, ¿…o…? questions, stress and accents, commas, diacritical accents, c/qu/z/gu/gü, colons, qué/que and echo questions, g/j, b/v). Source in `scripts/items-src/ortografia.py`, built into `content/ortografia/ortografia.json` by `build-items.py`; grammar points `orto-*`. Accents are always marked strictly on these items, whatever the accent setting.
+- Multiple-choice items are marked by exact match with the right option, so an option that differs only in an accent, a capital or a comma is wrong.
+
 ## Tiempos verbales
 
 - **Practicar → Tiempos verbales** (`#/tenses`): the 12 B1 tenses and periphrases. Each page has a summary, when to use it (with examples), **when not to** (wrong → right, with the reason), typical markers, a forms table for hablar / comer / vivir, the irregulars, and a conjugator for 45 common verbs.

@@ -1,0 +1,109 @@
+{
+ "id": "mock3-listen-speakers",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "listen-speakers",
+ "title": "¿Adoptamos un perro?",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una conversación entre tres compañeros de piso, Adrián, Blanca y Cristina, que hablan sobre la posibilidad de adoptar un perro.",
+ "speakers": {
+  "A": "Adrián",
+  "B": "Blanca",
+  "C": "Cristina"
+ },
+ "script": [
+  {
+   "speaker": "B",
+   "line": "Chicos, ayer fui a la protectora de animales con mi prima y vi una perrita preciosa. Se llama Luna y tiene dos años. ¿Qué os parece si la adoptamos?"
+  },
+  {
+   "speaker": "A",
+   "line": "¡Me parece genial! Yo siempre he tenido perro en casa de mis padres y lo echo muchísimo de menos."
+  },
+  {
+   "speaker": "C",
+   "line": "A ver, a mí me encantan los animales, pero un perro da mucho trabajo. Hay que sacarlo tres veces al día, llueva o haga sol."
+  },
+  {
+   "speaker": "B",
+   "line": "Ya lo sé, pero podemos organizarnos. Yo trabajo desde casa los lunes y los miércoles, así que esos días me encargo yo."
+  },
+  {
+   "speaker": "A",
+   "line": "Y yo salgo a correr todas las mañanas a las siete. Me la puedo llevar conmigo."
+  },
+  {
+   "speaker": "C",
+   "line": "¿Y el casero? En el contrato pone que no se permiten animales sin su permiso."
+  },
+  {
+   "speaker": "B",
+   "line": "Uy, no lo había pensado. Habrá que preguntarle."
+  },
+  {
+   "speaker": "A",
+   "line": "Yo le escribo esta tarde. Me llevo bien con él; seguro que dice que sí si le explicamos que es una perra tranquila."
+  },
+  {
+   "speaker": "C",
+   "line": "Otra cosa: el veterinario, el pienso, las vacunas… Eso cuesta dinero. ¿Cómo lo pagamos?"
+  },
+  {
+   "speaker": "B",
+   "line": "Entre los tres, como la luz y el agua. Calculo que serán unos veinte euros al mes por persona."
+  },
+  {
+   "speaker": "C",
+   "line": "Bueno, si es así, me parece razonable. Pero yo en agosto me voy un mes a Irlanda, que conste."
+  },
+  {
+   "speaker": "A",
+   "line": "No pasa nada, yo me quedo aquí todo el verano."
+  },
+  {
+   "speaker": "B",
+   "line": "Entonces, ¿qué? ¿Vamos el sábado a conocerla los tres?"
+  },
+  {
+   "speaker": "C",
+   "line": "Vale, pero no prometo nada. Primero quiero verla."
+  }
+ ],
+ "statements": [
+  {
+   "s": "Ya conoce al animal.",
+   "answer": "B",
+   "evidence": "vi una perrita preciosa"
+  },
+  {
+   "s": "Echa de menos tener un perro.",
+   "answer": "A",
+   "evidence": "lo echo muchísimo de menos"
+  },
+  {
+   "s": "Le preocupa el trabajo que supone tener un perro.",
+   "answer": "C",
+   "evidence": "un perro da mucho trabajo"
+  },
+  {
+   "s": "Recuerda una condición del contrato de alquiler.",
+   "answer": "C",
+   "evidence": "En el contrato pone que no se permiten animales sin su permiso."
+  },
+  {
+   "s": "Va a contactar con el dueño del piso.",
+   "answer": "A",
+   "evidence": "Yo le escribo esta tarde."
+  },
+  {
+   "s": "No estará en casa en agosto.",
+   "answer": "C",
+   "evidence": "yo en agosto me voy un mes a Irlanda"
+  },
+  {
+   "s": "Ha decidido adoptar a la perra sin haberla visto.",
+   "answer": "N",
+   "evidence": "Primero quiero verla."
+  }
+ ]
+}
