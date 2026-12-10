@@ -1086,5 +1086,166 @@
    "Te aconsejo que vayas en tren.",
    "Le escribo para quejarme del servicio."
   ]
+ },
+ {
+  "id": "orto-mayusculas",
+  "unit": 1,
+  "title": "Ortografía: mayúsculas y minúsculas",
+  "summary": "Spanish uses far fewer capital letters than English: days, months, seasons, languages and nationalities are lower case.",
+  "rules": [
+   "Lower case: days, months and seasons (el lunes, en marzo, en verano)",
+   "Lower case: languages and nationalities, also as nouns (el inglés, los españoles)",
+   "Lower case: titles and jobs (el rey, la ministra) and the generic word in a street name (la calle Feria)",
+   "Capital: names of people, places and institutions, and only the first word of a book or film title"
+  ],
+  "examples": [
+   "El lunes 3 de marzo empiezo un curso de francés.",
+   "He leído «Cien años de soledad»."
+  ]
+ },
+ {
+  "id": "orto-disyuntivas",
+  "unit": 2,
+  "title": "Ortografía: preguntas disyuntivas (¿…o…?)",
+  "summary": "An either/or question is one sentence: one ¿ at the start, one ? at the end and o between the options. o and y change before some sounds.",
+  "rules": [
+   "One question: ¿Vienes o te quedas? (both ¿ and ?, no comma before o)",
+   "o → u before a word starting with o- or ho-: siete u ocho, mujeres u hombres",
+   "y → e before a word starting with i- or hi-: padres e hijos (but agua y hielo)",
+   "o never takes an accent, not even between numbers: 2 o 3"
+  ],
+  "examples": [
+   "¿Prefieres té o café?",
+   "¿Lo quieres hoy u otro día?"
+  ]
+ },
+ {
+  "id": "orto-silaba-tonica",
+  "unit": 3,
+  "title": "Ortografía: la sílaba tónica y la tilde",
+  "summary": "Find the stressed syllable, then apply three rules (agudas, llanas, esdrújulas). Adding a syllable in the plural can add or remove the accent.",
+  "rules": [
+   "Agudas (stress on the last syllable) take an accent if they end in a vowel, -n or -s: café, camión, inglés",
+   "Llanas (second-to-last) take an accent if they do NOT end in a vowel, -n or -s: árbol, fácil, lápiz",
+   "Esdrújulas (third-to-last) always take an accent: música, rápido, teléfono",
+   "Plurals: examen → exámenes, joven → jóvenes, canción → canciones"
+  ],
+  "examples": [
+   "El examen de inglés es el miércoles.",
+   "Los jóvenes escuchan canciones en el móvil."
+  ]
+ },
+ {
+  "id": "orto-coma",
+  "unit": 4,
+  "title": "Ortografía: la coma",
+  "summary": "Commas mark extra information, the person you speak to, lists and many connectors, but never separate a subject from its verb.",
+  "rules": [
+   "No comma between subject and verb: Los vecinos del tercero han vuelto",
+   "Comma before pero and aunque: Quería ir, pero no pude",
+   "Comma after connectors at the start: Sin embargo, … / Además, …",
+   "The person you speak to goes between commas: Gracias, Pedro, por todo",
+   "Lists: pan, leche y huevos (no comma before y); extra information between two commas"
+  ],
+  "examples": [
+   "Mi hermana, que vive en Londres, viene en Navidad.",
+   "Quería ir a la fiesta, pero estaba muy cansado."
+  ]
+ },
+ {
+  "id": "orto-tilde-diacritica",
+  "unit": 5,
+  "title": "Ortografía: la tilde diacrítica",
+  "summary": "Some one-syllable words take an accent only to tell them apart from another word spelt the same way.",
+  "rules": [
+   "tú (you) / tu (your) · él (he) / el (the)",
+   "mí (me) / mi (my) · sí (yes) / si (if)",
+   "té (tea) / te (you) · sé (I know) / se (pronoun) · dé (give) / de (of)",
+   "más (more) has an accent; ti, fue, dio, vio never do"
+  ],
+  "examples": [
+   "Este regalo es para mí, no para ti.",
+   "¿Quieres un té? — Sí, gracias."
+  ]
+ },
+ {
+  "id": "orto-mismo-sonido",
+  "unit": 6,
+  "title": "Ortografía: mismo sonido, distintas letras",
+  "summary": "The same sound is written with different letters depending on the next vowel, so some verb forms and plurals change their spelling.",
+  "rules": [
+   "/k/: ca, que, qui, co, cu → buscar → busqué",
+   "/θ/: za, ce, ci, zo, zu → empezar → empecé, lápiz → lápices",
+   "hard g: ga, gue, gui, go, gu → llegar → llegué",
+   "gü when the u is pronounced before e or i: vergüenza, averigüé"
+  ],
+  "examples": [
+   "Ayer busqué piso y empecé un curso.",
+   "Me da vergüenza hablar en público."
+  ]
+ },
+ {
+  "id": "orto-dos-puntos",
+  "unit": 7,
+  "title": "Ortografía: los dos puntos",
+  "summary": "Use a colon after the greeting of a letter or email (never a comma), before someone's exact words and before an announced list.",
+  "rules": [
+   "Greetings: Querida Ana: / Estimado señor: / Hola, Juan: then start with a capital",
+   "Direct speech: Me dijo: «Llámame mañana»",
+   "Before an announced list: tres cosas: pan, leche y huevos",
+   "No colon between a verb and its object; after a colon in a sentence, lower case"
+  ],
+  "examples": [
+   "Estimada señora: Le escribo para pedirle información.",
+   "Mi madre me dijo: «No llegues tarde»."
+  ]
+ },
+ {
+  "id": "orto-interrogativos",
+  "unit": 9,
+  "title": "Ortografía: qué / que, cómo / como… (preguntas eco)",
+  "summary": "Question words take an accent in direct and indirect questions and in exclamations; as plain connectors they do not.",
+  "rules": [
+   "Questions and exclamations: ¿Qué quieres? ¡Qué calor!",
+   "Indirect questions too: No sé dónde vive / Pregúntale cuánto cuesta",
+   "No accent when linking clauses: Creo que viene / Te llamo cuando llegue",
+   "Echo questions: ¿Que dónde vivo? (first que without an accent) · por qué (why) vs porque (because)"
+  ],
+  "examples": [
+   "No sé dónde he dejado el móvil.",
+   "—¿Vienes? —¿Que si voy? ¡Claro!"
+  ]
+ },
+ {
+  "id": "orto-g-j",
+  "unit": 11,
+  "title": "Ortografía: ¿ge o jota?",
+  "summary": "Before e and i the same sound can be g or j. Word endings and verb patterns tell you which.",
+  "rules": [
+   "-aje and -jero/-jera with j: viaje, garaje, extranjero",
+   "-gía, -gente with g: biología, urgente, gente",
+   "Verbs in -ger/-gir: g → j before a/o: coger → cojo, elegir → elijo",
+   "Preterites with j: dije, traje, dijeron (not dijieron)"
+  ],
+  "examples": [
+   "Mi vecino extranjero se va de viaje.",
+   "Siempre elijo la misma película."
+  ]
+ },
+ {
+  "id": "orto-b-v",
+  "unit": 12,
+  "title": "Ortografía: ¿be o uve?",
+  "summary": "b and v sound the same in Spanish; a few patterns cover most words.",
+  "rules": [
+   "Imperfecto -aba and iba: hablaba, íbamos",
+   "b before a consonant and after m: problema, blanco, también",
+   "v after n: invierno, enviar",
+   "Verbs in -bir take b (except hervir, servir, vivir); adjectives in -avo, -eve, -ivo… take v: nuevo, activo"
+  ],
+  "examples": [
+   "Cuando era pequeño, jugaba en la calle.",
+   "En invierno también escribo postales."
+  ]
  }
 ]

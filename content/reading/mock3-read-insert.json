@@ -1,0 +1,103 @@
+{
+ "id": "mock3-read-insert",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "read-insert",
+ "topic": "tecnología, salud",
+ "title": "Un mes sin redes sociales",
+ "text": [
+  "El pasado mes de marzo, Javier Soto, un periodista de treinta y un años, decidió hacer un experimento: pasar treinta días sin redes sociales. {{1}} «Miraba el móvil más de cien veces al día y me sentía cansado sin saber por qué», explica.",
+  "Los primeros días fueron los más difíciles. {{2}} Varias veces se sorprendió a sí mismo desbloqueando el teléfono sin ningún motivo, solo por costumbre. «Era lo primero que hacía al despertarme y lo último antes de dormir», reconoce.",
+  "Para resistir la tentación, Javier tomó algunas medidas. {{3}} También se compró un despertador para no tener que dormir con el móvil en la mesilla.",
+  "Al cabo de una semana, empezó a notar cambios. {{4}} Volvió a leer novelas, algo que no hacía desde la universidad, y empezó a quedar más con sus amigos en persona. Incluso se apuntó a un club de senderismo que se reúne los domingos.",
+  "Sin embargo, no todo fue positivo. {{5}} Además, se perdió varias celebraciones porque las invitaciones se habían enviado por un grupo del que había salido.",
+  "Los expertos explican que la experiencia de Javier es muy común. {{6}} Cada «me gusta» produce una pequeña sensación de placer que nos hace volver una y otra vez. Por eso recomiendan no tanto eliminarlas por completo como aprender a usarlas con moderación, por ejemplo, desactivando las notificaciones.",
+  "Hoy Javier ha vuelto a las redes, pero de otra manera. {{7}} «No se trata de odiar la tecnología, sino de que sea ella la que trabaje para ti, y no al revés», concluye."
+ ],
+ "fragments": [
+  {
+   "id": "A",
+   "text": "La idea se le ocurrió después de calcular cuánto tiempo pasaba cada día con el móvil."
+  },
+  {
+   "id": "B",
+   "text": "Su mano buscaba el teléfono de forma automática, como si tuviera vida propia."
+  },
+  {
+   "id": "C",
+   "text": "Primero, borró las aplicaciones del teléfono y cerró la sesión en el ordenador."
+  },
+  {
+   "id": "D",
+   "text": "Dormía mejor y tenía mucho más tiempo libre del que imaginaba."
+  },
+  {
+   "id": "E",
+   "text": "En su trabajo, por ejemplo, a veces no se enteraba de noticias que todos sus compañeros ya conocían."
+  },
+  {
+   "id": "F",
+   "text": "Las redes están diseñadas para que pasemos en ellas el mayor tiempo posible."
+  },
+  {
+   "id": "G",
+   "text": "Solo las mira una vez al día, por la tarde, y nunca durante las comidas."
+  },
+  {
+   "id": "H",
+   "text": "Por eso decidió no volver a usar el móvil nunca más."
+  },
+  {
+   "id": "I",
+   "text": "Sus amigos, en cambio, le escribían cartas todas las semanas."
+  },
+  {
+   "id": "J",
+   "text": "Al final del mes, había ganado mucho dinero con su blog."
+  }
+ ],
+ "gaps": [
+  {
+   "n": 1,
+   "answer": "A",
+   "clue": "La idea",
+   "why": "«La idea» picks up the experiment; the quote about checking his phone 100 times a day explains it."
+  },
+  {
+   "n": 2,
+   "answer": "B",
+   "clue": "de forma automática",
+   "why": "«de forma automática» matches «solo por costumbre» in the next sentence."
+  },
+  {
+   "n": 3,
+   "answer": "C",
+   "clue": "Primero",
+   "why": "«Primero…» starts the list of measures; «También» adds the next one."
+  },
+  {
+   "n": 4,
+   "answer": "D",
+   "clue": "cambios",
+   "why": "The fragment names the first changes; the next sentence adds more (novels, friends)."
+  },
+  {
+   "n": 5,
+   "answer": "E",
+   "clue": "por ejemplo",
+   "why": "An example of the negative side; «Además» then adds a second problem."
+  },
+  {
+   "n": 6,
+   "answer": "F",
+   "clue": "eliminarlas",
+   "why": "«eliminarlas / usarlas» need «las redes» to be mentioned just before."
+  },
+  {
+   "n": 7,
+   "answer": "G",
+   "clue": "Solo las mira",
+   "why": "«de otra manera» is explained by how he uses them now: once a day."
+  }
+ ]
+}

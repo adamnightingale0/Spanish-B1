@@ -1,0 +1,103 @@
+{
+ "id": "mock1-read-insert",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "read-insert",
+ "topic": "vida en la ciudad",
+ "title": "Huertos en las azoteas",
+ "text": [
+  "En muchos edificios de las ciudades españolas, la azotea es un espacio olvidado: un lugar para tender la ropa, colocar las antenas y poco más. {{1}} En Sevilla, Valencia o Barcelona, cada vez más comunidades de vecinos están convirtiendo esos metros cuadrados en pequeños huertos.",
+  "La idea surgió en un bloque del barrio de Triana hace cinco años. {{2}} Hoy cultivan tomates, lechugas, pimientos y hierbas aromáticas en cajas de madera, y los vecinos se turnan para regar.",
+  "Los beneficios no son solo para el estómago. {{3}} Varios estudios han demostrado que las plantas en los tejados reducen la temperatura de los pisos de abajo, algo muy importante en una ciudad donde en verano se superan los cuarenta grados.",
+  "El huerto ha cambiado, además, la relación entre los vecinos. {{4}} «Antes nos cruzábamos en el ascensor y ni nos saludábamos. Ahora quedamos los domingos para trabajar juntos y después comemos lo que hemos recogido», cuenta Antonio, uno de los participantes.",
+  "Antes de empezar, sin embargo, hay que tomar algunas precauciones. {{5}} Si el edificio es antiguo, conviene pedir a un arquitecto que compruebe que el techo puede soportar ese peso. También es necesario impermeabilizar bien el suelo para evitar goteras.",
+  "Algunos ayuntamientos han decidido apoyar estas iniciativas. {{6}} A cambio, las comunidades se comprometen a organizar talleres abiertos para los colegios del barrio.",
+  "Para quienes no tienen azotea, también hay alternativas. {{7}} Lo importante, dicen los expertos, es empezar poco a poco: unas macetas con perejil o albahaca ya permiten comer algo cultivado por uno mismo."
+ ],
+ "fragments": [
+  {
+   "id": "A",
+   "text": "Pero eso está empezando a cambiar."
+  },
+  {
+   "id": "B",
+   "text": "Una vecina jubilada propuso aprovechar la azotea y, al principio, solo se apuntaron tres familias."
+  },
+  {
+   "id": "C",
+   "text": "También el edificio sale ganando."
+  },
+  {
+   "id": "D",
+   "text": "Personas que vivían puerta con puerta desde hacía años han empezado a conocerse."
+  },
+  {
+   "id": "E",
+   "text": "La tierra mojada pesa mucho más de lo que parece."
+  },
+  {
+   "id": "F",
+   "text": "Ofrecen ayudas económicas para comprar el material y asesoramiento gratuito de expertos en agricultura."
+  },
+  {
+   "id": "G",
+   "text": "Un balcón soleado o incluso una ventana son suficientes para cultivar algunas plantas."
+  },
+  {
+   "id": "H",
+   "text": "Por eso, la mayoría de las comunidades ha prohibido subir a la azotea."
+  },
+  {
+   "id": "I",
+   "text": "Sin embargo, los tomates no crecen bien en las ciudades del sur."
+  },
+  {
+   "id": "J",
+   "text": "Los vecinos más jóvenes, en cambio, se negaron a participar desde el primer día."
+  }
+ ],
+ "gaps": [
+  {
+   "n": 1,
+   "answer": "A",
+   "clue": "Pero eso",
+   "why": "«eso» refers to the forgotten roof; «Pero» introduces the change that the next sentence describes."
+  },
+  {
+   "n": 2,
+   "answer": "B",
+   "clue": "al principio",
+   "why": "«al principio» (only three families) contrasts with «Hoy» in the next sentence."
+  },
+  {
+   "n": 3,
+   "answer": "C",
+   "clue": "También",
+   "why": "«no son solo para el estómago» → «También el edificio sale ganando»; the next sentence explains how (cooler flats)."
+  },
+  {
+   "n": 4,
+   "answer": "D",
+   "clue": "puerta con puerta",
+   "why": "Neighbours getting to know each other is illustrated by Antonio's quote about the lift."
+  },
+  {
+   "n": 5,
+   "answer": "E",
+   "clue": "ese peso",
+   "why": "«ese peso» in the next sentence needs something heavy mentioned before: the wet soil."
+  },
+  {
+   "n": 6,
+   "answer": "F",
+   "clue": "A cambio",
+   "why": "«A cambio» (in return) needs something the councils give first: money and advice."
+  },
+  {
+   "n": 7,
+   "answer": "G",
+   "clue": "también hay alternativas",
+   "why": "The alternatives to a roof: a balcony or a window; the pots of parsley continue the idea."
+  }
+ ]
+}

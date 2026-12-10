@@ -1,0 +1,103 @@
+{
+ "id": "mock2-read-insert",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "read-insert",
+ "topic": "transporte, vida en la ciudad",
+ "title": "En bici al trabajo",
+ "text": [
+  "Hace quince años, ver a alguien ir en bicicleta a la oficina en una ciudad española era casi una rareza. {{1}} Hoy, en ciudades como Sevilla, Valencia o Vitoria, miles de personas pedalean cada mañana para ir a trabajar.",
+  "El gran cambio llegó con las infraestructuras. {{2}} Sevilla, por ejemplo, construyó más de ochenta kilómetros de carril bici en muy poco tiempo, y el número de ciclistas se multiplicó. Otras ciudades siguieron su ejemplo poco después.",
+  "Las ventajas son evidentes. {{3}} Además, quien va en bici no pierde tiempo buscando aparcamiento ni se queda atrapado en los atascos de las horas punta. Y, según los médicos, media hora de pedaleo al día reduce el riesgo de muchas enfermedades.",
+  "Algunas empresas han decidido animar a sus trabajadores. {{4}} Otras pagan una pequeña cantidad al mes a quienes dejan el coche en casa. Hay incluso empresas que organizan concursos para ver qué departamento recorre más kilómetros al año.",
+  "No obstante, todavía quedan obstáculos. {{5}} En verano, con temperaturas de más de cuarenta grados, pedalear al mediodía puede ser un sacrificio, y no todos los edificios tienen un lugar seguro para dejar la bici.",
+  "También hay conflictos con los peatones. {{6}} Por eso, los ayuntamientos insisten en que las bicis deben circular por el carril bici o por la calzada, nunca por las aceras.",
+  "Las bicicletas eléctricas podrían ser la solución para muchos. {{7}} Gracias a ellas, personas que viven lejos del centro o que no están en forma ya no tienen excusa. Eso sí, son bastante más caras, y algunos ayuntamientos ya ofrecen ayudas para comprarlas."
+ ],
+ "fragments": [
+  {
+   "id": "A",
+   "text": "Las calles estaban pensadas para los coches y apenas había carriles bici."
+  },
+  {
+   "id": "B",
+   "text": "Cuando una ciudad ofrece vías seguras y conectadas, la gente se anima a usar la bici."
+  },
+  {
+   "id": "C",
+   "text": "La bicicleta no contamina, es barata y permite hacer ejercicio sin ir al gimnasio."
+  },
+  {
+   "id": "D",
+   "text": "Unas instalan duchas y aparcamientos vigilados para las bicicletas."
+  },
+  {
+   "id": "E",
+   "text": "El clima es uno de ellos, sobre todo en el sur."
+  },
+  {
+   "id": "F",
+   "text": "Muchos se quejan de los ciclistas que van demasiado rápido por las aceras."
+  },
+  {
+   "id": "G",
+   "text": "Con un pequeño motor, permiten subir cuestas y recorrer largas distancias sin cansarse."
+  },
+  {
+   "id": "H",
+   "text": "Por este motivo, la venta de coches no ha dejado de subir desde entonces."
+  },
+  {
+   "id": "I",
+   "text": "Los conductores, en cambio, nunca han tenido problemas con los ciclistas."
+  },
+  {
+   "id": "J",
+   "text": "Sin embargo, la mayoría de los trabajadores prefiere ir andando."
+  }
+ ],
+ "gaps": [
+  {
+   "n": 1,
+   "answer": "A",
+   "clue": "estaban pensadas para los coches",
+   "why": "It explains why cycling to work was rare; «Hoy» then contrasts the past with the present."
+  },
+  {
+   "n": 2,
+   "answer": "B",
+   "clue": "por ejemplo",
+   "why": "A general claim (safe lanes → more cyclists) that Seville then illustrates «por ejemplo»."
+  },
+  {
+   "n": 3,
+   "answer": "C",
+   "clue": "Además",
+   "why": "It lists the obvious advantages; «Además» adds more (no parking, no traffic jams)."
+  },
+  {
+   "n": 4,
+   "answer": "D",
+   "clue": "Otras",
+   "why": "«Unas… Otras…» splits the companies into two groups."
+  },
+  {
+   "n": 5,
+   "answer": "E",
+   "clue": "uno de ellos",
+   "why": "«uno de ellos» = one of the obstacles; the next sentence describes the summer heat."
+  },
+  {
+   "n": 6,
+   "answer": "F",
+   "clue": "Por eso",
+   "why": "«Muchos» are the pedestrians; «Por eso» gives the councils' response (no bikes on pavements)."
+  },
+  {
+   "n": 7,
+   "answer": "G",
+   "clue": "Gracias a ellas",
+   "why": "«ellas» = electric bikes; the motor explains why distance and fitness no longer matter."
+  }
+ ]
+}

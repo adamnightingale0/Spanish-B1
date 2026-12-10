@@ -1,0 +1,101 @@
+{
+ "id": "mock3-read-match",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "read-match",
+ "topic": "trabajo",
+ "title": "Trabajos para estudiantes",
+ "instruction": "Lee ocho ofertas de trabajo y los perfiles de diez estudiantes. Elige la oferta más adecuada para cada estudiante. Hay dos estudiantes que no tienen oferta.",
+ "profiles": [
+  {
+   "id": "A",
+   "text": "Elena estudia Magisterio, le encantan los niños y tiene las tardes libres durante el curso."
+  },
+  {
+   "id": "B",
+   "text": "Iván solo puede trabajar los fines de semana porque tiene clases de lunes a viernes."
+  },
+  {
+   "id": "C",
+   "text": "Clara habla inglés y francés y quiere practicarlos con gente de otros países."
+  },
+  {
+   "id": "D",
+   "text": "Mario tiene carné de conducir y coche propio, y busca un trabajo con horario flexible."
+  },
+  {
+   "id": "E",
+   "text": "Sara estudia Diseño y quiere ganar experiencia profesional para su currículum."
+  },
+  {
+   "id": "F",
+   "text": "Raúl es muy deportista y le gustaría trabajar al aire libre en verano."
+  },
+  {
+   "id": "G",
+   "text": "Natalia prefiere trabajar desde casa porque vive lejos del centro."
+  },
+  {
+   "id": "H",
+   "text": "Pedro estudia Medicina y quiere un trabajo relacionado con la salud."
+  },
+  {
+   "id": "I",
+   "text": "Lucía es muy tímida y prefiere un trabajo en el que no tenga que hablar con clientes."
+  },
+  {
+   "id": "J",
+   "text": "Óscar quiere un contrato de jornada completa para todo el año."
+  }
+ ],
+ "texts": [
+  {
+   "title": "Monitor de comedor",
+   "text": "Colegio busca estudiante para cuidar a alumnos de primaria a la hora de comer y ayudarles con los deberes, de 14:00 a 17:00.",
+   "answer": "A",
+   "evidence": "ayudarles con los deberes, de 14:00 a 17:00"
+  },
+  {
+   "title": "Dependiente de fin de semana",
+   "text": "Tienda del centro comercial necesita personal para sábados y domingos. No se necesita experiencia.",
+   "answer": "B",
+   "evidence": "necesita personal para sábados y domingos"
+  },
+  {
+   "title": "Recepción de albergue",
+   "text": "Albergue juvenil en el casco antiguo busca recepcionista con idiomas para atender a viajeros de todo el mundo. Turnos de mañana o de tarde.",
+   "answer": "C",
+   "evidence": "busca recepcionista con idiomas para atender a viajeros de todo el mundo"
+  },
+  {
+   "title": "Reparto a domicilio",
+   "text": "Supermercado ecológico busca repartidores con vehículo propio. Tú eliges las horas que quieres trabajar cada semana.",
+   "answer": "D",
+   "evidence": "Tú eliges las horas que quieres trabajar cada semana."
+  },
+  {
+   "title": "Prácticas en agencia",
+   "text": "Agencia de publicidad ofrece prácticas de seis meses para estudiantes de Diseño Gráfico. Trabajarás en campañas reales para clientes importantes.",
+   "answer": "E",
+   "evidence": "ofrece prácticas de seis meses para estudiantes de Diseño Gráfico"
+  },
+  {
+   "title": "Monitor de campamento",
+   "text": "Campamento de verano en la sierra busca monitores para organizar rutas, juegos y deportes con chicos de 12 a 16 años. Julio y agosto.",
+   "answer": "F",
+   "evidence": "busca monitores para organizar rutas, juegos y deportes"
+  },
+  {
+   "title": "Revisión de textos",
+   "text": "Empresa de software busca estudiantes para revisar los textos de su aplicación. Trabajo cien por cien a distancia, con tu propio ordenador.",
+   "answer": "G",
+   "evidence": "Trabajo cien por cien a distancia"
+  },
+  {
+   "title": "Inventario en almacén",
+   "text": "Almacén de libros necesita personal para contar y ordenar el material antes del inicio del curso. Trabajo tranquilo, sin atención al público.",
+   "answer": "I",
+   "evidence": "sin atención al público"
+  }
+ ]
+}

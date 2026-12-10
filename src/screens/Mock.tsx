@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
 import { useApp, navigate } from '../state';
-import { examProfile, writingSets } from '../lib/content';
+import { examProfile, writingSets, mockPaper, mockSets } from '../lib/content';
 import { evaluateWritten, type Skill } from '../lib/exam';
 import { loadMockState, saveMockState, clearMockState, loadDraft, saveDraft } from '../lib/db';
-import { SKILL_SHORT } from '../lib/skills';
+import { SKILL_SHORT, pickMockSet } from '../lib/skills';
 import { WRITING_MINUTES, countWords } from '../lib/writing';
 import { PaperPage } from './Skills';
 import { WritingEditor, WritingReview, useDraft, scoreDraft } from './Writing';
@@ -16,6 +16,10 @@ interface MockState {
   stage: Stage;
   scores: Partial<Record<Skill, number>>;
   set: number;
+  /** Reading and listening texts held back for mocks (absent in mocks saved before mock sets existed). */
+  mockSet?: number;
+  /** The mock set had been taken before: the texts are already known. */
+  repeat?: boolean;
   choice: string | null;
   breakStart?: number;
   writingStart?: number;
@@ -34,7 +38,8 @@ export function MockPage() {
       const usedSets = new Map<number, number>();
       for (const r of app.skills) if (r.mock && r.skill === 'writing') usedSets.set(Number(r.taskId.match(/-0?(\d+)/)?.[1] ?? 0), r.ts);
       const set = [...writingSets].sort((a, b) => (usedSets.get(a.set) ?? 0) - (usedSets.get(b.set) ?? 0))[0]?.set ?? 1;
-      setM({ id: Date.now(), stage: 'intro', scores: {}, set, choice: null });
+      const ms = pickMockSet(app.skills);
+      setM({ id: Date.now(), stage: 'intro', scores: {}, set, mockSet: ms?.set, repeat: ms?.repeat, choice: null });
     });
   }, []);
   if (!m) return <div class="screen muted">Cargando…</div>;
@@ -56,6 +61,20 @@ export function MockPage() {
           </a>
           <h1>Simulacro escrito completo</h1>
           <p class="muted">{examProfile.name}</p>
+          {m.mockSet !== undefined &&
+            (m.repeat ? (
+              <div class="banner">
+                Ya has hecho los {mockSets.length} simulacros con textos nuevos. Este repite las lecturas y audiciones del simulacro {m.mockSet}, así que tu
+                nota de lectura y audición puede salir más alta de lo real.
+              </div>
+            ) : (
+              <p class="small">
+                <b>
+                  Simulacro {m.mockSet} de {mockSets.length}
+                </b>{' '}
+                · lecturas y audiciones nuevas, que no salen en la práctica.
+              </p>
+            ))}
           <div class="card">
             <p>1. Comprensión de lectura · 60 min</p>
             <p>2. Comprensión auditiva · ~30 min</p>
@@ -72,9 +91,9 @@ export function MockPage() {
         </div>
       );
     case 'reading':
-      return <PaperPage key="r" skill="reading" onComplete={(f) => update({ stage: 'listening', scores: { ...m.scores, reading: f } })} />;
+      return <PaperPage key="r" skill="reading" fixedTasks={m.mockSet !== undefined ? mockPaper(m.mockSet, 'reading') : undefined} onComplete={(f) => update({ stage: 'listening', scores: { ...m.scores, reading: f } })} />;
     case 'listening':
-      return <PaperPage key="l" skill="listening" onComplete={(f) => update({ stage: 'break', breakStart: Date.now(), scores: { ...m.scores, listening: f } })} />;
+      return <PaperPage key="l" skill="listening" fixedTasks={m.mockSet !== undefined ? mockPaper(m.mockSet, 'listening') : undefined} onComplete={(f) => update({ stage: 'break', breakStart: Date.now(), scores: { ...m.scores, listening: f } })} />;
     case 'break':
       return (
         <div class="screen no-tabs" style={{ textAlign: 'center' }}>

@@ -1,0 +1,76 @@
+{
+ "id": "mock1-listen-reply",
+ "mockSet": 1,
+ "unit": 0,
+ "taskFormat": "listen-reply",
+ "title": "Simulacro 1 · Monólogos breves",
+ "voiceRate": 1,
+ "items": [
+  {
+   "speaker": "F",
+   "script": "¡Por fin! Después de seis meses buscando, mañana firmo el contrato del piso nuevo. Tiene terraza y está al lado del trabajo.",
+   "options": [
+    "¡Qué bien! Ya me enseñarás la terraza.",
+    "¡Qué pena! Seguro que encuentras algo pronto.",
+    "Yo siempre firmo con bolígrafo azul."
+   ],
+   "answer": 0,
+   "why": "Good news (she has found a flat) → share her happiness."
+  },
+  {
+   "speaker": "M",
+   "script": "Perdone, ¿sabe si la farmacia de la plaza abre los domingos? Es que necesito comprar algo para la fiebre.",
+   "options": [
+    "Sí, ayer tuve mucha fiebre.",
+    "Creo que no, pero hay una de guardia al lado del hospital.",
+    "No, gracias, no tomo pastillas."
+   ],
+   "answer": 1,
+   "why": "He asks for information → answer and offer an alternative."
+  },
+  {
+   "speaker": "F",
+   "script": "Lo siento, pero al final no voy a poder ir a tu cena del sábado. Me ha surgido un viaje de trabajo de última hora.",
+   "options": [
+    "¡Genial! Te espero a las nueve.",
+    "¿A qué hora sale tu cena?",
+    "Vaya, qué pena. Bueno, ya quedaremos otro día."
+   ],
+   "answer": 2,
+   "why": "She cancels → express regret and suggest another time."
+  },
+  {
+   "speaker": "M",
+   "script": "¿Me dejas tu cargador un momento? Me he quedado sin batería y tengo que llamar a mi madre.",
+   "options": [
+    "Claro, tómalo. Está en mi mochila.",
+    "No, mi madre está bien, gracias.",
+    "Sí, yo también tengo batería."
+   ],
+   "answer": 0,
+   "why": "A request → lend it."
+  },
+  {
+   "speaker": "F",
+   "script": "Estoy pensando en apuntarme a clases de baile, pero me da un poco de vergüenza, porque no he bailado nunca.",
+   "options": [
+    "Sí, es una vergüenza que suban tanto los precios.",
+    "¡Anímate! Todo el mundo empieza sin saber.",
+    "Pues yo bailé anoche hasta las tres."
+   ],
+   "answer": 1,
+   "why": "She hesitates → encourage her. «Es una vergüenza» (it's a disgrace) is a trap with the same word."
+  },
+  {
+   "speaker": "M",
+   "script": "Te aviso de que mañana no hay clase porque el profesor está enfermo. La recuperamos el jueves a la misma hora.",
+   "options": [
+    "¡Que te mejores pronto!",
+    "Sí, el profesor es muy simpático.",
+    "Vale, gracias por avisar. Nos vemos el jueves."
+   ],
+   "answer": 2,
+   "why": "Information → thank him and confirm. «¡Que te mejores!» would be for the speaker, but it's the teacher who is ill."
+  }
+ ]
+}

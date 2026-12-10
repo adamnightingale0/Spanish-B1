@@ -1,0 +1,101 @@
+{
+ "id": "mock2-read-match",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "read-match",
+ "topic": "ocio, medios",
+ "title": "Podcasts para todos los gustos",
+ "instruction": "Lee la descripción de ocho podcasts y los perfiles de diez personas. Elige el podcast más adecuado para cada persona. Hay dos personas que no tienen podcast.",
+ "profiles": [
+  {
+   "id": "A",
+   "text": "Álvaro prepara unas oposiciones y quiere repasar la historia de España mientras va en el coche."
+  },
+  {
+   "id": "B",
+   "text": "Lola quiere aprender a ahorrar y entender mejor cómo funcionan los bancos y las hipotecas."
+  },
+  {
+   "id": "C",
+   "text": "Ernesto tiene insomnio y busca algo tranquilo para escuchar en la cama."
+  },
+  {
+   "id": "D",
+   "text": "Paula es muy aficionada al fútbol y quiere estar al día de todas las noticias de la liga."
+  },
+  {
+   "id": "E",
+   "text": "Diego estudia inglés y necesita escuchar conversaciones sencillas y lentas."
+  },
+  {
+   "id": "F",
+   "text": "Inma necesita ideas de recetas rápidas porque llega muy tarde a casa del trabajo."
+  },
+  {
+   "id": "G",
+   "text": "Rubén acaba de ser padre y tiene muchas dudas sobre el sueño y la alimentación del bebé."
+  },
+  {
+   "id": "H",
+   "text": "Celia es muy aficionada a los crímenes reales y a los misterios sin resolver."
+  },
+  {
+   "id": "I",
+   "text": "Hernán quiere escuchar entrevistas con personas que han montado su propia empresa."
+  },
+  {
+   "id": "J",
+   "text": "Noelia busca un programa de humor para reírse mientras hace ejercicio en el gimnasio."
+  }
+ ],
+ "texts": [
+  {
+   "title": "Siglos en veinte minutos",
+   "text": "Cada episodio repasa un momento clave del pasado de España, desde los romanos hasta la Transición, explicado de forma clara y en menos de veinte minutos.",
+   "answer": "A",
+   "evidence": "repasa un momento clave del pasado de España"
+  },
+  {
+   "title": "Bolsillo sano",
+   "text": "Una economista responde a las dudas de los oyentes: cómo hacer un presupuesto, qué preguntar antes de firmar una hipoteca o cómo evitar las comisiones del banco.",
+   "answer": "B",
+   "evidence": "qué preguntar antes de firmar una hipoteca"
+  },
+  {
+   "title": "Voces de noche",
+   "text": "Relatos leídos con voz suave y música de fondo, sin sobresaltos ni finales inesperados. Pensado para escuchar con la luz apagada.",
+   "answer": "C",
+   "evidence": "Pensado para escuchar con la luz apagada."
+  },
+  {
+   "title": "Easy Talk",
+   "text": "Dos profesores nativos mantienen diálogos cotidianos en inglés —en la tienda, en el médico, en el aeropuerto— hablando despacio y explicando las expresiones.",
+   "answer": "E",
+   "evidence": "hablando despacio y explicando las expresiones"
+  },
+  {
+   "title": "La cena en quince",
+   "text": "Cada semana, un cocinero propone platos que se preparan en un cuarto de hora con ingredientes de cualquier supermercado.",
+   "answer": "F",
+   "evidence": "platos que se preparan en un cuarto de hora"
+  },
+  {
+   "title": "Primeros meses",
+   "text": "Una pediatra y una matrona contestan a las preguntas más frecuentes de las familias primerizas: cólicos, siestas, lactancia y primeras papillas.",
+   "answer": "G",
+   "evidence": "contestan a las preguntas más frecuentes de las familias primerizas"
+  },
+  {
+   "title": "Expediente abierto",
+   "text": "Una periodista investiga desapariciones y casos policiales que nunca se resolvieron, con documentos, testigos y entrevistas a los investigadores.",
+   "answer": "H",
+   "evidence": "casos policiales que nunca se resolvieron"
+  },
+  {
+   "title": "De cero a empresa",
+   "text": "Conversaciones con personas que dejaron su trabajo para crear su propio negocio: cómo empezaron, qué errores cometieron y qué aprendieron.",
+   "answer": "I",
+   "evidence": "personas que dejaron su trabajo para crear su propio negocio"
+  }
+ ]
+}

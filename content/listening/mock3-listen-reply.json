@@ -1,0 +1,76 @@
+{
+ "id": "mock3-listen-reply",
+ "mockSet": 3,
+ "unit": 0,
+ "taskFormat": "listen-reply",
+ "title": "Simulacro 3 · Monólogos breves",
+ "voiceRate": 1,
+ "items": [
+  {
+   "speaker": "F",
+   "script": "¿Sabes qué? Mi hermano y su novia se casan en junio y me han pedido que sea la madrina.",
+   "options": [
+    "Vaya, lo siento mucho.",
+    "No, gracias, no me gustan las bodas.",
+    "¡Qué ilusión! Seguro que lo haces genial."
+   ],
+   "answer": 2,
+   "why": "Big, happy news → show excitement and support."
+  },
+  {
+   "speaker": "M",
+   "script": "¿Has visto mis llaves? Juraría que las dejé encima de la mesa y ahora no las encuentro por ningún lado.",
+   "options": [
+    "Creo que están en el bolsillo de tu chaqueta.",
+    "No, yo no tengo coche.",
+    "Sí, la mesa es de cristal."
+   ],
+   "answer": 0,
+   "why": "He's looking for his keys → help him find them."
+  },
+  {
+   "speaker": "F",
+   "script": "Perdone que le moleste, pero ¿podría cambiarme el asiento? Es que quiero sentarme al lado de mi hijo.",
+   "options": [
+    "No me molesta el ruido.",
+    "Claro, no hay problema. Siéntese aquí.",
+    "Sí, su hijo es muy guapo."
+   ],
+   "answer": 1,
+   "why": "A polite request → agree."
+  },
+  {
+   "speaker": "M",
+   "script": "Al final no me han dado la beca. Llevaba todo el año esperándola y ahora no sé si podré seguir estudiando.",
+   "options": [
+    "¡Enhorabuena! Te lo has ganado.",
+    "Yo también llevo todo el año estudiando.",
+    "Vaya, cuánto lo siento. ¿Puedo ayudarte en algo?"
+   ],
+   "answer": 2,
+   "why": "Bad news → show sympathy and offer help."
+  },
+  {
+   "speaker": "F",
+   "script": "¿A ti qué te parece mejor para el regalo de Ana: un libro o unas entradas para el teatro?",
+   "options": [
+    "Yo le regalaría las entradas, que le encanta el teatro.",
+    "Ana cumple treinta y cinco años.",
+    "Sí, me parece muy bien."
+   ],
+   "answer": 0,
+   "why": "She asks you to choose between two options → pick one and say why. «Sí» doesn't answer an either/or question."
+  },
+  {
+   "speaker": "M",
+   "script": "Mañana empiezo a trabajar en el hospital y tengo que estar allí a las siete. Me da miedo quedarme dormido.",
+   "options": [
+    "Yo me levanté ayer a las siete.",
+    "Ponte dos alarmas, por si acaso.",
+    "¡Que te mejores pronto!"
+   ],
+   "answer": 1,
+   "why": "He's worried → give practical advice. He works at the hospital; he isn't ill."
+  }
+ ]
+}
