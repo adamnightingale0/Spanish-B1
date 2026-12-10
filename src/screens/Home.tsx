@@ -16,7 +16,7 @@ export function Home() {
   const { settings, attempts } = app;
   const days = daysUntil(settings.examDate);
   const lastItems = lastByItem(attempts);
-  const vq = buildQueue(vocabCards, app.srs, settings.classUnit);
+  const vq = buildQueue(vocabCards, app.srs);
   const vocabAvailable = vq.due.length + vq.fresh.length;
   const toReview = [...lastItems.entries()].filter(([id, a]) => !a.correct && itemById.has(id)).length;
   const focusM = focusMasteryValue(attempts, settings.focus);
@@ -108,7 +108,7 @@ export function Home() {
         ▶ Sesión de hoy · {settings.sessionMinutes} min
       </button>
       <p class="tiny muted" style={{ textAlign: 'center' }}>
-        Vocabulario + foco + puntos débiles + unidad {settings.classUnit} + repaso de todas las unidades{toReview ? ` · ${toReview} fallos pendientes` : ''}
+        Vocabulario + foco + puntos débiles + repaso equilibrado de todas las unidades{toReview ? ` · ${toReview} fallos pendientes` : ''}
       </p>
 
       {settings.focus !== 'none' && (

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { useApp } from '../state';
-import { units, grammarPoints, unitLabel, CONTENT_VERSION } from '../lib/content';
+import { grammarPoints, CONTENT_VERSION } from '../lib/content';
 import { exportBackup, importBackup, resetAll, requestPersistence, saveBook, removeBook, loadBook } from '../lib/db';
 import { closeBook } from '../lib/book';
 import { spanishVoices, speak, ttsSupported } from '../lib/tts';
@@ -76,18 +76,6 @@ export function SettingsScreen() {
       <label class="field">
         <span>Fecha del examen escrito</span>
         <input type="date" value={s.examDate} onChange={(e) => updateSettings({ examDate: e.currentTarget.value || '2027-01-18' })} />
-      </label>
-      <label class="field">
-        <span>Unidad de tu clase («tu clase está aquí»)</span>
-        <select value={String(s.classUnit)} onChange={(e) => updateSettings({ classUnit: Number(e.currentTarget.value) })}>
-          {units
-            .filter((u) => u.unit > 0)
-            .map((u) => (
-              <option value={String(u.unit)}>
-                {unitLabel(u.unit)} · {u.title}
-              </option>
-            ))}
-        </select>
       </label>
       <label class="field">
         <span>Foco</span>

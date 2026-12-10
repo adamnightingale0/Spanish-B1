@@ -4,7 +4,7 @@ import { buildDrill, masteryByPoint } from '../lib/session';
 import { BookRef, Header, MasteryBar, Speak } from '../components/common';
 
 export function Units() {
-  const { settings, attempts } = useApp();
+  const { attempts } = useApp();
   const m = masteryByPoint(attempts);
   return (
     <div class="screen">
@@ -12,13 +12,12 @@ export function Units() {
         <p class="muted small">Aula Internacional Plus 3 · todas las unidades disponibles desde el principio.</p>
       </Header>
       {units.map((u) => (
-        <div class={`card tap ${u.unit === settings.classUnit ? 'highlight' : ''}`} onClick={() => navigate(`units/${u.unit}`)}>
+        <div class="card tap" onClick={() => navigate(`units/${u.unit}`)}>
           <div class="row spread">
             <b>
               {u.unit ? `${u.unit}. ` : ''}
               {u.title}
             </b>
-            {u.unit === settings.classUnit && <span class="pill accent">📍 Tu clase está aquí</span>}
           </div>
           <p class="small muted">{u.theme}</p>
           <div class="stack" style={{ marginTop: 8 }}>

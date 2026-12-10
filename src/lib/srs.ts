@@ -45,7 +45,7 @@ export interface Queue {
  * Cards due now (oldest first, capped at 150 reviews a day) plus up to 15 new cards a day.
  * New cards come from the class unit first, then the other units in order.
  */
-export function buildQueue(cards: VocabCard[], records: SrsRecord[], classUnit: number, now = new Date(), filterUnit?: number): Queue {
+export function buildQueue(cards: VocabCard[], records: SrsRecord[], now = new Date(), filterUnit?: number): Queue {
   const byId = new Map(records.map((r) => [r.cardId, r]));
   const today = startOfDay(now);
   const introducedToday = records.filter((r) => r.introduced >= today).length;
@@ -57,8 +57,17 @@ export function buildQueue(cards: VocabCard[], records: SrsRecord[], classUnit: 
   const due = dueAll.slice(0, Math.max(0, REVIEWS_PER_DAY - reviewedToday));
   const newLeft = Math.max(0, NEW_PER_DAY - introducedToday);
   const unseen = pool.filter((c) => !byId.has(c.id));
-  const order = (u: number) => (u === classUnit ? 0 : u);
-  const fresh = unseen.sort((a, b) => order(a.unit) - order(b.unit)).slice(0, newLeft);
+  // New cards rotate through the units (one from each in turn), so every unit's vocabulary moves forward together.
+  const rank = new Map<number, number>();
+  const fresh = unseen
+    .map((c) => {
+      const n = rank.get(c.unit) ?? 0;
+      rank.set(c.unit, n + 1);
+      return { c, k: n * 100 + c.unit };
+    })
+    .sort((a, b) => a.k - b.k)
+    .map((x) => x.c)
+    .slice(0, newLeft);
   return { due, fresh, dueCount: dueAll.length, newLeft };
 }
 
