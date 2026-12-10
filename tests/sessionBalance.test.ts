@@ -5,7 +5,7 @@ import { isFocusItem } from '../src/lib/content';
 
 /** Simulates three weeks of daily sessions and counts how often each unit comes up. */
 function simulate(days: number, focus = 'past-tenses') {
-  const settings = { ...DEFAULT_SETTINGS, classUnit: 8, sessionMinutes: 15, focus };
+  const settings = { ...DEFAULT_SETTINGS, sessionMinutes: 15, focus };
   const attempts: Attempt[] = [];
   let now = Date.now() - days * 864e5;
   const nonFocus: Record<number, number> = {};
@@ -40,10 +40,9 @@ describe('daily session unit balance', () => {
   it('with the past-tense focus, every unit still comes up at least as often as the others', () => {
     const { total, nonFocus } = simulate(21);
     console.log('past-tense focus, all items per unit:', JSON.stringify(total), 'non-focus:', JSON.stringify(nonFocus));
-    // Units whose material is mostly past tenses get extra through the focus; nobody gets less than the rest.
-    const s = spread(total, ALL);
-    expect(s.min).toBeGreaterThan(0);
-    const sorted = ALL.map((u) => total[u] ?? 0).sort((a, b) => a - b);
-    expect(sorted[sorted.length - 3] / sorted[0]).toBeLessThan(1.25); // all but the two focus-heavy units are even
+    // Units with lots of past-tense material get extra through the focus; no unit falls behind the others.
+    const v = ALL.map((u) => total[u] ?? 0).sort((a, b) => a - b);
+    const median = v[6];
+    expect(v[0]).toBeGreaterThanOrEqual(median * 0.85);
   });
 });

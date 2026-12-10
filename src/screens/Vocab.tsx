@@ -21,7 +21,7 @@ const article = (c: VocabCard) => (c.gender ? (c.gender === 'm' ? 'masculino' : 
 export function VocabReview({ limit, unit, title, onDone }: { limit: number; unit?: number; title?: string; onDone: () => void }) {
   const app = useApp();
   const initial = useMemo(() => {
-    const q = buildQueue(vocabCards, app.srs, app.settings.classUnit, new Date(), unit);
+    const q = buildQueue(vocabCards, app.srs, new Date(), unit);
     return [...q.due, ...q.fresh].slice(0, limit);
   }, []);
   const [queue, setQueue] = useState<VocabCard[]>(initial);
@@ -183,8 +183,8 @@ export function VocabReview({ limit, unit, title, onDone }: { limit: number; uni
 export function VocabScreen({ unit }: { unit?: number }) {
   const app = useApp();
   const [studying, setStudying] = useState(false);
-  const [browse, setBrowse] = useState<number>(unit ?? app.settings.classUnit);
-  const q = buildQueue(vocabCards, app.srs, app.settings.classUnit, new Date(), unit);
+  const [browse, setBrowse] = useState<number>(unit ?? 1);
+  const q = buildQueue(vocabCards, app.srs, new Date(), unit);
   const ret = retention(app.srs);
   const seen = new Set(app.srs.map((r) => r.cardId));
   if (studying) return <VocabReview limit={q.due.length + q.fresh.length} unit={unit} onDone={() => setStudying(false)} />;
