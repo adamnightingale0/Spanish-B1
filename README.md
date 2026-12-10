@@ -10,7 +10,7 @@ An offline-first iPhone PWA for the University of Seville Instituto de Idiomas B
 - Drill engine: `gap`, `choice`, `conjugate`, `transform`, `cloze`, with lenient/strict accent checking, the "Why?" reason step, a typo override, and wrong items coming back later in the session
 - Past-tenses focus pack: 214 items (137 generated conjugations + 67 hand-written items + 10 cloze stories) and a time-marker sorter
 - 296 drill items across units 1–12 + `programa` (≥ 6 per grammar point, 48 points)
-- "Today's session" builder (focus ≥ 25%, weak spots, class unit, review spread across all units), Weak spots, mastery bars (last 20 attempts), heatmap
+- "Today's session" builder (focus ≥ 25%, weak spots, then a review that goes item by item to the unit with the fewest items in the last 14 days, so every unit comes up equally often), Weak spots, mastery bars (last 20 attempts), heatmap
 - IndexedDB progress, `navigator.storage.persist()`, JSON export/import with a 14-day backup reminder
 - Exam tab: `us-b1` profile, pass-rule calculator (50% overall **and** 50% per skill), links to the official sample papers
 

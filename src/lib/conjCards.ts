@@ -163,7 +163,11 @@ export function interleave(cards: ConjCard[]): ConjCard[] {
   const out: ConjCard[] = [];
   while (left.length) {
     const prev = out[out.length - 1]?.verb;
-    let i = left.findIndex((c) => c.verb !== prev);
+    const count = new Map<string, number>();
+    for (const c of left) count.set(c.verb, (count.get(c.verb) ?? 0) + 1);
+    // If one verb makes up half of what's left, it has to go now or it will end up next to itself.
+    const [big, n] = [...count.entries()].filter(([v]) => v !== prev).sort((a, b) => b[1] - a[1])[0] ?? [prev, 0];
+    let i = n * 2 >= left.length ? left.findIndex((c) => c.verb === big) : left.findIndex((c) => c.verb !== prev);
     if (i < 0) i = 0;
     out.push(left.splice(i, 1)[0]);
   }

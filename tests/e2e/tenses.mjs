@@ -50,14 +50,15 @@ ok((await page.locator('.feedback').innerText()).includes(' = '), `meaning shown
 ok(await page.locator('.feedback table tr').count() === 6, 'full verb shown');
 await shot('c-check');
 await page.click('button:has-text("Siguiente")');
+const verb2 = await page.locator('.fc-main').innerText();
 await page.fill('.answer-input', 'zzz');
 await page.click('button:has-text("Comprobar")');
 await page.click('button:has-text("Era una errata")');
 ok(await page.locator('.feedback.ok').count() === 1, 'typo override marks it right');
 await page.click('button:has-text("Siguiente")');
 // order check: the first few cards are not one verb in person order
-const verbs = [verb1];
-for (let i = 0; i < 4; i++) {
+const verbs = [verb1, verb2, await page.locator('.fc-main').innerText()];
+for (let i = 0; i < 3; i++) {
   await page.fill('.answer-input', 'x');
   await page.click('button:has-text("Comprobar")');
   await page.click('button:has-text("Siguiente")');

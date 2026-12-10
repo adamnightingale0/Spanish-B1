@@ -16,9 +16,9 @@ describe('FSRS vocabulary', () => {
     r = review(c.id, r, Rating.Good, new Date(toCard(r).due.getTime()));
     const due = toCard(r).due;
     expect(due.getTime()).toBeGreaterThan(day(6, 23).getTime());
-    const today = buildQueue(vocabCards, [r], 2, day(6, 20));
+    const today = buildQueue(vocabCards, [r], day(6, 20));
     expect(today.due.map((x) => x.id)).not.toContain(c.id);
-    const later = buildQueue(vocabCards, [r], 2, new Date(due.getTime() + 60_000));
+    const later = buildQueue(vocabCards, [r], new Date(due.getTime() + 60_000));
     expect(later.due.map((x) => x.id)).toContain(c.id);
   });
 
@@ -32,16 +32,16 @@ describe('FSRS vocabulary', () => {
       r = review(c.id, r, Rating.Good, t);
     }
     const due = toCard(r).due;
-    expect(buildQueue(vocabCards, [r], 2, day(6, 23)).due.some((x) => x.id === c.id)).toBe(false);
-    expect(buildQueue(vocabCards, [r], 2, new Date(due.getTime() + 1000)).due.some((x) => x.id === c.id)).toBe(true);
+    expect(buildQueue(vocabCards, [r], day(6, 23)).due.some((x) => x.id === c.id)).toBe(false);
+    expect(buildQueue(vocabCards, [r], new Date(due.getTime() + 1000)).due.some((x) => x.id === c.id)).toBe(true);
   });
 
-  it('caps new cards at 15 a day and starts with the class unit', () => {
-    const q = buildQueue(vocabCards, [], 2, day(6));
+  it('caps new cards at 15 a day and mixes the units', () => {
+    const q = buildQueue(vocabCards, [], day(6));
     expect(q.fresh).toHaveLength(NEW_PER_DAY);
-    expect(q.fresh.every((c) => c.unit === 2)).toBe(true);
+    expect(new Set(q.fresh.map((c) => c.unit)).size).toBeGreaterThanOrEqual(12);
     const studied = vocabCards.slice(0, 10).map((c) => review(c.id, undefined, Rating.Good, day(6, 8)));
-    expect(buildQueue(vocabCards, studied, 2, day(6, 12)).fresh).toHaveLength(NEW_PER_DAY - 10);
+    expect(buildQueue(vocabCards, studied, day(6, 12)).fresh).toHaveLength(NEW_PER_DAY - 10);
   });
 
   it('switches from recognition to recall after two correct answers', () => {

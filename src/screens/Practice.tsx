@@ -7,8 +7,8 @@ import type { DrillItem } from '../lib/schema';
 
 export function Practice() {
   const app = useApp();
-  const { attempts, settings } = app;
-  const [unit, setUnit] = useState<string>(String(settings.classUnit));
+  const { attempts } = app;
+  const [unit, setUnit] = useState<string>('all');
   const [gp, setGp] = useState('all');
   const [type, setType] = useState('all');
   const [count, setCount] = useState(20);
@@ -93,7 +93,6 @@ export function Practice() {
             {units.map((u) => (
               <option value={String(u.unit)}>
                 {unitLabel(u.unit)} · {u.title}
-                {u.unit === settings.classUnit ? ' 📍' : ''}
               </option>
             ))}
           </select>
