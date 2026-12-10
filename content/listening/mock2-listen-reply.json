@@ -1,0 +1,76 @@
+{
+ "id": "mock2-listen-reply",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "listen-reply",
+ "title": "Simulacro 2 · Monólogos breves",
+ "voiceRate": 1,
+ "items": [
+  {
+   "speaker": "M",
+   "script": "Oye, ¿te vienes esta tarde a ver el partido al bar de la esquina? Hemos quedado unos cuantos a las siete.",
+   "options": [
+    "El partido de ayer fue aburridísimo.",
+    "Me encantaría, pero tengo clase hasta las ocho.",
+    "Sí, el bar de la esquina cierra a las siete."
+   ],
+   "answer": 1,
+   "why": "An invitation → accept or decline with a reason."
+  },
+  {
+   "speaker": "F",
+   "script": "Disculpe, creo que se ha equivocado con el cambio. Le he dado un billete de veinte y me ha devuelto solo dos euros.",
+   "options": [
+    "Sí, los billetes de veinte son azules.",
+    "De nada, que tenga un buen día.",
+    "Uy, perdone, tiene razón. Aquí tiene lo que falta."
+   ],
+   "answer": 2,
+   "why": "A complaint about the change → apologise and put it right."
+  },
+  {
+   "speaker": "M",
+   "script": "Me han dicho que te vas a vivir a Bilbao. ¿Es verdad? ¡No me habías contado nada!",
+   "options": [
+    "Sí, me lo confirmaron ayer. Te lo iba a decir hoy.",
+    "¡Que tengas buen viaje a Bilbao!",
+    "No, Bilbao no está en Andalucía."
+   ],
+   "answer": 0,
+   "why": "He's surprised you didn't tell him → confirm and explain. «Buen viaje» would be for him, but you're the one moving."
+  },
+  {
+   "speaker": "F",
+   "script": "Uf, llevo toda la mañana con dolor de cabeza. Creo que es porque esta noche he dormido fatal.",
+   "options": [
+    "Yo me acuesto siempre a las once.",
+    "¿Quieres que te traiga una pastilla?",
+    "¡Enhorabuena, qué buena noticia!"
+   ],
+   "answer": 1,
+   "why": "She feels unwell → offer help."
+  },
+  {
+   "speaker": "M",
+   "script": "Ya he terminado el libro que me prestaste. Me ha gustado tanto que me lo he leído en dos días.",
+   "options": [
+    "Pues yo no tengo ningún libro.",
+    "¿En dos días? ¡Qué pena que no te haya gustado!",
+    "¿Verdad que sí? Si quieres, te presto la segunda parte."
+   ],
+   "answer": 2,
+   "why": "He loved it → agree and offer more."
+  },
+  {
+   "speaker": "F",
+   "script": "¿Te importaría bajar un poco la música? Es que mañana tengo un examen y no me puedo concentrar.",
+   "options": [
+    "Perdona, ahora mismo la bajo.",
+    "Sí, me importa mucho el examen.",
+    "¡Suerte en el concierto!"
+   ],
+   "answer": 0,
+   "why": "A polite request → apologise and do it. «Me importa» is a trap with the same verb."
+  }
+ ]
+}

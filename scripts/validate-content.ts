@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { UnitPack, FocusPack, GrammarPoints, ExamProfile, Manifest, VocabPack, ReadingTask, ListeningTask, WritingTask, TenseGuide, TensePractice } from '../src/lib/schema';
+import { UnitPack, FocusPack, GrammarPoints, ExamProfile, Manifest, VocabPack, ReadingTask, ListeningTask, WritingTask, TenseGuide, TensePractice, OrtografiaPack } from '../src/lib/schema';
 import { TENSE_NAMES } from '../src/lib/conjugate';
 import { countWords, targetHits } from '../src/lib/writing';
 
@@ -74,6 +74,16 @@ for (const t of guide) {
 for (const i of tensePractice?.items ?? [])
   if (i.subPoint !== 'uso-mezcla' && !guide.some((t) => `uso-${t.id}` === i.subPoint)) errors.push(`tenses/practice.json: ${i.id} unknown subPoint ${i.subPoint}`);
 
+const orto = load('ortografia/ortografia.json', OrtografiaPack);
+if (orto) {
+  checkItems('ortografia/ortografia.json', orto.items);
+  for (const i of orto.items) {
+    if (!i.grammarPoint.startsWith('orto-')) errors.push(`ortografia: ${i.id} grammarPoint must start with orto-`);
+    if (i.unit !== gps.find((g) => g.id === i.grammarPoint)?.unit) errors.push(`ortografia: ${i.id} unit differs from its grammar point's unit`);
+  }
+}
+for (const g of gps) if (g.id.startsWith('orto-') && !orto?.items.some((i) => i.grammarPoint === g.id)) errors.push(`grammar point ${g.id} must live in ortografia/ortografia.json`);
+
 const cardIds = new Set<string>();
 let cardCount = 0;
 for (const f of readdirSync(join(root, 'vocab')).filter((f: string) => f.endsWith('.json'))) {
@@ -89,10 +99,16 @@ for (const f of readdirSync(join(root, 'vocab')).filter((f: string) => f.endsWit
 
 // Skill tasks: schema + every evidence / clue string must appear in its text or script.
 const skillCounts: Record<string, number> = {};
+// Mock sets: each needs exactly one task of every reading and listening format.
+const mockFormats = new Map<number, string[]>();
+const noteMock = (t: { mockSet?: number; taskFormat: string }) => {
+  if (t.mockSet !== undefined) mockFormats.set(t.mockSet, [...(mockFormats.get(t.mockSet) ?? []), t.taskFormat]);
+};
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 for (const f of readdirSync(join(root, 'reading')).filter((f: string) => f.endsWith('.json'))) {
   const t = load(`reading/${f}`, ReadingTask);
   if (!t) continue;
+  noteMock(t);
   skillCounts[t.taskFormat] = (skillCounts[t.taskFormat] ?? 0) + 1;
   const rel = `reading/${f}`;
   if (t.taskFormat === 'read-mcq') {
@@ -124,6 +140,7 @@ for (const f of readdirSync(join(root, 'reading')).filter((f: string) => f.endsW
 for (const f of readdirSync(join(root, 'listening')).filter((f: string) => f.endsWith('.json'))) {
   const t = load(`listening/${f}`, ListeningTask);
   if (!t) continue;
+  noteMock(t);
   skillCounts[t.taskFormat] = (skillCounts[t.taskFormat] ?? 0) + 1;
   const rel = `listening/${f}`;
   if (t.taskFormat === 'listen-speakers' || t.taskFormat === 'listen-interview') {
@@ -140,6 +157,13 @@ for (const f of readdirSync(join(root, 'listening')).filter((f: string) => f.end
     }
   }
 }
+
+const MOCK_FORMATS = ['read-mcq', 'read-match', 'read-insert', 'listen-reply', 'listen-speakers', 'listen-interview'];
+for (const [set, formats] of mockFormats)
+  for (const f of MOCK_FORMATS) {
+    const n = formats.filter((x) => x === f).length;
+    if (n !== 1) errors.push(`mock set ${set}: needs exactly one ${f} task (has ${n})`);
+  }
 
 for (const f of readdirSync(join(root, 'writing')).filter((f: string) => f.endsWith('.json'))) {
   const t = load(`writing/${f}`, WritingTask);
@@ -174,5 +198,6 @@ if (errors.length) {
   console.error(`\n${errors.length} content error(s).`);
   process.exit(1);
 }
-console.log(`✓ content valid: ${itemIds.size} items across ${unitFiles.length + 2} packs, ${guide.length} tenses, ${gps.length} grammar points, ${cardCount} vocabulary cards.`);
+console.log(`✓ content valid: ${itemIds.size} items across ${unitFiles.length + 3} packs, ${guide.length} tenses, ${gps.length} grammar points, ${cardCount} vocabulary cards.`);
 console.log(`  skill tasks: ${Object.entries(skillCounts).map(([k, v]) => `${k} ${v}`).join(', ')}`);
+console.log(`  mock sets: ${mockFormats.size} (held back from practice)`);

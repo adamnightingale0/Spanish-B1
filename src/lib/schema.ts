@@ -135,6 +135,8 @@ export const TenseGuideEntry = z.object({
 export const TenseGuide = z.array(TenseGuideEntry);
 export type TenseGuideEntry = z.infer<typeof TenseGuideEntry>;
 export const TensePractice = z.object({ id: z.string(), title: z.string(), items: z.array(DrillItem) });
+/** Ortografía: spelling items tagged by unit, grammar points orto-*. */
+export const OrtografiaPack = TensePractice;
 
 export const GrammarPoint = z.object({
   id: z.string(),
@@ -203,12 +205,16 @@ export type TimeMarker = z.infer<typeof TimeMarker>;
 
 /* ---------- Skill tasks (Phase 3) ---------- */
 
+/** Mock-exam set (1, 2, 3…): the task is kept out of practice and only used in the full written mock. */
+const mockSet = z.number().int().min(1).optional();
+
 const evidenceText = z.string().min(5); // must appear verbatim in the text / script (checked by validate-content)
 
 export const ReadMcq = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('read-mcq'),
+  mockSet: mockSet,
   title: z.string(),
   topic: z.string(),
   text: z.array(z.string()).min(3), // paragraphs
@@ -221,6 +227,7 @@ export const ReadMatch = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('read-match'),
+  mockSet: mockSet,
   title: z.string(),
   topic: z.string(),
   instruction: z.string(),
@@ -232,6 +239,7 @@ export const ReadInsert = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('read-insert'),
+  mockSet: mockSet,
   title: z.string(),
   topic: z.string(),
   text: z.array(z.string()).min(3), // paragraphs with {{1}}…{{7}} markers
@@ -247,6 +255,7 @@ export const ListenReply = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('listen-reply'),
+  mockSet: mockSet,
   title: z.string(),
   voiceRate: z.number().default(1),
   items: z
@@ -258,6 +267,7 @@ export const ListenSpeakers = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('listen-speakers'),
+  mockSet: mockSet,
   title: z.string(),
   context: z.string(),
   voiceRate: z.number().default(1),
@@ -270,6 +280,7 @@ export const ListenInterview = z.object({
   id: z.string(),
   unit: z.number().int().min(0).max(12),
   taskFormat: z.literal('listen-interview'),
+  mockSet: mockSet,
   title: z.string(),
   context: z.string(),
   voiceRate: z.number().default(1),

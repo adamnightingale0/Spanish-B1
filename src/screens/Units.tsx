@@ -1,5 +1,5 @@
 import { useApp, navigate } from '../state';
-import { units, unitByNumber, gpById, unitLabel, allItems } from '../lib/content';
+import { units, unitByNumber, gpById, unitLabel, allItems, ortografiaPoints } from '../lib/content';
 import { buildDrill, masteryByPoint } from '../lib/session';
 import { BookRef, Header, MasteryBar, Speak } from '../components/common';
 
@@ -65,7 +65,7 @@ export function UnitDetail({ unit }: { unit: number }) {
       </div>
       <p class="tiny muted">La expresión oral llega en la fase 5.</p>
 
-      {u.grammarPoints.map((id) => {
+      {[...u.grammarPoints, ...ortografiaPoints.filter((g) => g.unit === unit).map((g) => g.id)].map((id) => {
         const g = gpById.get(id)!;
         const items = allItems.filter((i) => i.grammarPoint === id);
         return (

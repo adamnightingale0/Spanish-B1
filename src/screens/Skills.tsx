@@ -166,9 +166,9 @@ export function TaskPage({ id }: { id: string }) {
  * Full paper: one task of each format. Reading: 60 minutes, free to move between tasks, corrected at
  * the end. Listening: the three tasks in a row with exam timing, no going back.
  */
-export function PaperPage({ skill, onComplete }: { skill: SkillId; onComplete?: (fraction: number) => void }) {
+export function PaperPage({ skill, onComplete, fixedTasks }: { skill: SkillId; onComplete?: (fraction: number) => void; fixedTasks?: (ReadingTask | ListeningTask)[] }) {
   const app = useApp();
-  const [tasks] = useState(() => pickPaper(app.skills, skill));
+  const [tasks] = useState(() => (fixedTasks?.length ? fixedTasks : pickPaper(app.skills, skill)));
   const [answers, setAnswers] = useState<Answer[][]>(() => tasks.map((t) => Array(itemsOf(t)).fill(null)));
   const [cur, setCur] = useState(0);
   const [startedAt, setStartedAt] = useState<number | null>(null);

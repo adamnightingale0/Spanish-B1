@@ -1,5 +1,5 @@
 import type { SkillResult } from './db';
-import { readingTasks, listeningTasks, writingTasks, READING_FORMATS, LISTENING_FORMATS, FORMAT_LABELS } from './content';
+import { readingTasks, listeningTasks, writingTasks, READING_FORMATS, LISTENING_FORMATS, FORMAT_LABELS, mockSets, skillTaskById } from './content';
 import type { ExamRecord } from './db';
 
 export type SkillId = 'reading' | 'listening';
@@ -36,6 +36,21 @@ export function pickPaper(results: SkillResult[], skill: SkillId) {
       .filter((t) => t.taskFormat === f)
       .sort((a, b) => (last.get(a.id) ?? -1) - (last.get(b.id) ?? -1) || a.id.localeCompare(b.id))[0]
   );
+}
+
+/**
+ * The mock set for the next full written mock: a set never taken first (lowest number), otherwise the one
+ * taken longest ago, with repeat = true so the screen can warn that the texts are already known.
+ */
+export function pickMockSet(results: SkillResult[], sets: number[] = mockSets): { set: number; repeat: boolean } | undefined {
+  if (!sets.length) return undefined;
+  const last = new Map<number, number>();
+  for (const r of results) {
+    const s = skillTaskById.get(r.taskId)?.mockSet;
+    if (s !== undefined) last.set(s, Math.max(last.get(s) ?? 0, r.ts));
+  }
+  const set = [...sets].sort((a, b) => (last.get(a) ?? -1) - (last.get(b) ?? -1) || a - b)[0];
+  return { set, repeat: last.has(set) };
 }
 
 /**

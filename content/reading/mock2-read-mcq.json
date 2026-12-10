@@ -1,0 +1,90 @@
+{
+ "id": "mock2-read-mcq",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "read-mcq",
+ "topic": "estudios, personas mayores",
+ "title": "Volver a las aulas a los setenta",
+ "text": [
+  "A las nueve y media de la mañana, el aula 2.4 de la facultad está llena. No es una clase cualquiera: la mayoría de los alumnos tiene más de sesenta años y hay quien ha cumplido ya los ochenta. Son estudiantes de los programas universitarios para mayores, unos cursos que muchas universidades españolas ofrecen desde los años noventa y que cada año tienen más demanda.",
+  "Los requisitos para matricularse son sencillos: tener más de cincuenta y cinco años y ganas de aprender. No hace falta haber estudiado antes ni hacer ningún examen de acceso. Las asignaturas son muy variadas: historia del arte, psicología, informática, literatura, salud o nuevas tecnologías. Las clases las dan los mismos profesores que enseñan en los grados, aunque adaptan los contenidos y la forma de evaluar.",
+  "Carmen Lozano, de setenta y dos años, se matriculó hace tres cursos, poco después de quedarse viuda. «Mis hijos viven fuera y yo pasaba demasiadas horas sola en casa, delante de la televisión. Una amiga me habló de estos cursos y pensé: ¿por qué no? Fue lo mejor que pude hacer», cuenta. Carmen dejó el colegio a los catorce años para trabajar en una tienda de tejidos y nunca pensó que pisaría una universidad.",
+  "Para los especialistas, los beneficios van mucho más allá de los conocimientos. Aprender cosas nuevas mantiene el cerebro activo y puede retrasar la pérdida de memoria. Pero quizá lo más importante es el contacto con otras personas. «La soledad es uno de los grandes problemas de las personas mayores, y aquí encuentran un grupo, un horario y una razón para salir de casa cada mañana», explica Julián Ortega, coordinador de uno de estos programas.",
+  "Los profesores también hablan maravillas de estos alumnos. «Son los estudiantes más puntuales y más participativos que he tenido», asegura Inés Marín, profesora de Historia. «Nunca miran el móvil en clase y siempre hacen preguntas. Además, muchas veces aportan su propia experiencia: cuando hablamos de la Transición, algunos me cuentan cómo la vivieron ellos. Eso no lo encuentras en ningún libro».",
+  "Uno de los aspectos más valorados es la convivencia con los estudiantes jóvenes. En algunas asignaturas, los mayores comparten clase con alumnos de grado, y la experiencia suele ser positiva para los dos grupos. «Al principio los chavales nos miraban raro, pero ahora tomamos café juntos y me piden consejo», se ríe Manuel, un ingeniero jubilado que estudia Historia del Arte.",
+  "No todo es perfecto. Las plazas son limitadas y en algunas universidades hay listas de espera de más de un año. Además, aunque las matrículas son baratas, no son gratuitas, y algunos pensionistas con pocos ingresos no pueden pagarlas. Las asociaciones de mayores piden más becas y que los cursos lleguen también a los pueblos, porque ahora se concentran en las capitales.",
+  "Carmen, mientras tanto, ya está pensando en el curso que viene. «Me quiero apuntar a un taller de escritura. Tengo muchas historias de mi vida que quiero dejar por escrito para mis nietos. Antes pensaba que a mi edad ya no tenía nada que aprender. Ahora sé que estaba equivocada»."
+ ],
+ "questions": [
+  {
+   "q": "Según el primer párrafo, los programas universitarios para mayores…",
+   "options": [
+    "son cada vez más populares.",
+    "son una novedad de este curso.",
+    "solo aceptan a mayores de ochenta años."
+   ],
+   "answer": 0,
+   "evidence": "cada año tienen más demanda"
+  },
+  {
+   "q": "Para entrar en estos cursos…",
+   "options": [
+    "hay que aprobar un examen.",
+    "no se necesitan estudios previos.",
+    "hay que haber terminado una carrera."
+   ],
+   "answer": 1,
+   "evidence": "No hace falta haber estudiado antes ni hacer ningún examen de acceso."
+  },
+  {
+   "q": "¿Por qué decidió Carmen matricularse?",
+   "options": [
+    "Porque quería volver a trabajar en una tienda.",
+    "Porque sus hijos estudiaban allí.",
+    "Porque se sentía sola."
+   ],
+   "answer": 2,
+   "evidence": "yo pasaba demasiadas horas sola en casa"
+  },
+  {
+   "q": "Según Julián Ortega, lo más importante de estos cursos es que…",
+   "options": [
+    "ofrecen compañía y una rutina.",
+    "los alumnos aprueban los exámenes.",
+    "retrasan la pérdida de memoria."
+   ],
+   "answer": 0,
+   "evidence": "aquí encuentran un grupo, un horario y una razón para salir de casa cada mañana"
+  },
+  {
+   "q": "La profesora Inés Marín valora especialmente que sus alumnos mayores…",
+   "options": [
+    "usan el móvil para buscar información.",
+    "comparten lo que han vivido.",
+    "saben más historia que ella."
+   ],
+   "answer": 1,
+   "evidence": "muchas veces aportan su propia experiencia"
+  },
+  {
+   "q": "La relación entre Manuel y los estudiantes jóvenes…",
+   "options": [
+    "siempre ha sido difícil.",
+    "se limita a las horas de clase.",
+    "ha mejorado con el tiempo."
+   ],
+   "answer": 2,
+   "evidence": "Al principio los chavales nos miraban raro, pero ahora tomamos café juntos"
+  },
+  {
+   "q": "¿Qué piden las asociaciones de mayores?",
+   "options": [
+    "Más ayudas y cursos fuera de las capitales.",
+    "Que las matrículas sean más caras.",
+    "Que se eliminen los cursos en los pueblos."
+   ],
+   "answer": 0,
+   "evidence": "Las asociaciones de mayores piden más becas"
+  }
+ ]
+}

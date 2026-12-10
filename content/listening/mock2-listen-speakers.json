@@ -1,0 +1,105 @@
+{
+ "id": "mock2-listen-speakers",
+ "mockSet": 2,
+ "unit": 0,
+ "taskFormat": "listen-speakers",
+ "title": "La mudanza de Bea",
+ "voiceRate": 1,
+ "context": "Vas a escuchar una conversación entre tres amigos, Alba, Bea y Carlos, que organizan la mudanza de Bea a su nuevo piso.",
+ "speakers": {
+  "A": "Alba",
+  "B": "Bea",
+  "C": "Carlos"
+ },
+ "script": [
+  {
+   "speaker": "B",
+   "line": "Chicos, ya tengo las llaves del piso nuevo. La mudanza es el sábado y necesito ayuda, porque yo sola no puedo."
+  },
+  {
+   "speaker": "A",
+   "line": "¡Qué bien! Cuenta conmigo. Eso sí, el sábado por la mañana trabajo, así que llegaría sobre las dos."
+  },
+  {
+   "speaker": "C",
+   "line": "Yo puedo ir desde primera hora. ¿Has alquilado una furgoneta o vamos con los coches?"
+  },
+  {
+   "speaker": "B",
+   "line": "Todavía no he alquilado nada. Me han dicho que una furgoneta cuesta unos ochenta euros al día."
+  },
+  {
+   "speaker": "C",
+   "line": "Mi cuñado tiene una y seguro que me la deja gratis. Esta noche le llamo."
+  },
+  {
+   "speaker": "A",
+   "line": "¡Genial! Y para las cajas, en el supermercado de mi calle las regalan. Mañana paso y cojo unas cuantas."
+  },
+  {
+   "speaker": "B",
+   "line": "Perfecto. Lo que más me preocupa es la lavadora. El piso nuevo es un cuarto sin ascensor."
+  },
+  {
+   "speaker": "C",
+   "line": "Uf, un cuarto sin ascensor… Yo tengo la espalda fatal, la lavadora no la subo ni loco."
+  },
+  {
+   "speaker": "A",
+   "line": "Pues que la suban los de la tienda. Muchas tiendas de electrodomésticos lo hacen por veinte o treinta euros."
+  },
+  {
+   "speaker": "B",
+   "line": "Buena idea, lo pregunto mañana. Y otra cosa: el piso viejo tengo que dejarlo limpio para que me devuelvan la fianza."
+  },
+  {
+   "speaker": "A",
+   "line": "Yo me encargo de limpiar la cocina cuando llegue. Se me da muy bien quitar la grasa."
+  },
+  {
+   "speaker": "C",
+   "line": "Y luego, para celebrarlo, os invito a cenar. Pero pizza, ¿eh?, que después de tanto trabajo no me apetece cocinar."
+  },
+  {
+   "speaker": "B",
+   "line": "Sois los mejores. La próxima mudanza que hagáis, me toca a mí ayudaros."
+  }
+ ],
+ "statements": [
+  {
+   "s": "No puede ayudar durante la mañana.",
+   "answer": "A",
+   "evidence": "el sábado por la mañana trabajo"
+  },
+  {
+   "s": "Va a conseguir un vehículo sin pagar.",
+   "answer": "C",
+   "evidence": "seguro que me la deja gratis"
+  },
+  {
+   "s": "Va a traer cajas.",
+   "answer": "A",
+   "evidence": "Mañana paso y cojo unas cuantas."
+  },
+  {
+   "s": "Está preocupada por un electrodoméstico.",
+   "answer": "B",
+   "evidence": "Lo que más me preocupa es la lavadora."
+  },
+  {
+   "s": "Tiene un problema físico que le impide cargar peso.",
+   "answer": "C",
+   "evidence": "Yo tengo la espalda fatal"
+  },
+  {
+   "s": "Quiere recuperar un dinero que pagó.",
+   "answer": "B",
+   "evidence": "para que me devuelvan la fianza"
+  },
+  {
+   "s": "Va a preparar la cena para todos.",
+   "answer": "N",
+   "evidence": "Pero pizza, ¿eh?, que después de tanto trabajo no me apetece cocinar."
+  }
+ ]
+}
