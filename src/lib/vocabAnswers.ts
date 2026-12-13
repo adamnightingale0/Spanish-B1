@@ -39,7 +39,10 @@ export function acceptedAnswers(es: string): string[] {
       const lw = left.split(' ');
       const rw = right.split(' ');
       if (rw.length === 1 && lw.length > 1) variants = [left, [...lw.slice(0, -1), right].join(' ')];
-      else variants = [left, right];
+      else if (ARTICLE.test(left) && ARTICLE.test(right) && rw.length > lw.length) {
+        // "el compañero / la compañera de trabajo": "de trabajo" belongs to both forms.
+        variants = [[...lw, ...rw.slice(lw.length)].join(' '), right];
+      } else variants = [left, right];
     } else {
       const comma = b.match(/^(\S+), (\S+)$/);
       variants = comma && comma[1].slice(0, 3) === comma[2].slice(0, 3) ? [comma[1], comma[2]] : [b];
