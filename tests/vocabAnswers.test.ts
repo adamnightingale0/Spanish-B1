@@ -25,6 +25,22 @@ describe('flashcard answers without the notation', () => {
     expect(ok('¿Dígame?', '¿Diga? / ¿Dígame?')).toBe(true);
     expect(ok('la empleada', 'el empleado / la empleada')).toBe(true);
   });
+  it('accepts one gender on its own when the rest of the phrase is shared', () => {
+    const es = 'el compañero / la compañera de trabajo';
+    expect(ok('el compañero de trabajo', es)).toBe(true);
+    expect(ok('la compañera de trabajo', es)).toBe(true);
+    expect(ok('compañero de trabajo', es)).toBe(true);
+    expect(ok('el compañero / la compañera de trabajo', es)).toBe(true);
+    expect(ok('el compañero', es)).toBe(false);
+  });
+  it('every two-gender card accepts the masculine and the feminine form alone', () => {
+    for (const c of vocabCards) {
+      if (!/^el /.test(c.es) || !c.es.includes(' / la ')) continue;
+      const a = acceptedAnswers(c.es);
+      expect(a.some((x) => x.startsWith('el ') && !x.includes('/')), c.es).toBe(true);
+      expect(a.some((x) => x.startsWith('la ') && !x.includes('/')), c.es).toBe(true);
+    }
+  });
   it('accepts masculine and feminine forms with the right article', () => {
     expect(ok('el director', 'el / la director/a')).toBe(true);
     expect(ok('la directora', 'el / la director/a')).toBe(true);
