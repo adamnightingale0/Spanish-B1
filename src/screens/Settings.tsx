@@ -130,6 +130,22 @@ export function SettingsScreen() {
         </select>
       </label>
 
+      <h2>Entreno dirigido</h2>
+      <label class="field">
+        <span>Mezcla de pasados y consejos</span>
+        <select value={s.targetedMix} onChange={(e) => updateSettings({ targetedMix: e.currentTarget.value as typeof s.targetedMix })}>
+          <option value="auto">Automática (sigue el plan de 4 semanas)</option>
+          <option value="pasados">Solo pasados</option>
+          <option value="consejos">Solo subjuntivo y consejos</option>
+          <option value="mitad">Mitad y mitad</option>
+        </select>
+      </label>
+      <label class="row" style={{ gap: 8 }}>
+        <input type="checkbox" checked={s.targetedAfterExam} onChange={(e) => updateSettings({ targetedAfterExam: e.currentTarget.checked })} />
+        <span class="small">Seguir con el entreno dirigido después del examen</span>
+      </label>
+      <p class="tiny muted">La duración depende de «Duración de la sesión diaria»: con 15 minutos, unas 20 preguntas.</p>
+
       <h2>Copia de seguridad</h2>
       <p class="small muted">
         Tu progreso solo está en este dispositivo. Exporta una copia cada 14 días.

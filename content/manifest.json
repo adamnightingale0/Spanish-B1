@@ -1,5 +1,5 @@
 {
- "version": "2026.12-mocks-ortografia",
+ "version": "2026.12-dirigido-frases",
  "packs": [
   "grammar-points.json",
   "focus/past-tenses.json",
@@ -31,6 +31,8 @@
   "vocab/u12.json",
   "tenses/guide.json",
   "tenses/practice.json",
-  "ortografia/ortografia.json"
+  "ortografia/ortografia.json",
+  "targeted/dirigido.json",
+  "phrases/correo.json"
  ]
 }

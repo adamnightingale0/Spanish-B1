@@ -56,6 +56,14 @@ An offline-first iPhone PWA for the University of Seville Instituto de Idiomas B
 - **Tarjetas: indefinidos irregulares** (`#/tarjetas`, from Tiempos verbales or the indefinido page): 199 typed flashcards, one per irregular person of 54 verbs, in five groups. Cards are shuffled (never the same verb twice in a row; new cards mix verbs, max 3 forms of one verb per session). Scheduling is FSRS replayed from the answer history (`src/lib/conjCards.ts`; wrong → Again, accent slip / typo / >15 s → Hard, else Good; max interval 30 days), so misses come back within the session, in minutes and then sooner than well-known cards. Cards missed 3+ times are «difíciles» with their own practice. Scoring: 10 points per right answer, up to ×2 with a streak; best score is kept in settings. Levels: Aprendiendo → Repasando (3+ days) → Dominada (3+ weeks).
 - Flashcards: typed recall accepts the expression without its notation (`acabar de` for «acabar de + infinitivo», optional parts in brackets, either gender).
 
+## Entreno dirigido and Banco de frases
+
+- **Entreno dirigido** (`#/dirigido`; card on Hoy and Practicar): a standalone daily session on the two weak spots behind the errors in the Texto 2 email to Nuria: **A · past tenses** (indefinido / imperfecto / perfecto, hace … que, pluscuamperfecto, irregular forms, stories) and **B · subjunctive and advice** (te recomiendo que, espero que, quizás, yo que tú, debería / habría que, antes de que, email phrases). 262 original items in `content/targeted/dirigido.json` (source `scripts/items-src/dirigido.py`, built by `build-items.py`, ids `tg-f-*`), each tied to a sub-point and, where it applies, to one of the 12 email errors (E1–E12).
+- These items are **not** in `allItems`, so the general daily session, Practicar filters and unit balance never use them. Their attempts still count towards grammar-point mastery and weak spots.
+- Each session: 3 «Tus frases» (his own wrong sentences, rotated; retired to once a week after 3 right days) → track A (a story when the block is ≥10 items) → track B → one «Frase propia» (type `produce`: free answer, the app ticks the target structures with regexes, shows a model, then self-rating Bien / Casi / Repasar). Wrong items come back by Leitner (1 → 3 → 7 days), worked out from the attempts.
+- 4-week plan counted back from the exam date (`src/lib/targeted.ts`): ≥21 days 16 A / 5 B (B only te recomiendo que + yo que tú), 14–20 days 14/7, 7–13 days 7/14 («¿Qué harías tú?» prompts), 1–6 days 10/10, exam day warm-up only, after the exam off unless switched on. Settings → Entreno dirigido overrides the mix; counts scale with the session length.
+- **Banco de frases del correo** (`#/frases`; card on Practicar): 131 phrases from the informal-email phrase bank in 8 sections, each with an English translation, register, «★ imprescindible» flag and notes (`content/phrases/correo.json`, built by `python3 -I scripts/build-phrases.py`). Two cards per phrase (ES → EN and EN → ES; the EN → ES card unlocks after the ES → EN one). Reveal and rate yourself (Otra vez / Difícil / Bien / Fácil); FSRS replayed from attempts (`src/lib/phrases.ts`, ids `pb-*@es|en`, logged under the pseudo point `deck-frases`, unit −1, which grammar stats skip). Filters: sections, direction, core only; free practice; full list.
+
 ## Commands
 
 ```bash
@@ -69,6 +77,7 @@ node tests/e2e/smoke.mjs http://localhost:4173/   # Playwright smoke test (iPhon
 node tests/e2e/phase2.mjs http://localhost:4173/ some.pdf   # vocab, new drill types, book viewer offline
 python3 -I scripts/build-vocab.py   # rebuild content/vocab from scripts/vocab-src
 python3 -I scripts/build-skills.py  # rebuild content/reading and content/listening
+python3 -I scripts/build-phrases.py # rebuild content/phrases/correo.json (phrase bank flashcards)
 node tests/e2e/phase3.mjs http://localhost:4173/   # reading, listening (fake TTS), papers
 node tests/e2e/phase4.mjs http://localhost:4173/   # writing trainer and a full written mock
 ```
