@@ -1,4 +1,6 @@
-import type { TenseGuideEntry, DrillItem, UnitPack, FocusPack, GrammarPoint, ExamProfile, WhyId, VocabCard, ReadingTask, ListeningTask, WritingTask } from './schema';
+import type { TenseGuideEntry, DrillItem, UnitPack, FocusPack, GrammarPoint, ExamProfile, WhyId, VocabCard, ReadingTask, ListeningTask, WritingTask, TargetedPack, PhrasePack } from './schema';
+import targetedData from '../../content/targeted/dirigido.json';
+import phraseData from '../../content/phrases/correo.json';
 import gpData from '../../content/grammar-points.json';
 import focusData from '../../content/focus/past-tenses.json';
 import usb1 from '../../content/exam-profiles/us-b1.json';
@@ -34,7 +36,16 @@ export const ortografiaItems = (ortografiaData as unknown as { items: DrillItem[
 export const isOrtografia = (i: { grammarPoint: string }) => i.grammarPoint.startsWith('orto-');
 export const ortografiaPoints = grammarPoints.filter((g) => g.id.startsWith('orto-'));
 export const allItems: DrillItem[] = [...focus.items, ...units.flatMap((u) => u.items), ...tenseItems, ...ortografiaItems];
-export const itemById = new Map(allItems.map((i) => [i.id, i]));
+/**
+ * Entreno dirigido (targeted daily drills). These items are kept OUT of allItems, so the general daily session,
+ * Practicar filters and the placement check never serve them; only the targeted section does.
+ */
+export const targeted = targetedData as unknown as TargetedPack;
+export const targetedItems = targeted.items;
+export const isTargetedId = (id: string) => id.startsWith('tg-');
+/** The email phrase bank (flashcards). */
+export const phraseBank = phraseData as unknown as PhrasePack;
+export const itemById = new Map([...allItems, ...targetedItems].map((i) => [i.id, i]));
 
 export const PAST_POINTS = new Set(['past-review', 'pluscuamperfecto', 'past-combined']);
 export const isFocusItem = (i: DrillItem) => PAST_POINTS.has(i.grammarPoint);
@@ -59,7 +70,8 @@ export const TYPE_LABELS: Record<DrillItem['type'], string> = {
   cloze: 'Historia (cloze)',
   error: 'Encontrar el error',
   order: 'Ordenar',
-  match: 'Relacionar'
+  match: 'Relacionar',
+  produce: 'Frase propia'
 };
 
 export function bookRefFor(item: DrillItem): { page: number; masEjercicios?: number; masGramatica?: number; ejercicios?: string } | undefined {

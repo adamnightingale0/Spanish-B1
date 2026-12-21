@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { UnitPack, FocusPack, GrammarPoints, ExamProfile, Manifest, VocabPack, ReadingTask, ListeningTask, WritingTask, TenseGuide, TensePractice, OrtografiaPack } from '../src/lib/schema';
+import { UnitPack, FocusPack, GrammarPoints, ExamProfile, Manifest, VocabPack, ReadingTask, ListeningTask, WritingTask, TenseGuide, TensePractice, OrtografiaPack, TargetedPack, PhrasePack } from '../src/lib/schema';
 import { TENSE_NAMES } from '../src/lib/conjugate';
 import { countWords, targetHits } from '../src/lib/writing';
 
@@ -36,12 +36,12 @@ if (gpIds.size !== gps.length) errors.push('grammar-points.json: duplicate ids')
 const itemIds = new Map<string, string>();
 const perPoint = new Map<string, number>();
 
-function checkItems(rel: string, items: z.infer<typeof UnitPack>['items']) {
+function checkItems(rel: string, items: z.infer<typeof UnitPack>['items'], countForPoint = true) {
   for (const it of items) {
     if (itemIds.has(it.id)) errors.push(`${rel}: duplicate item id ${it.id} (also in ${itemIds.get(it.id)})`);
     itemIds.set(it.id, rel);
     if (!gpIds.has(it.grammarPoint)) errors.push(`${rel}: ${it.id} unknown grammarPoint "${it.grammarPoint}"`);
-    perPoint.set(it.grammarPoint, (perPoint.get(it.grammarPoint) ?? 0) + 1);
+    if (countForPoint) perPoint.set(it.grammarPoint, (perPoint.get(it.grammarPoint) ?? 0) + 1);
     if (it.type === 'gap' && (it.prompt.match(/___/g) ?? []).length !== 1)
       errors.push(`${rel}: ${it.id} gap prompt must contain exactly one ___`);
     if (it.type === 'cloze') {
@@ -184,6 +184,48 @@ for (const f of readdirSync(join(root, 'writing')).filter((f: string) => f.endsW
 }
 
 for (const f of readdirSync(join(root, 'exam-profiles'))) load(`exam-profiles/${f}`, ExamProfile);
+
+// Entreno dirigido: a separate pack, never part of the general session (so it doesn't count towards perPoint).
+const tg = load('targeted/dirigido.json', TargetedPack);
+if (tg) {
+  checkItems('targeted/dirigido.json', tg.items, false);
+  const subs = new Map(tg.subPoints.map((s) => [s.id, s]));
+  const errs = new Set(tg.sourceErrors.map((e) => e.id));
+  if (subs.size !== tg.subPoints.length) errors.push('targeted: duplicate subPoint ids');
+  if (errs.size !== tg.sourceErrors.length) errors.push('targeted: duplicate sourceError ids');
+  for (const i of tg.items) {
+    if (!i.id.startsWith('tg-')) errors.push(`targeted: ${i.id} must start with tg-`);
+    if (!i.subPoint || !subs.has(i.subPoint)) errors.push(`targeted: ${i.id} unknown subPoint ${i.subPoint}`);
+    if (i.sourceError && !errs.has(i.sourceError)) errors.push(`targeted: ${i.id} unknown sourceError ${i.sourceError}`);
+    if (i.type === 'produce') {
+      for (const t of i.targets)
+        if (!targetHits(i.answers[0], { label: t.label, pattern: t.pattern, min: 1, distinct: false })) errors.push(`targeted: ${i.id} model answer misses target «${t.label}»`);
+    }
+    if (i.type === 'choice' && !i.options.includes(i.answers[0])) errors.push(`targeted: ${i.id} answer is not among the options`);
+  }
+  for (const s of tg.subPoints) {
+    const n = tg.items.filter((i) => i.subPoint === s.id).length;
+    // Stories also come from the past-tenses focus pack, so a few are enough here.
+    const min = s.id === 'pas-historias' ? 3 : 6;
+    if (n < min) errors.push(`targeted: subPoint ${s.id} has ${n} items (minimum ${min})`);
+  }
+  for (const e of errs) if (!tg.items.some((i) => i.sourceError === e)) errors.push(`targeted: source error ${e} has no items`);
+  if (!tg.items.some((i) => i.subPoint === 'mis-frases')) errors.push('targeted: no «Tus frases» items');
+}
+
+// Banco de frases del correo (flashcards).
+const pb = load('phrases/correo.json', PhrasePack);
+if (pb) {
+  const secs = new Set(pb.sections.map((s) => s.id));
+  const seen = new Set<string>();
+  for (const p of pb.phrases) {
+    if (seen.has(p.id)) errors.push(`phrases: duplicate id ${p.id}`);
+    seen.add(p.id);
+    if (!secs.has(p.section)) errors.push(`phrases: ${p.id} unknown section ${p.section}`);
+    if (!p.es.trim() || !p.en.trim()) errors.push(`phrases: ${p.id} needs both Spanish and English`);
+  }
+  for (const s of secs) if (!pb.phrases.some((p) => p.section === s)) errors.push(`phrases: section ${s} is empty`);
+}
 
 if (manifest) for (const p of manifest.packs) if (!existsSync(join(root, p))) errors.push(`manifest.json: missing pack ${p}`);
 

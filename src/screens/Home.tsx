@@ -6,6 +6,8 @@ import { buildQueue } from '../lib/srs';
 import { buildPlacement } from '../lib/placement';
 import { suggestTask, skillsAtRisk, checkDue, SKILL_SHORT } from '../lib/skills';
 import { MasteryBar } from '../components/common';
+import { buildTargetedSession, doneToday, estimatedMinutes } from '../lib/targeted';
+import { isTargetedId } from '../lib/content';
 import { platform, INSTALL_HINT } from '../lib/platform';
 
 const isStandalone = () =>
@@ -18,11 +20,11 @@ export function Home() {
   const lastItems = lastByItem(attempts);
   const vq = buildQueue(vocabCards, app.srs);
   const vocabAvailable = vq.due.length + vq.fresh.length;
-  const toReview = [...lastItems.entries()].filter(([id, a]) => !a.correct && itemById.has(id)).length;
+  const toReview = [...lastItems.entries()].filter(([id, a]) => !a.correct && itemById.has(id) && !isTargetedId(id)).length;
   const focusM = focusMasteryValue(attempts, settings.focus);
   const subM = masteryBySubPoint(attempts);
   const gpM = masteryByPoint(attempts);
-  const atRisk = [...gpM.entries()].filter(([, m]) => m.accuracy !== null && m.accuracy < 0.7).sort((a, b) => a[1].accuracy! - b[1].accuracy!).slice(0, 3);
+  const atRisk = [...gpM.entries()].filter(([id, m]) => gpById.has(id)).filter(([, m]) => m.accuracy !== null && m.accuracy < 0.7).sort((a, b) => a[1].accuracy! - b[1].accuracy!).slice(0, 3);
   const backupDue = attempts.length > 0 && Date.now() - (settings.lastBackup ?? settings.firstRun) > 14 * 864e5;
   const examDateLabel = new Date(settings.examDate + 'T00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -111,6 +113,8 @@ export function Home() {
         Vocabulario + foco + puntos débiles + repaso equilibrado de todas las unidades{toReview ? ` · ${toReview} fallos pendientes` : ''}
       </p>
 
+      {(days >= 0 || settings.targetedAfterExam) && <TargetedCard />}
+
       {settings.focus !== 'none' && (
         <div class="card highlight">
           <div class="row spread">
@@ -171,6 +175,37 @@ export function Home() {
           ))}
         </>
       )}
+    </div>
+  );
+}
+
+/** Entreno dirigido: today's phase of the 4-week plan and a Start button (the full page is #/dirigido). */
+function TargetedCard() {
+  const app = useApp();
+  const { settings, attempts } = app;
+  const spec = buildTargetedSession(attempts, settings);
+  const done = doneToday(settings);
+  const c = spec.counts;
+  return (
+    <div class={`card ${done ? '' : 'highlight'}`}>
+      <div class="row spread">
+        <b class="tap" onClick={() => navigate('dirigido')}>🎯 Entreno dirigido</b>
+        {done ? <span class="pill">✓ hecho hoy</span> : <span class="pill accent">~{estimatedMinutes(spec.items)} min</span>}
+      </div>
+      <p class="small">{spec.phase.label}</p>
+      <p class="tiny muted">
+        Tus frases {c.mis} · Pasados {c.a} · Consejos {c.b}
+        {c.produce ? ' · 1 frase propia' : ''}
+        {c.review ? ` · ${c.review} repasos` : ''}
+      </p>
+      <div class="row">
+        <button class={`grow ${done ? '' : 'btn-primary'}`} disabled={!spec.items.length} onClick={() => app.startSession(spec, 'home')}>
+          {done ? 'Otra ronda' : '▶ Empezar'}
+        </button>
+        <button class="grow" onClick={() => navigate('dirigido')}>
+          Ver plan
+        </button>
+      </div>
     </div>
   );
 }
