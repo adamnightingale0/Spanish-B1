@@ -10,9 +10,13 @@ import { checkAnswer, type CheckResult } from '../lib/answer';
 import { WHY_LABELS, TYPE_LABELS, gpById, unitLabel, bookRefFor, isOrtografia } from '../lib/content';
 import type { Attempt } from '../lib/db';
 import { useApp, navigate } from '../state';
+import { produceHits, trackOf, subPointById, dayKey } from '../lib/targeted';
+import { masteryBySubPoint } from '../lib/stats';
 import { BookRef, Speak } from '../components/common';
 
-type Simple = Exclude<DrillItem, { type: 'cloze' | 'error' | 'order' | 'match' }>;
+type Simple = Exclude<DrillItem, { type: 'cloze' | 'error' | 'order' | 'match' | 'produce' }>;
+type ProduceT = Extract<DrillItem, { type: 'produce' }>;
+type SelfRate = 'bien' | 'casi' | 'repasar';
 
 interface GapResult {
   n: number;
@@ -32,7 +36,7 @@ interface Outcome {
   overridden: boolean;
 }
 
-type Phase = 'answer' | 'why' | 'feedback' | 'done';
+type Phase = 'answer' | 'why' | 'rate' | 'feedback' | 'done';
 
 const MAX_REQUEUE = 2;
 const REQUEUE_GAP = 4;
@@ -93,6 +97,10 @@ export function Drill({ spec }: { spec: SessionSpec }) {
   const accent = isOrtografia(item) ? 'strict' : settings.accent;
 
   function evaluate(given: Record<number, string>): GapResult[] {
+    if (item.type === 'produce') {
+      // Marked by Adam himself after seeing the target check and the model answer (see rate()).
+      return [{ n: 0, given: given[0] ?? '', res: { correct: false, accentOnly: false, expected: item.answers[0] }, answers: item.answers, feedback: item.feedback }];
+    }
     if (item.type === 'error') {
       const tokens = item.prompt.split(' ');
       const tapped = picked ?? -1;
@@ -146,11 +154,18 @@ export function Drill({ spec }: { spec: SessionSpec }) {
   function check(given = inputs) {
     const r = evaluate(given);
     setResults(r);
-    if (r.some((g) => g.why)) setPhase('why');
+    if (item.type === 'produce') setPhase('rate');
+    else if (r.some((g) => g.why)) setPhase('why');
     else finalize(r, {});
   }
 
-  function finalize(r: GapResult[], rs: Record<number, WhyId>) {
+  /** Frase propia: Bien counts as right; Casi and Repasar count as wrong, so the prompt comes back for review. */
+  function rate(v: SelfRate) {
+    const r = results.map((g) => ({ ...g, res: { ...g.res, correct: v === 'bien' } }));
+    finalize(r, {}, v);
+  }
+
+  function finalize(r: GapResult[], rs: Record<number, WhyId>, selfRate?: SelfRate) {
     const now = Date.now();
     const ms = Math.round((now - itemStart.current) / Math.max(1, r.length));
     // A match exercise is logged as one attempt; cloze gaps are logged one by one.
@@ -170,7 +185,9 @@ export function Drill({ spec }: { spec: SessionSpec }) {
       };
       if (g.res.accentOnly) a.accentOnly = true;
       if (g.why) a.reasonCorrect = rs[g.n] === g.why;
-      if (!g.res.correct) {
+      if (selfRate) a.grade = selfRate === 'bien' ? 3 : selfRate === 'casi' ? 2 : 1;
+      if (!g.res.correct && item.type === 'produce') a.errorTag = selfRate === 'casi' ? 'frase propia: casi' : 'frase propia: repasar';
+      else if (!g.res.correct) {
         const given = item.type === 'error' ? (inputs[0] ?? '') : g.given;
         a.errorTag =
           item.type === 'error' && (picked === null || !inErrorSpan(item, picked))
@@ -212,7 +229,7 @@ export function Drill({ spec }: { spec: SessionSpec }) {
     setHistory(h);
     let q = queue;
     const count = requeued.current.get(item.id) ?? 0;
-    const limit = item.type === 'cloze' ? 1 : MAX_REQUEUE;
+    const limit = item.type === 'cloze' ? 1 : item.type === 'produce' ? 0 : MAX_REQUEUE;
     if (!outcome.correct && count < limit) {
       // A story only sends back the sentences with mistakes, never the whole text again.
       const again =
@@ -260,7 +277,9 @@ export function Drill({ spec }: { spec: SessionSpec }) {
         {requeued.current.get(item.id) && phase === 'answer' ? <span class="pill accent">{item.id.includes('#') || item.type === 'cloze' ? 'Repaso de la historia' : 'Otra vez'}</span> : null}
       </div>
 
-      {item.type === 'cloze' ? (
+      {item.type === 'produce' ? (
+        <ProducePrompt item={item} />
+      ) : item.type === 'cloze' ? (
         <Cloze item={item} inputs={inputs} setInputs={setInputs} results={phase === 'answer' ? null : results} />
       ) : item.type === 'error' ? (
         <ErrorTask item={item} picked={picked} setPicked={setPicked} locked={phase !== 'answer'} />
@@ -305,7 +324,22 @@ export function Drill({ spec }: { spec: SessionSpec }) {
             check();
           }}
         >
-          {item.type !== 'cloze' && item.type !== 'order' && item.type !== 'match' && (item.type !== 'error' || picked !== null) && (
+          {item.type === 'produce' && (
+            <textarea
+              class="answer-input produce-input"
+              lang="es"
+              rows={5}
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="sentences"
+              spellcheck={false}
+              aria-label="Tu respuesta"
+              placeholder="Escribe 1–3 frases…"
+              value={inputs[0] ?? ''}
+              onInput={(e) => setInputs({ 0: e.currentTarget.value })}
+            />
+          )}
+          {item.type !== 'cloze' && item.type !== 'order' && item.type !== 'match' && item.type !== 'produce' && (item.type !== 'error' || picked !== null) && (
             <input
               class="answer-input"
               type="text"
@@ -330,6 +364,7 @@ export function Drill({ spec }: { spec: SessionSpec }) {
               class="btn-primary grow"
               disabled={
                 (item.type === 'error' && picked === null) ||
+                (item.type === 'produce' && !(inputs[0] ?? '').trim()) ||
                 (item.type === 'order' && orderSel.length < orderTokens.length) ||
                 (item.type === 'match' && Object.keys(matchSel).length < item.pairs.length)
               }
@@ -339,6 +374,8 @@ export function Drill({ spec }: { spec: SessionSpec }) {
           </div>
         </form>
       )}
+
+      {phase === 'rate' && item.type === 'produce' && <ProduceCheck item={item} text={inputs[0] ?? ''} onRate={rate} />}
 
       {phase === 'why' && (
         <WhyStep
@@ -355,7 +392,7 @@ export function Drill({ spec }: { spec: SessionSpec }) {
           <Feedback item={item} results={results} />
           <BookRef {...(book ?? {})} />
           <div class="sticky-actions">
-            {!outcome.correct && !outcome.overridden && (
+            {!outcome.correct && !outcome.overridden && item.type !== 'produce' && (
               <button onClick={override} class="grow" title="Marcar como correcto (errata)">
                 Era una errata
               </button>
@@ -529,7 +566,65 @@ function WhyStep({
   );
 }
 
+function ProducePrompt({ item }: { item: ProduceT }) {
+  return (
+    <div class="prompt">
+      <div class="instruction">{item.instruction}</div>
+      {item.prompt}
+      <p class="small muted">Intenta usar: {item.targets.map((t) => t.label).join(' · ')}</p>
+    </div>
+  );
+}
+
+function TargetList({ item, text }: { item: ProduceT; text: string }) {
+  const hits = produceHits(text, item.targets);
+  return (
+    <ul class="target-list">
+      {item.targets.map((t, i) => (
+        <li class={hits[i] ? '' : 'warn-line'}>
+          {hits[i] ? '✓' : '✗'} {t.label}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function ProduceCheck({ item, text, onRate }: { item: ProduceT; text: string; onRate: (v: SelfRate) => void }) {
+  return (
+    <div class="feedback">
+      <p class="small muted">Tu respuesta:</p>
+      <p>{text || '—'}</p>
+      <TargetList item={item} text={text} />
+      <p class="small muted">Modelo:</p>
+      <p>
+        <b>{item.answers[0]}</b> <Speak text={item.answers[0]} />
+      </p>
+      <p class="rule">{item.feedback}</p>
+      <p>
+        <b>¿Qué tal te ha salido?</b> Compara con el modelo (forma del verbo, «que» + subjuntivo, tiempo pasado).
+      </p>
+      <div class="sticky-actions">
+        <button class="grow" onClick={() => onRate('repasar')}>Repasar</button>
+        <button class="grow" onClick={() => onRate('casi')}>Casi</button>
+        <button class="btn-primary grow" onClick={() => onRate('bien')}>Bien</button>
+      </div>
+    </div>
+  );
+}
+
 function Feedback({ item, results }: { item: DrillItem; results: GapResult[] }) {
+  if (item.type === 'produce') {
+    const g = results[0];
+    return (
+      <div class={`feedback ${g.res.correct ? 'ok' : 'bad'}`}>
+        <div class="verdict">{g.res.correct ? '✓ ¡Bien!' : 'Volverá en unos días para repasarla'}</div>
+        <TargetList item={item} text={g.given} />
+        <p>
+          Modelo: <b>{item.answers[0]}</b>
+        </p>
+      </div>
+    );
+  }
   if (item.type === 'cloze') {
     const right = results.filter((g) => g.res.correct).length;
     const reasonRight = results.filter((g) => g.why && g.reason === g.why).length;
@@ -641,6 +736,8 @@ function summaryText(i: DrillItem): string {
     case 'order':
     case 'match':
       return i.instruction;
+    case 'produce':
+      return i.prompt;
     default:
       return i.prompt;
   }
@@ -651,6 +748,8 @@ function Summary({ history, spec }: { history: Outcome[]; spec: SessionSpec }) {
   const title = spec.title;
   useEffect(() => {
     if (spec.kind === 'placement' && history.length) app.updateSettings({ placementDone: Date.now() });
+    // Only the full daily session marks the day as done (not a single-section drill).
+    if (spec.kind === 'targeted' && spec.title.startsWith('Entreno dirigido') && history.length) app.updateSettings({ targetedLastDone: dayKey(Date.now()) });
   }, []);
   const firstTry = new Map<string, Outcome>();
   for (const o of history) if (!firstTry.has(o.item.id)) firstTry.set(o.item.id, o);
@@ -679,6 +778,7 @@ function Summary({ history, spec }: { history: Outcome[]; spec: SessionSpec }) {
           </div>
         )}
       </div>
+      {spec.kind === 'targeted' && <TargetedSummary outs={outs} />}
       {mistakes.length > 0 && (
         <>
           <h2>Para repasar</h2>
@@ -713,14 +813,42 @@ function Summary({ history, spec }: { history: Outcome[]; spec: SessionSpec }) {
       )}
       <div class="stack" style={{ marginTop: 16 }}>
         {mistakes.length > 0 && (
-          <button class="btn-primary btn-block" onClick={() => app.startSession({ title: 'Repaso de fallos', items: mistakes.map((m) => m.item) }, app.sessionReturn)}>
-            Repetir los fallos ({mistakes.length})
+          <button class="btn-primary btn-block" onClick={() => app.startSession({ title: 'Repaso de fallos', items: mistakes.map((m) => m.item).filter((i) => i.type !== 'produce') }, app.sessionReturn)}>
+            Repetir los fallos ({mistakes.filter((m) => m.item.type !== 'produce').length})
           </button>
         )}
         <button class="btn-block" onClick={() => navigate(app.sessionReturn)}>
           Volver
         </button>
       </div>
+    </div>
+  );
+}
+
+function TargetedSummary({ outs }: { outs: Outcome[] }) {
+  const app = useApp();
+  const line = (t: string) => {
+    const o = outs.filter((x) => trackOf(x.item) === t);
+    return o.length ? `${o.filter((x) => x.correct).length}/${o.length}` : null;
+  };
+  const a = line('A');
+  const b = line('B');
+  const mis = line('mis');
+  const touched = new Set(outs.map((o) => o.item.subPoint).filter((s): s is string => !!s && s !== 'mis-frases' && s !== 'frase-propia'));
+  const mastery = masteryBySubPoint(app.attempts);
+  const weakest = [...touched]
+    .map((s) => ({ s, acc: mastery.get(s)?.accuracy ?? 1 }))
+    .sort((x, y) => x.acc - y.acc)
+    .slice(0, 2)
+    .filter((x) => x.acc < 0.8);
+  return (
+    <div class="card">
+      <p>
+        {mis && <>Tus frases {mis} · </>}
+        {a && <>Pasados {a} · </>}
+        {b && <>Consejos {b}</>}
+      </p>
+      {weakest.length > 0 && <p class="small muted">Más flojo: {weakest.map((w) => subPointById.get(w.s)?.title ?? w.s).join(' · ')}. Los fallos vuelven mañana como repaso.</p>}
     </div>
   );
 }

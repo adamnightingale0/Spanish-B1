@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { useApp, navigate } from '../state';
-import { allItems, focus, units, gpById, unitLabel, TYPE_LABELS, isFocusItem, ortografiaItems, ortografiaPoints } from '../lib/content';
+import { phraseBank, allItems, focus, units, gpById, unitLabel, TYPE_LABELS, isFocusItem, ortografiaItems, ortografiaPoints } from '../lib/content';
 import { buildDrill, buildWeakSpots, masteryByPoint, masteryBySubPoint, weakPoints } from '../lib/session';
 import { Header, MasteryBar } from '../components/common';
 import type { DrillItem } from '../lib/schema';
@@ -52,6 +52,19 @@ export function Practice() {
       <div class="card highlight tap" onClick={() => navigate('tenses')} style={{ marginTop: 12 }}>
         <b>📚 Tiempos verbales</b>
         <p class="small muted">Todos los tiempos del B1: formas, cuándo se usan y cuándo no. Práctica ilimitada de formas y de uso.</p>
+      </div>
+
+      <div class="card highlight tap" onClick={() => navigate('dirigido')}>
+        <b>🎯 Entreno dirigido</b>
+        <p class="small muted">Ejercicios extra sobre los errores de tu correo: pasados y subjuntivo de los consejos, con un plan de 4 semanas hasta el examen.</p>
+      </div>
+
+      <div class="card highlight tap" onClick={() => navigate('frases')}>
+        <b>📝 Banco de frases del correo</b>
+        <p class="small muted">
+          Tarjetas con las frases del correo informal y su traducción al inglés ({phraseBank.phrases.length} frases): saludo, consejos, despedida y tus errores
+          del Texto 2.
+        </p>
       </div>
 
       <h2>🎯 Los pasados</h2>

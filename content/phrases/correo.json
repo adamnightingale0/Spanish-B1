@@ -1,0 +1,1170 @@
+{
+ "id": "correo",
+ "title": "Banco de frases del correo",
+ "sections": [
+  {
+   "id": "saludo",
+   "title": "1. Saludo, apertura y transición",
+   "tip": "Informal is the exam default: colon after the greeting (Hola, Nuria:), new line, capital letter."
+  },
+  {
+   "id": "reaccion",
+   "title": "2. Reaccionar a la noticia",
+   "tip": "One plain line plus one with subjuntivo: the subjuntivo line is where the marks are."
+  },
+  {
+   "id": "anecdota",
+   "title": "3. Contar tu anécdota",
+   "tip": "Opener → when → how you felt (imperfecto) → what happened (indefinido) → how it ended."
+  },
+  {
+   "id": "consejos",
+   "title": "4. Dar consejos (y decir por qué)",
+   "tip": "At least two pieces of advice, each with a different structure and its own reason."
+  },
+  {
+   "id": "futuro",
+   "title": "5. Futuro y propuestas",
+   "tip": "One future line plus one proposal. Cuando + subjuntivo is the easiest subjunctive mark."
+  },
+  {
+   "id": "despedida",
+   "title": "6. Cierre y despedida",
+   "tip": "Close → ask for a reply → sign. A comma after the sign-off, then your name."
+  },
+  {
+   "id": "estructuras",
+   "title": "7. Estructuras que puntúan",
+   "tip": "Aim for 3 connectors, 2 perífrasis and 2 subjuntivos in every email."
+  },
+  {
+   "id": "errores",
+   "title": "8. Tus errores del Texto 2",
+   "tip": "Front: what to write instead. The note shows what you wrote before."
+  }
+ ],
+ "phrases": [
+  {
+   "id": "pb-saludo-hola-nuria",
+   "section": "saludo",
+   "es": "Hola, Nuria:",
+   "en": "Hi Nuria, (informal greeting, with a colon)",
+   "core": true,
+   "register": "informal",
+   "note": "Colon, not comma: «Hola, Nuria:»."
+  },
+  {
+   "id": "pb-saludo-querido-pablo-querida-ana",
+   "section": "saludo",
+   "es": "Querido Pablo: / Querida Ana:",
+   "en": "Dear Pablo: / Dear Ana: (warm informal greeting)",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-hola-de-nuevo-pablo",
+   "section": "saludo",
+   "es": "Hola de nuevo, Pablo:",
+   "en": "Hello again, Pablo:",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-que-tal-todo",
+   "section": "saludo",
+   "es": "¿Qué tal todo?",
+   "en": "How is everything?",
+   "core": true,
+   "register": "informal",
+   "note": "Better than «Todo está bien, ¿cómo estás?»."
+  },
+  {
+   "id": "pb-saludo-como-te-va",
+   "section": "saludo",
+   "es": "¿Cómo te va?",
+   "en": "How are things going (for you)?",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-cuanto-tiempo-sin-saber-de-ti",
+   "section": "saludo",
+   "es": "¡Cuánto tiempo sin saber de ti!",
+   "en": "It's been ages since I heard from you!",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-que-alegria-recibir-tu-correo",
+   "section": "saludo",
+   "es": "¡Qué alegría recibir tu correo!",
+   "en": "What a joy to get your email!",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-me-ha-encantado-leer-tu-mensaje",
+   "section": "saludo",
+   "es": "Me ha encantado leer tu mensaje.",
+   "en": "I loved reading your message.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-gracias-por-contarme-lo-que-te-pasa",
+   "section": "saludo",
+   "es": "Gracias por contarme lo que te pasa.",
+   "en": "Thanks for telling me what is going on with you.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-yo-estoy-bien-aunque-con-mucho-trabajo",
+   "section": "saludo",
+   "es": "Yo estoy bien, aunque con mucho trabajo.",
+   "en": "I'm fine, although I have a lot of work.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-sigo-estudiando-en-la-academia",
+   "section": "saludo",
+   "es": "Sigo estudiando en la academia.",
+   "en": "I'm still studying at the language school.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: seguir + gerundio."
+  },
+  {
+   "id": "pb-saludo-perdona-por-no-contestarte-antes-he-esta",
+   "section": "saludo",
+   "es": "Perdona por no contestarte antes: he estado muy liado.",
+   "en": "Sorry for not replying sooner: I've been really busy.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-acabo-de-leer-tu-correo-y-te-contesto-en",
+   "section": "saludo",
+   "es": "Acabo de leer tu correo y te contesto enseguida.",
+   "en": "I've just read your email and I'm replying straight away.",
+   "core": true,
+   "register": "informal",
+   "note": "Perífrasis: acabar de + infinitivo."
+  },
+  {
+   "id": "pb-saludo-he-estado-pensando-en-lo-que-me-cuentas",
+   "section": "saludo",
+   "es": "He estado pensando en lo que me cuentas y…",
+   "en": "I've been thinking about what you told me and…",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-sobre-lo-que-me-preguntas",
+   "section": "saludo",
+   "es": "Sobre lo que me preguntas…",
+   "en": "About what you asked me…",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-menuda-noticia-vamos-por-partes",
+   "section": "saludo",
+   "es": "¡Menuda noticia! Vamos por partes.",
+   "en": "What news! Let's take it one thing at a time.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-saludo-estimado-senor-lopez",
+   "section": "saludo",
+   "es": "Estimado señor López:",
+   "en": "Dear Mr López: (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-saludo-espero-que-se-encuentre-bien",
+   "section": "saludo",
+   "es": "Espero que se encuentre bien.",
+   "en": "I hope you are well. (formal, usted)",
+   "core": false,
+   "register": "formal",
+   "note": "espero que + subjuntivo."
+  },
+  {
+   "id": "pb-saludo-le-agradezco-su-mensaje-del-dia-10",
+   "section": "saludo",
+   "es": "Le agradezco su mensaje del día 10.",
+   "en": "Thank you for your message of the 10th. (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-saludo-le-escribo-para",
+   "section": "saludo",
+   "es": "Le escribo para…",
+   "en": "I am writing to… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-saludo-me-pongo-en-contacto-con-usted-para",
+   "section": "saludo",
+   "es": "Me pongo en contacto con usted para…",
+   "en": "I am contacting you to… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-saludo-en-relacion-con-su-anuncio",
+   "section": "saludo",
+   "es": "En relación con su anuncio…",
+   "en": "With regard to your advert… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-reaccion-enhorabuena-muchas-felicidades",
+   "section": "reaccion",
+   "es": "¡Enhorabuena! / ¡Muchas felicidades!",
+   "en": "Congratulations!",
+   "core": true,
+   "register": "informal",
+   "note": "«Felicitaciones» sounds translated."
+  },
+  {
+   "id": "pb-reaccion-que-buena-noticia",
+   "section": "reaccion",
+   "es": "¡Qué buena noticia!",
+   "en": "What great news!",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-me-alegro-mucho-por-ti",
+   "section": "reaccion",
+   "es": "Me alegro mucho por ti.",
+   "en": "I'm really happy for you.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-te-lo-mereces-has-trabajado-mucho",
+   "section": "reaccion",
+   "es": "Te lo mereces: has trabajado mucho.",
+   "en": "You deserve it: you've worked hard.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-por-fin",
+   "section": "reaccion",
+   "es": "¡Por fin!",
+   "en": "At last!",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-me-alegro-mucho-de-que-tengas-esta-oport",
+   "section": "reaccion",
+   "es": "Me alegro mucho de que tengas esta oportunidad.",
+   "en": "I'm really glad you have this opportunity.",
+   "core": true,
+   "register": "informal",
+   "note": "me alegro de que + subjuntivo."
+  },
+  {
+   "id": "pb-reaccion-es-genial-que-puedas-estudiar-fuera",
+   "section": "reaccion",
+   "es": "Es genial que puedas estudiar fuera.",
+   "en": "It's great that you can study abroad.",
+   "core": false,
+   "register": "informal",
+   "note": "es genial que + subjuntivo."
+  },
+  {
+   "id": "pb-reaccion-cuanto-lo-siento-te-entiendo-perfectamen",
+   "section": "reaccion",
+   "es": "¡Cuánto lo siento! Te entiendo perfectamente.",
+   "en": "I'm so sorry! I completely understand.",
+   "core": true,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-tranquilo-es-normal-estar-nervioso",
+   "section": "reaccion",
+   "es": "Tranquilo, es normal estar nervioso.",
+   "en": "Don't worry, it's normal to be nervous.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-no-te-preocupes",
+   "section": "reaccion",
+   "es": "No te preocupes.",
+   "en": "Don't worry.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-seguro-que-todo-sale-bien",
+   "section": "reaccion",
+   "es": "Seguro que todo sale bien.",
+   "en": "I'm sure everything will turn out fine.",
+   "core": false,
+   "register": "informal",
+   "note": "seguro que + INDICATIVO (sale)."
+  },
+  {
+   "id": "pb-reaccion-animo-al-principio-cuesta",
+   "section": "reaccion",
+   "es": "¡Ánimo! Al principio cuesta.",
+   "en": "Chin up! It's hard at the beginning.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-reaccion-siento-mucho-que-estes-pasando-por-esto",
+   "section": "reaccion",
+   "es": "Siento mucho que estés pasando por esto.",
+   "en": "I'm so sorry you're going through this.",
+   "core": false,
+   "register": "informal",
+   "note": "siento que + subjuntivo."
+  },
+  {
+   "id": "pb-reaccion-es-normal-que-te-sientas-solo",
+   "section": "reaccion",
+   "es": "Es normal que te sientas solo.",
+   "en": "It's normal that you feel lonely.",
+   "core": true,
+   "register": "informal",
+   "note": "es normal que + subjuntivo."
+  },
+  {
+   "id": "pb-reaccion-ojala-todo-salga-bien",
+   "section": "reaccion",
+   "es": "Ojalá todo salga bien.",
+   "en": "I hope everything turns out well.",
+   "core": false,
+   "register": "informal",
+   "note": "ojalá + subjuntivo."
+  },
+  {
+   "id": "pb-reaccion-lamento-mucho-lo-ocurrido",
+   "section": "reaccion",
+   "es": "Lamento mucho lo ocurrido.",
+   "en": "I am very sorry about what happened. (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-reaccion-lamento-que-haya-tenido-este-problema",
+   "section": "reaccion",
+   "es": "Lamento que haya tenido este problema.",
+   "en": "I am sorry you have had this problem. (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-anecdota-a-mi-me-paso-algo-parecido",
+   "section": "anecdota",
+   "es": "A mí me pasó algo parecido…",
+   "en": "Something similar happened to me…",
+   "core": true,
+   "register": "informal"
+  },
+  {
+   "id": "pb-anecdota-yo-tambien-pase-por-eso",
+   "section": "anecdota",
+   "es": "Yo también pasé por eso…",
+   "en": "I went through that too…",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-anecdota-te-entiendo-muy-bien-porque",
+   "section": "anecdota",
+   "es": "Te entiendo muy bien, porque…",
+   "en": "I understand you very well, because…",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-anecdota-hace-dos-anos-el-ano-pasado",
+   "section": "anecdota",
+   "es": "Hace dos años… / El año pasado…",
+   "en": "Two years ago… / Last year…",
+   "core": false,
+   "register": "informal",
+   "note": "Then the indefinido."
+  },
+  {
+   "id": "pb-anecdota-cuando-era-estudiante",
+   "section": "anecdota",
+   "es": "Cuando era estudiante…",
+   "en": "When I was a student…",
+   "core": false,
+   "register": "informal",
+   "note": "A stage of life → imperfecto."
+  },
+  {
+   "id": "pb-anecdota-al-principio-luego-de-repente-al-final",
+   "section": "anecdota",
+   "es": "Al principio… Luego… De repente… Al final…",
+   "en": "At first… Then… Suddenly… In the end…",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-anecdota-al-principio-estaba-muy-nervioso-y-no-co",
+   "section": "anecdota",
+   "es": "Al principio estaba muy nervioso y no conocía a nadie.",
+   "en": "At first I was very nervous and didn't know anyone.",
+   "core": true,
+   "register": "informal",
+   "note": "Imperfecto: feelings and background."
+  },
+  {
+   "id": "pb-anecdota-pero-luego-hice-muchos-amigos-y-fue-el-m",
+   "section": "anecdota",
+   "es": "Pero luego hice muchos amigos y fue el mejor año de mi vida.",
+   "en": "But then I made lots of friends and it was the best year of my life.",
+   "core": false,
+   "register": "informal",
+   "note": "Indefinido: events."
+  },
+  {
+   "id": "pb-anecdota-estaba-aparcando-cuando-choque-con-otro",
+   "section": "anecdota",
+   "es": "Estaba aparcando cuando choqué con otro coche.",
+   "en": "I was parking when I hit another car.",
+   "core": false,
+   "register": "informal",
+   "note": "Action in progress + interruption."
+  },
+  {
+   "id": "pb-anecdota-ya-habia-suspendido-tres-veces-asi-que-e",
+   "section": "anecdota",
+   "es": "Ya había suspendido tres veces, así que estaba muy agobiado.",
+   "en": "I had already failed three times, so I was really stressed.",
+   "core": false,
+   "register": "informal",
+   "note": "Pluscuamperfecto: earlier than the other past."
+  },
+  {
+   "id": "pb-anecdota-hace-tres-anos-me-paso-algo-parecido",
+   "section": "anecdota",
+   "es": "Hace tres años me pasó algo parecido.",
+   "en": "Three years ago something similar happened to me.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-anecdota-al-final-fue-una-de-las-mejores-experien",
+   "section": "anecdota",
+   "es": "Al final, fue una de las mejores experiencias de mi vida.",
+   "en": "In the end, it was one of the best experiences of my life.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-consejos-yo-que-tu-haria-unas-clases-en-la-autopi",
+   "section": "consejos",
+   "es": "Yo que tú, haría unas clases en la autopista.",
+   "en": "If I were you, I'd take some motorway lessons.",
+   "core": true,
+   "register": "informal",
+   "note": "Yo que tú + condicional."
+  },
+  {
+   "id": "pb-consejos-yo-en-tu-lugar-hablaria-con-ella",
+   "section": "consejos",
+   "es": "Yo en tu lugar, hablaría con ella.",
+   "en": "In your place, I'd talk to her.",
+   "core": false,
+   "register": "informal",
+   "note": "Yo en tu lugar + condicional."
+  },
+  {
+   "id": "pb-consejos-te-recomiendo-que-practiques-con-alguien",
+   "section": "consejos",
+   "es": "Te recomiendo que practiques con alguien con experiencia.",
+   "en": "I recommend you practise with someone experienced.",
+   "core": true,
+   "register": "informal",
+   "note": "recomendar que + subjuntivo."
+  },
+  {
+   "id": "pb-consejos-te-aconsejo-que-lo-pienses-bien",
+   "section": "consejos",
+   "es": "Te aconsejo que lo pienses bien.",
+   "en": "I advise you to think it over carefully.",
+   "core": false,
+   "register": "informal",
+   "note": "aconsejar que + subjuntivo."
+  },
+  {
+   "id": "pb-consejos-lo-mejor-es-que-planifiques-la-ruta-ante",
+   "section": "consejos",
+   "es": "Lo mejor es que planifiques la ruta antes.",
+   "en": "The best thing is to plan the route beforehand.",
+   "core": false,
+   "register": "informal",
+   "note": "lo mejor es que + subjuntivo."
+  },
+  {
+   "id": "pb-consejos-deberias-apuntarte-a-un-intercambio-de-i",
+   "section": "consejos",
+   "es": "Deberías apuntarte a un intercambio de idiomas.",
+   "en": "You should sign up for a language exchange.",
+   "core": false,
+   "register": "informal",
+   "note": "deberías + infinitivo."
+  },
+  {
+   "id": "pb-consejos-tendrias-que-hablar-con-tus-companeros",
+   "section": "consejos",
+   "es": "Tendrías que hablar con tus compañeros.",
+   "en": "You ought to talk to your classmates.",
+   "core": false,
+   "register": "informal",
+   "note": "tendrías que + infinitivo."
+  },
+  {
+   "id": "pb-consejos-por-que-no-te-apuntas-a-clases-de-baile",
+   "section": "consejos",
+   "es": "¿Por qué no te apuntas a clases de baile?",
+   "en": "Why don't you sign up for dance classes?",
+   "core": false,
+   "register": "informal",
+   "note": "¿por qué no + presente?"
+  },
+  {
+   "id": "pb-consejos-piensalo-bien",
+   "section": "consejos",
+   "es": "Piénsalo bien.",
+   "en": "Think it over carefully.",
+   "core": false,
+   "register": "informal",
+   "note": "Imperativo + pronombre."
+  },
+  {
+   "id": "pb-consejos-no-tengas-miedo",
+   "section": "consejos",
+   "es": "No tengas miedo.",
+   "en": "Don't be afraid.",
+   "core": false,
+   "register": "informal",
+   "note": "Negative imperative = subjuntivo."
+  },
+  {
+   "id": "pb-consejos-acepta-la-beca-porque-es-una-gran-oportu",
+   "section": "consejos",
+   "es": "Acepta la beca porque es una gran oportunidad.",
+   "en": "Accept the grant because it's a great opportunity.",
+   "core": false,
+   "register": "informal",
+   "note": "Reason: porque."
+  },
+  {
+   "id": "pb-consejos-como-tus-padres-quieren-mucho-a-toby-pue",
+   "section": "consejos",
+   "es": "Como tus padres quieren mucho a Toby, pueden cuidarlo.",
+   "en": "As your parents love Toby, they can look after him.",
+   "core": false,
+   "register": "informal",
+   "note": "como (cause) only at the start of a sentence."
+  },
+  {
+   "id": "pb-consejos-habla-con-tus-companeros-ya-que-conocen",
+   "section": "consejos",
+   "es": "Habla con tus compañeros, ya que conocen a mucha gente.",
+   "en": "Talk to your classmates, since they know lots of people.",
+   "core": false,
+   "register": "informal",
+   "note": "Reason: ya que."
+  },
+  {
+   "id": "pb-consejos-es-una-decision-importante-por-eso-tiene",
+   "section": "consejos",
+   "es": "Es una decisión importante; por eso, tienes que pensarla bien.",
+   "en": "It's an important decision; that's why you have to think it through.",
+   "core": false,
+   "register": "informal",
+   "note": "Result: por eso."
+  },
+  {
+   "id": "pb-consejos-haz-paradas-cada-dos-horas-para-que-no-t",
+   "section": "consejos",
+   "es": "Haz paradas cada dos horas para que no te canses.",
+   "en": "Stop every two hours so that you don't get tired.",
+   "core": false,
+   "register": "informal",
+   "note": "para que + subjuntivo."
+  },
+  {
+   "id": "pb-consejos-no-creo-que-sea-un-error",
+   "section": "consejos",
+   "es": "No creo que sea un error.",
+   "en": "I don't think it's a mistake.",
+   "core": false,
+   "register": "informal",
+   "note": "no creo que + subjuntivo."
+  },
+  {
+   "id": "pb-consejos-le-recomiendo-que-se-ponga-en-contacto-c",
+   "section": "consejos",
+   "es": "Le recomiendo que se ponga en contacto con…",
+   "en": "I recommend that you get in touch with… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-consejos-le-agradeceria-que-me-enviara",
+   "section": "consejos",
+   "es": "Le agradecería que me enviara…",
+   "en": "I would be grateful if you could send me… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-futuro-seguro-que-haras-muchos-amigos",
+   "section": "futuro",
+   "es": "Seguro que harás muchos amigos.",
+   "en": "I'm sure you'll make lots of friends.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-futuro-ya-veras-como-todo-sale-bien",
+   "section": "futuro",
+   "es": "Ya verás como todo sale bien.",
+   "en": "You'll see, everything will turn out fine.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-futuro-si-quieres-te-ayudo-con-la-ruta",
+   "section": "futuro",
+   "es": "Si quieres, te ayudo con la ruta.",
+   "en": "If you like, I'll help you with the route.",
+   "core": true,
+   "register": "informal",
+   "note": "si + presente → presente / futuro."
+  },
+  {
+   "id": "pb-futuro-si-aceptas-lo-celebraremos-con-una-cena",
+   "section": "futuro",
+   "es": "Si aceptas, lo celebraremos con una cena.",
+   "en": "If you accept, we'll celebrate with a dinner.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-futuro-cuando-vuelvas-del-viaje-lo-celebramos",
+   "section": "futuro",
+   "es": "Cuando vuelvas del viaje, lo celebramos.",
+   "en": "When you get back from the trip, we'll celebrate.",
+   "core": true,
+   "register": "informal",
+   "note": "cuando + subjuntivo (future)."
+  },
+  {
+   "id": "pb-futuro-cuando-llegues-llamame",
+   "section": "futuro",
+   "es": "Cuando llegues, llámame.",
+   "en": "When you arrive, call me.",
+   "core": false,
+   "register": "informal",
+   "note": "cuando + subjuntivo."
+  },
+  {
+   "id": "pb-futuro-voy-a-visitarte-en-primavera",
+   "section": "futuro",
+   "es": "Voy a visitarte en primavera.",
+   "en": "I'm going to visit you in spring.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: ir a + infinitivo."
+  },
+  {
+   "id": "pb-futuro-quedamos-el-sabado-y-lo-hablamos",
+   "section": "futuro",
+   "es": "¿Quedamos el sábado y lo hablamos?",
+   "en": "Shall we meet on Saturday and talk about it?",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-futuro-hacemos-una-videollamada",
+   "section": "futuro",
+   "es": "¿Hacemos una videollamada?",
+   "en": "Shall we do a video call?",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-futuro-ojala-podamos-vernos-pronto",
+   "section": "futuro",
+   "es": "Ojalá podamos vernos pronto.",
+   "en": "I hope we can see each other soon.",
+   "core": false,
+   "register": "informal",
+   "note": "ojalá + subjuntivo."
+  },
+  {
+   "id": "pb-futuro-espero-que-todo-te-vaya-muy-bien",
+   "section": "futuro",
+   "es": "Espero que todo te vaya muy bien.",
+   "en": "I hope everything goes really well for you.",
+   "core": false,
+   "register": "informal",
+   "note": "espero que + subjuntivo."
+  },
+  {
+   "id": "pb-futuro-si-lo-desea-puedo",
+   "section": "futuro",
+   "es": "Si lo desea, puedo…",
+   "en": "If you wish, I can… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-futuro-cuando-tenga-la-informacion-le-escribire",
+   "section": "futuro",
+   "es": "Cuando tenga la información, le escribiré.",
+   "en": "When I have the information, I will write to you. (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-futuro-quedo-a-su-disposicion-para",
+   "section": "futuro",
+   "es": "Quedo a su disposición para…",
+   "en": "I remain at your disposal for… (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-despedida-bueno-te-dejo-que-tengo-que-estudiar",
+   "section": "despedida",
+   "es": "Bueno, te dejo, que tengo que estudiar.",
+   "en": "Anyway, I'll let you go, I have to study.",
+   "core": true,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-bueno-no-te-entretengo-mas",
+   "section": "despedida",
+   "es": "Bueno, no te entretengo más.",
+   "en": "Anyway, I won't keep you any longer.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-tengo-que-irme-pero-te-escribo-pronto",
+   "section": "despedida",
+   "es": "Tengo que irme, pero te escribo pronto.",
+   "en": "I have to go, but I'll write to you soon.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-ya-me-contaras-que-decides",
+   "section": "despedida",
+   "es": "Ya me contarás qué decides.",
+   "en": "Let me know what you decide.",
+   "core": true,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-escribeme-pronto",
+   "section": "despedida",
+   "es": "Escríbeme pronto.",
+   "en": "Write to me soon.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-cuentame-que-tal-el-viaje",
+   "section": "despedida",
+   "es": "Cuéntame qué tal el viaje.",
+   "en": "Tell me how the trip goes.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-si-necesitas-algo-aqui-estoy",
+   "section": "despedida",
+   "es": "Si necesitas algo, aquí estoy.",
+   "en": "If you need anything, I'm here.",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-espero-que-me-escribas-pronto",
+   "section": "despedida",
+   "es": "Espero que me escribas pronto.",
+   "en": "I hope you write to me soon.",
+   "core": false,
+   "register": "informal",
+   "note": "espero que + subjuntivo."
+  },
+  {
+   "id": "pb-despedida-que-tengas-mucha-suerte",
+   "section": "despedida",
+   "es": "¡Que tengas mucha suerte!",
+   "en": "Good luck! (I hope you have lots of luck)",
+   "core": false,
+   "register": "informal",
+   "note": "¡que + subjuntivo!"
+  },
+  {
+   "id": "pb-despedida-un-abrazo-muy-fuerte",
+   "section": "despedida",
+   "es": "Un abrazo (muy fuerte),",
+   "en": "A (big) hug, (sign-off)",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-un-beso-muchos-besos",
+   "section": "despedida",
+   "es": "Un beso, / Muchos besos,",
+   "en": "Love, / Lots of love,",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-cuidate-mucho",
+   "section": "despedida",
+   "es": "Cuídate mucho,",
+   "en": "Take good care of yourself,",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-saludos-a-laura",
+   "section": "despedida",
+   "es": "Saludos a Laura,",
+   "en": "Say hello to Laura,",
+   "core": false,
+   "register": "informal"
+  },
+  {
+   "id": "pb-despedida-enhorabuena-otra-vez",
+   "section": "despedida",
+   "es": "¡Enhorabuena otra vez!",
+   "en": "Congratulations again!",
+   "core": false,
+   "register": "informal",
+   "note": "Not «Felicitaciones otra vez»."
+  },
+  {
+   "id": "pb-despedida-sin-otro-particular",
+   "section": "despedida",
+   "es": "Sin otro particular,",
+   "en": "Without further ado, (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-despedida-quedo-a-la-espera-de-su-respuesta",
+   "section": "despedida",
+   "es": "Quedo a la espera de su respuesta.",
+   "en": "I look forward to your reply. (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-despedida-atentamente",
+   "section": "despedida",
+   "es": "Atentamente,",
+   "en": "Yours sincerely, (formal)",
+   "core": false,
+   "register": "formal"
+  },
+  {
+   "id": "pb-estructuras-me-alegro-de-que-tengas",
+   "section": "estructuras",
+   "es": "Me alegro de que tengas…",
+   "en": "I'm glad you have…",
+   "core": false,
+   "register": "informal",
+   "note": "Emotion + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-siento-que-estes",
+   "section": "estructuras",
+   "es": "Siento que estés…",
+   "en": "I'm sorry you are…",
+   "core": false,
+   "register": "informal",
+   "note": "Emotion + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-es-mejor-que-lo-pienses",
+   "section": "estructuras",
+   "es": "Es mejor que lo pienses.",
+   "en": "It's better if you think about it.",
+   "core": false,
+   "register": "informal",
+   "note": "Advice + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-antes-de-que-te-vayas",
+   "section": "estructuras",
+   "es": "Antes de que te vayas…",
+   "en": "Before you leave…",
+   "core": false,
+   "register": "informal",
+   "note": "Time (future) + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-hasta-que-te-acostumbres",
+   "section": "estructuras",
+   "es": "Hasta que te acostumbres…",
+   "en": "Until you get used to it…",
+   "core": false,
+   "register": "informal",
+   "note": "Time (future) + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-para-que-no-te-pierdas",
+   "section": "estructuras",
+   "es": "Para que no te pierdas…",
+   "en": "So that you don't get lost…",
+   "core": false,
+   "register": "informal",
+   "note": "Purpose, different subject + subjuntivo."
+  },
+  {
+   "id": "pb-estructuras-tienes-que-dejar-de-preocuparte",
+   "section": "estructuras",
+   "es": "Tienes que dejar de preocuparte.",
+   "en": "You have to stop worrying.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: dejar de + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-llevas-dos-anos-esperando-esto",
+   "section": "estructuras",
+   "es": "Llevas dos años esperando esto.",
+   "en": "You've been waiting for this for two years.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: llevar + gerundio."
+  },
+  {
+   "id": "pb-estructuras-vuelvo-a-escribirte-manana",
+   "section": "estructuras",
+   "es": "Vuelvo a escribirte mañana.",
+   "en": "I'll write to you again tomorrow.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: volver a + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-empece-a-trabajar-alli-en-2023",
+   "section": "estructuras",
+   "es": "Empecé a trabajar allí en 2023.",
+   "en": "I started working there in 2023.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: empezar a + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-suelo-conducir-los-fines-de-semana",
+   "section": "estructuras",
+   "es": "Suelo conducir los fines de semana.",
+   "en": "I usually drive at weekends.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: soler + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-estaba-a-punto-de-dejarlo",
+   "section": "estructuras",
+   "es": "Estaba a punto de dejarlo.",
+   "en": "I was about to give up.",
+   "core": false,
+   "register": "informal",
+   "note": "Perífrasis: estar a punto de + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-para-empezar-ademas-por-ultimo",
+   "section": "estructuras",
+   "es": "Para empezar… Además… Por último…",
+   "en": "To begin with… Also… Finally…",
+   "core": false,
+   "register": "informal",
+   "note": "Connectors: order."
+  },
+  {
+   "id": "pb-estructuras-sin-embargo-en-cambio",
+   "section": "estructuras",
+   "es": "Sin embargo… / En cambio…",
+   "en": "However… / On the other hand…",
+   "core": false,
+   "register": "informal",
+   "note": "Connectors: contrast."
+  },
+  {
+   "id": "pb-estructuras-por-lo-tanto-asi-que",
+   "section": "estructuras",
+   "es": "Por lo tanto… / Así que…",
+   "en": "Therefore… / So…",
+   "core": false,
+   "register": "informal",
+   "note": "Connectors: result."
+  },
+  {
+   "id": "pb-estructuras-por-cierto-en-cuanto-a",
+   "section": "estructuras",
+   "es": "Por cierto… / En cuanto a…",
+   "en": "By the way… / As for…",
+   "core": false,
+   "register": "informal",
+   "note": "Connectors: change of topic."
+  },
+  {
+   "id": "pb-estructuras-al-llegar",
+   "section": "estructuras",
+   "es": "Al llegar…",
+   "en": "On arriving… / When I arrived…",
+   "core": false,
+   "register": "informal",
+   "note": "al + infinitivo."
+  },
+  {
+   "id": "pb-estructuras-me-acuerdo-de-mi-examen-como-si-fuera-ay",
+   "section": "estructuras",
+   "es": "Me acuerdo de mi examen como si fuera ayer.",
+   "en": "I remember my exam as if it were yesterday.",
+   "core": false,
+   "register": "informal",
+   "note": "Bonus: como si + imperfecto de subjuntivo."
+  },
+  {
+   "id": "pb-errores-el-plan-suena-muy-bien",
+   "section": "errores",
+   "es": "El plan suena muy bien.",
+   "en": "The plan sounds really good.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «suena muy buen». bien after a verb."
+  },
+  {
+   "id": "pb-errores-es-un-poco-diferente",
+   "section": "errores",
+   "es": "Es un poco diferente.",
+   "en": "It's a bit different.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «es poco diferente» (= hardly different)."
+  },
+  {
+   "id": "pb-errores-que-ruta-vas-a-hacer",
+   "section": "errores",
+   "es": "¿Qué ruta vas a hacer?",
+   "en": "Which route are you going to take?",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «¿Cuál ruta…?». qué + noun."
+  },
+  {
+   "id": "pb-errores-te-recomiendo-que-conduzcas-despacio",
+   "section": "errores",
+   "es": "Te recomiendo que conduzcas despacio.",
+   "en": "I recommend you drive slowly.",
+   "core": true,
+   "register": "informal",
+   "note": "You wrote: «que manejes / mandes lentamente»."
+  },
+  {
+   "id": "pb-errores-hace-cuatro-anos-que-aprobe",
+   "section": "errores",
+   "es": "Hace cuatro años que aprobé.",
+   "en": "I passed four years ago.",
+   "core": true,
+   "register": "informal",
+   "note": "You wrote: «Hace cuatro años desde he aprobado»."
+  },
+  {
+   "id": "pb-errores-tuve-que-intentarlo-cuatro-veces",
+   "section": "errores",
+   "es": "Tuve que intentarlo cuatro veces.",
+   "en": "I had to try four times.",
+   "core": true,
+   "register": "informal",
+   "note": "You wrote: «Tenía que intentar cuatro veces»."
+  },
+  {
+   "id": "pb-errores-cuando-aprobe-pedi-una-clase",
+   "section": "errores",
+   "es": "Cuando aprobé, pedí una clase.",
+   "en": "When I passed, I asked for a lesson.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «Cuando aprobé de mi prueba, pide un lección»."
+  },
+  {
+   "id": "pb-errores-mi-ultimo-intento",
+   "section": "errores",
+   "es": "Mi último intento.",
+   "en": "My last attempt.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «mi última intenta». el intento is masculine."
+  },
+  {
+   "id": "pb-errores-antes-de-irte",
+   "section": "errores",
+   "es": "Antes de irte.",
+   "en": "Before you leave.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «antes te vas»."
+  },
+  {
+   "id": "pb-errores-me-alegro-mucho-de-que-hayas-aprobado",
+   "section": "errores",
+   "es": "Me alegro mucho de que hayas aprobado.",
+   "en": "I'm really glad you passed.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «Estoy muy contento oír…»."
+  },
+  {
+   "id": "pb-errores-me-alegro-de-haberlo-hecho",
+   "section": "errores",
+   "es": "Me alegro de haberlo hecho.",
+   "en": "I'm glad I did it.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «estoy contento que lo hice»."
+  },
+  {
+   "id": "pb-errores-los-primeros-dias",
+   "section": "errores",
+   "es": "Los primeros días.",
+   "en": "The first few days.",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «las primeras instancias» (false friend)."
+  },
+  {
+   "id": "pb-errores-el-plan-de-verano-la-ansiedad-oir",
+   "section": "errores",
+   "es": "El plan de verano · la ansiedad · oír",
+   "en": "The summer plan · anxiety · to hear",
+   "core": false,
+   "register": "informal",
+   "note": "You wrote: «Verano, anciedad, oir». Seasons lowercase."
+  }
+ ]
+}

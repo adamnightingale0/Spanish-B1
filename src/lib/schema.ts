@@ -19,7 +19,9 @@ const base = {
   difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
   feedback: z.string().min(3),
   contrast: z.string().optional(),
-  why: WhyId.optional()
+  why: WhyId.optional(),
+  /** Entreno dirigido: the error from Adam's Texto 2 email (E1…E12) that this item targets. */
+  sourceError: z.string().regex(/^E\d+$/).optional()
 };
 
 const answers = z.array(z.string().min(1)).min(1);
@@ -90,7 +92,20 @@ export const MatchItem = z.object({
   pairs: z.array(z.object({ left: z.string(), right: z.string() })).min(3).max(6)
 });
 
-export const DrillItem = z.union([GapItem, TransformItem, ConjugateItem, ChoiceItem, ClozeItem, ErrorItem, OrderItem, MatchItem]);
+/**
+ * produce: write 1–3 sentences answering a friend's message. The app ticks each target structure it finds
+ * (regex, case-insensitive), shows the model answer (answers[0]) and the learner marks it Bien / Casi / Repasar.
+ */
+export const ProduceItem = z.object({
+  ...base,
+  type: z.literal('produce'),
+  instruction: z.string(),
+  prompt: z.string(),
+  targets: z.array(z.object({ label: z.string(), pattern: z.string() })).min(1).max(4),
+  answers: z.array(z.string().min(10)).length(1)
+});
+
+export const DrillItem = z.union([GapItem, TransformItem, ConjugateItem, ChoiceItem, ClozeItem, ErrorItem, OrderItem, MatchItem, ProduceItem]);
 
 export const UnitPack = z.object({
   id: z.string(),
@@ -102,6 +117,37 @@ export const UnitPack = z.object({
   bookRef: BookRef.optional(),
   grammarPoints: z.array(z.string()).min(1),
   items: z.array(DrillItem)
+});
+
+/** Entreno dirigido (targeted daily drills): past tenses (track A) + subjunctive and advice (track B). */
+export const TargetedPack = z.object({
+  id: z.string(),
+  title: z.string(),
+  subPoints: z.array(
+    z.object({ id: z.string(), track: z.enum(['A', 'B', 'mis', 'prod']), title: z.string(), summary: z.string() })
+  ),
+  sourceErrors: z.array(z.object({ id: z.string().regex(/^E\d+$/), wrote: z.string(), correct: z.string(), why: z.string() })),
+  items: z.array(DrillItem)
+});
+
+/** Phrase bank flashcards (memorisable phrases for the B1 email). */
+export const PhrasePack = z.object({
+  id: z.string(),
+  title: z.string(),
+  sections: z.array(z.object({ id: z.string(), title: z.string(), tip: z.string() })).min(1),
+  phrases: z
+    .array(
+      z.object({
+        id: z.string().regex(/^pb-[a-z0-9-]+$/),
+        section: z.string(),
+        es: z.string().min(2),
+        en: z.string().min(2),
+        core: z.boolean().default(false),
+        register: z.enum(['informal', 'formal', 'ambos']).default('informal'),
+        note: z.string().optional()
+      })
+    )
+    .min(10)
 });
 
 export const TimeMarker = z.object({
@@ -201,6 +247,9 @@ export type FocusPack = z.infer<typeof FocusPack>;
 export type GrammarPoint = z.infer<typeof GrammarPoint>;
 export type ExamProfile = z.infer<typeof ExamProfile>;
 export type WhyId = z.infer<typeof WhyId>;
+export type ProduceItem = z.infer<typeof ProduceItem>;
+export type TargetedPack = z.infer<typeof TargetedPack>;
+export type PhrasePack = z.infer<typeof PhrasePack>;
 export type TimeMarker = z.infer<typeof TimeMarker>;
 
 /* ---------- Skill tasks (Phase 3) ---------- */

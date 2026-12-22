@@ -8,7 +8,7 @@ export interface SessionSpec {
   items: DrillItem[];
   /** Review up to this many vocabulary cards before the drills (Today's session). */
   vocabCount?: number;
-  kind?: 'placement';
+  kind?: 'placement' | 'targeted';
   startedAt?: number;
 }
 
@@ -26,7 +26,7 @@ export function shuffle<T>(arr: T[]): T[] {
 }
 
 /** Score items so that unseen and recently-wrong items come first, and items seen today come last. */
-function rankItems(items: DrillItem[], attempts: Attempt[], now = Date.now()): DrillItem[] {
+export function rankItems(items: DrillItem[], attempts: Attempt[], now = Date.now()): DrillItem[] {
   const last = lastByItem(attempts);
   return items
     .map((it) => {
@@ -67,7 +67,7 @@ export function weakPoints(attempts: Attempt[], k = 4, now = Date.now()): string
   const since = now - 14 * 864e5;
   const tally = new Map<string, { right: number; n: number }>();
   for (const a of attempts) {
-    if (a.ts < since) continue;
+    if (a.ts < since || a.grammarPoint.startsWith('deck-')) continue; // phrase-bank cards are not a grammar point
     const t = tally.get(a.grammarPoint) ?? { right: 0, n: 0 };
     t.n++;
     if (a.correct) t.right++;
@@ -135,7 +135,8 @@ export function unitExposure(attempts: Attempt[], picked: DrillItem[] = [], now 
   const counts = new Map<number, number>([...new Set(allItems.map((i) => i.unit))].map((u) => [u, 0]));
   const seenStory = new Set<string>();
   for (const a of attempts) {
-    if (a.ts < since || !counts.has(a.unit)) continue;
+    // Entreno dirigido is extra practice on top of the daily session, so it doesn't count towards unit balance.
+    if (a.ts < since || !counts.has(a.unit) || a.itemId.startsWith('tg-')) continue;
     if (a.itemId.includes('#')) {
       const k = `${a.itemId.split('#')[0]}@${Math.floor(a.ts / 36e5)}`;
       if (seenStory.has(k)) continue;

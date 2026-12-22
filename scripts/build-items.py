@@ -8,12 +8,13 @@ import json, os, glob, runpy
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 
-def _base(kind, gp, diff, fb, contrast=None, why=None, sub=None, unit=None):
+def _base(kind, gp, diff, fb, contrast=None, why=None, sub=None, unit=None, src=None):
     d = {'type': kind, 'grammarPoint': gp, 'difficulty': diff, 'feedback': fb}
     if contrast: d['contrast'] = contrast
     if why: d['why'] = why
     if sub: d['subPoint'] = sub
     if unit is not None: d['unit'] = unit
+    if src: d['sourceError'] = src
     return d
 def g(gp, diff, prompt, answers, fb, contrast=None, **k):
     assert prompt.count('___') == 1, prompt
@@ -42,12 +43,20 @@ def cz(gp, diff, title, text, gaps, fb, sub=None, unit=2):
     return {**_base('cloze', gp, diff, fb, sub=sub, unit=unit), 'title': title, 'text': text,
             'gaps': [{'n': i + 1, 'answers': a if isinstance(a, list) else [a], 'why': w, 'feedback': f} for i, (a, w, f) in enumerate(gaps)]}
 
-HELPERS = dict(g=g, c=c, t=t, e=e, o=o, m=m, cz=cz)
+def cj(gp, diff, verb, person, tense, answers, fb, contrast=None, **k):
+    return {**_base('conjugate', gp, diff, fb, contrast, **k), 'verb': verb, 'person': person, 'tense': tense, 'answers': answers if isinstance(answers, list) else [answers]}
+def p(gp, diff, instruction, prompt, targets, model, fb, **k):
+    """produce: targets = [(label, regex), ...]; model = the model answer."""
+    return {**_base('produce', gp, diff, fb, **k), 'instruction': instruction, 'prompt': prompt, 'targets': [{'label': a, 'pattern': b} for a, b in targets], 'answers': [model]}
+
+HELPERS = dict(g=g, c=c, t=t, e=e, o=o, m=m, cz=cz, cj=cj, p=p)
+GP_UNIT = {x['id']: x['unit'] for x in json.load(open(os.path.join(ROOT, 'content', 'grammar-points.json')))}
 
 def pack_path(unit):
     if unit == 'focus': return os.path.join(ROOT, 'content', 'focus', 'past-tenses.json'), 'pt'
     if unit == 'tenses': return os.path.join(ROOT, 'content', 'tenses', 'practice.json'), 'tn'
     if unit == 'ortografia': return os.path.join(ROOT, 'content', 'ortografia', 'ortografia.json'), 'or'
+    if unit == 'targeted': return os.path.join(ROOT, 'content', 'targeted', 'dirigido.json'), 'tg'
     if unit == 0: return os.path.join(ROOT, 'content', 'units', 'programa.json'), 'prog'
     return os.path.join(ROOT, 'content', 'units', f'u{unit:02d}.json'), f'u{unit:02d}'
 
@@ -62,7 +71,7 @@ for unit, items in by_pack.items():
     pack['items'] = [i for i in pack['items'] if '-f-' not in i['id']]
     for n, it in enumerate(items, 1):
         it = {'id': f'{prefix}-f-{n:03d}', **it}
-        it.setdefault('unit', 2 if unit == 'focus' else 0 if unit == 'tenses' else unit)
+        it.setdefault('unit', 2 if unit == 'focus' else 0 if unit == 'tenses' else GP_UNIT[it['grammarPoint']] if unit == 'targeted' else unit)
         pack['items'].append(it)
     json.dump(pack, open(path, 'w'), ensure_ascii=False, indent=1)
     print(unit, f'+{len(items)} → {len(pack["items"])} items')
