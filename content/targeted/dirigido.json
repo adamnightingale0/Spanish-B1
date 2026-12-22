@@ -116,73 +116,85 @@
    "id": "E1",
    "wrote": "Hace cuatro años desde he aprobado mi examen",
    "correct": "Hace cuatro años que aprobé mi examen",
-   "why": "hace + time + que + indefinido"
+   "why": "hace + time + que + indefinido",
+   "explain": "You mixed two structures. «desde» is for something still going on, with the present (Conduzco desde hace cuatro años), and «he aprobado» is the perfect, which doesn't fit an event four years ago. To say how long ago something finished, use hace + time + que + indefinido: «Hace cuatro años que aprobé» (or simply «Aprobé hace cuatro años»)."
   },
   {
    "id": "E2",
    "wrote": "Tenía que intentar cuatro veces",
    "correct": "Tuve que intentarlo cuatro veces",
-   "why": "a counted, finished event → indefinido"
+   "why": "a counted, finished event → indefinido",
+   "explain": "«Tenía que» (imperfecto) describes an obligation in the background, with no end. But you were counting: four attempts, and they are over. A counted, finished event takes the indefinido: «Tuve que». «intentar» also needs its object here: «intentarlo» (to try it)."
   },
   {
    "id": "E3",
    "wrote": "había suspendido completamente hasta mi última intenta",
    "correct": "suspendí completamente hasta el último intento",
-   "why": "a simple sequence → indefinido, not pluscuamperfecto"
+   "why": "a simple sequence → indefinido, not pluscuamperfecto",
+   "explain": "The pluscuamperfecto (había suspendido) is only for something that happened before another past moment you've already mentioned. Here you were just telling events in order, so the indefinido is right: «suspendí». Also, the noun is «el intento» (attempt); «intenta» is a verb form (he/she tries)."
   },
   {
    "id": "E4",
    "wrote": "aparcaba cuando tuve un accidente",
    "correct": "estaba aparcando cuando tuve un accidente",
-   "why": "action in progress + interruption"
+   "why": "action in progress + interruption",
+   "explain": "«aparcaba cuando tuve un accidente» is understandable, but on its own «aparcaba» can sound like a habit (I used to park). «estaba aparcando» makes it clear the action was in progress at that moment, and the event that interrupts it stays in the indefinido: «tuve un accidente»."
   },
   {
    "id": "E5",
    "wrote": "Cuando aprobé de mi prueba, pide un lección",
    "correct": "Cuando aprobé, pedí una clase",
-   "why": "pedir → pedí (yo); aprobar takes no de"
+   "why": "pedir → pedí (yo); aprobar takes no de",
+   "explain": "Two slips. «aprobar» takes a direct object, with no «de»: «aprobé el examen», or just «aprobé». And «pide» is the present for él/ella; for yo in the past you need «pedí». A driving lesson is «una clase» (feminine); «lección» is a lesson in a book."
   },
   {
    "id": "E6",
    "wrote": "estoy contento que lo hice",
    "correct": "me alegro de haberlo hecho",
-   "why": "me alegro de + infinitivo compuesto"
+   "why": "me alegro de + infinitivo compuesto",
+   "explain": "«estoy contento que lo hice» copies the English \"happy that I did it\". When you are happy about something you did yourself, Spanish uses de + infinitive, and for a finished action the compound infinitive (haber + participle): «me alegro de haberlo hecho». «que» + subjunctive is only for someone else's action: «me alegro de que hayas aprobado»."
   },
   {
    "id": "E7",
    "wrote": "recuerdo la ansiedad como pasé ayer",
    "correct": "recuerdo la ansiedad como si fuera ayer",
-   "why": "como si + imperfecto de subjuntivo (set phrase)"
+   "why": "como si + imperfecto de subjuntivo (set phrase)",
+   "explain": "«como pasé ayer» means \"as I spent yesterday\", which doesn't make sense here. \"As if it were yesterday\" is a fixed phrase: como si + imperfecto de subjuntivo, «como si fuera ayer». Learn it as one chunk."
   },
   {
    "id": "E8",
    "wrote": "te recomiendo que mandes lentamente",
    "correct": "te recomiendo que conduzcas despacio",
-   "why": "recomendar que + subjuntivo; mandar = to send"
+   "why": "recomendar que + subjuntivo; mandar = to send",
+   "explain": "The subjunctive was right (te recomiendo que + subjuntivo), but the verb was wrong: «mandar» means to send or to order. To drive is «conducir» in Spain, and its subjunctive is «conduzcas». For driving, «despacio» sounds more natural than «lentamente»."
   },
   {
    "id": "E9",
    "wrote": "quizás acampes en las playas",
    "correct": "quizás podáis acampar en la playa",
-   "why": "quizás + subjuntivo, and the right verb"
+   "why": "quizás + subjuntivo, and the right verb",
+   "explain": "Nuria is going with her boyfriend, so you are talking to both of them: vosotros, not tú. «quizás acampes» sounds like a guess about the future; with «poder» it becomes a suggestion: «quizás podáis acampar» (maybe you could camp). «en la playa» (singular) is the natural way to say it."
   },
   {
    "id": "E10",
    "wrote": "es una buena idea para hacer una clase… antes te vas",
    "correct": "es buena idea hacer una clase… antes de irte",
-   "why": "es buena idea + infinitivo; antes de + infinitivo"
+   "why": "es buena idea + infinitivo; antes de + infinitivo",
+   "explain": "«es buena idea» goes straight to the infinitive, with no «para»: «es buena idea hacer…». And «antes» needs «de» + infinitive when the subject is the same person: «antes de irte». «antes te vas» isn't a Spanish structure. With a different subject it's «antes de que te vayas»."
   },
   {
    "id": "E11",
    "wrote": "(no answer to «¿Qué harías tú?»)",
    "correct": "Yo que tú, haría…",
-   "why": "Yo que tú + condicional"
+   "why": "Yo que tú + condicional",
+   "explain": "Nuria asked «¿Qué harías tú?», and the email didn't answer it directly. The exam rewards answering every question in the friend's email. A conditional question gets a conditional answer: «Yo que tú, haría…» or «Yo en tu lugar, iría…»."
   },
   {
    "id": "E12",
    "wrote": "Una nota de cuidado: …",
    "correct": "Un consejo: … / Acabo de leer tu correo…",
-   "why": "natural email phrases"
+   "why": "natural email phrases",
+   "explain": "«Una nota de cuidado» is a word-for-word translation of \"a note of caution\" and isn't used in Spanish. To introduce advice, say «Un consejo:» or «Ten cuidado con…». In the same way, open the email with a set phrase such as «Acabo de leer tu correo…»."
   }
  ],
  "items": [
