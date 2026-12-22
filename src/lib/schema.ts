@@ -126,7 +126,7 @@ export const TargetedPack = z.object({
   subPoints: z.array(
     z.object({ id: z.string(), track: z.enum(['A', 'B', 'mis', 'prod']), title: z.string(), summary: z.string() })
   ),
-  sourceErrors: z.array(z.object({ id: z.string().regex(/^E\d+$/), wrote: z.string(), correct: z.string(), why: z.string() })),
+  sourceErrors: z.array(z.object({ id: z.string().regex(/^E\d+$/), wrote: z.string(), correct: z.string(), why: z.string(), explain: z.string().min(40) })),
   items: z.array(DrillItem)
 });
 

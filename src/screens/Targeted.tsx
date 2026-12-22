@@ -119,7 +119,10 @@ export function TargetedPage() {
               <div class="small">
                 → <b>{e.correct}</b>
               </div>
-              <div class="tiny muted">{e.why}</div>
+              <details class="small">
+                <summary class="muted">{e.why} · ¿por qué?</summary>
+                <p class="small">{e.explain}</p>
+              </details>
             </div>
           );
         })}
