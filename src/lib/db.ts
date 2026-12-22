@@ -16,6 +16,7 @@ export interface Attempt {
   override?: boolean; // the "typo" button turned a wrong mark into a right one
   ms?: number; // time spent on the item
   errorTag?: string; // what was confused, e.g. 'indefinido→imperfecto' (see errors.ts)
+  grade?: number; // self-rating on reveal cards: 1 Again, 2 Hard, 3 Good, 4 Easy
 }
 
 export interface Settings {
@@ -31,6 +32,9 @@ export interface Settings {
   pageOffset: number; // PDF page = printed page + pageOffset
   placementDone: number | null;
   conjBest: number; // best flashcard session score (irregular indefinido)
+  targetedMix: 'auto' | 'pasados' | 'consejos' | 'mitad'; // Entreno dirigido balance
+  targetedAfterExam: boolean; // keep Entreno dirigido on after the exam date
+  targetedLastDone: string | null; // yyyy-mm-dd of the last finished Entreno dirigido
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -45,7 +49,10 @@ export const DEFAULT_SETTINGS: Settings = {
   firstRun: Date.now(),
   pageOffset: 1,
   placementDone: null,
-  conjBest: 0
+  conjBest: 0,
+  targetedMix: 'auto',
+  targetedAfterExam: false,
+  targetedLastDone: null
 };
 
 const attemptsStore = createStore('b1-attempts', 'attempts');

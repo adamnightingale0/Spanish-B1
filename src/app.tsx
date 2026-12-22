@@ -19,6 +19,8 @@ import { SkillList, TaskPage, PaperPage } from './screens/Skills';
 import { WritingList, WritingPage } from './screens/Writing';
 import { MockPage } from './screens/Mock';
 import { WeeklyPage } from './screens/Weekly';
+import { TargetedPage } from './screens/Targeted';
+import { PhrasesScreen } from './screens/Phrases';
 
 function useHashRoute(): string {
   const read = () => location.hash.replace(/^#\/?/, '') || 'home';
@@ -134,6 +136,13 @@ export function App() {
     case 'drill':
       screen = session ? <Drill key={session.startedAt} spec={session} /> : <Home />;
       tabs = !session;
+      break;
+    case 'dirigido':
+      screen = <TargetedPage />;
+      break;
+    case 'frases':
+      screen = <PhrasesScreen />;
+      tabs = false;
       break;
     case 'sorter':
       screen = <Sorter />;

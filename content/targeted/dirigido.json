@@ -1,0 +1,5013 @@
+{
+ "id": "dirigido",
+ "title": "Entreno dirigido: pasados y consejos",
+ "subPoints": [
+  {
+   "id": "pas-acotado",
+   "track": "A",
+   "title": "Hechos acotados: veces y periodos cerrados",
+   "summary": "A counted number of times (cuatro veces) or a closed period (cinco años, toda la semana) makes the event finished and bounded → indefinido, even if it sounds like description."
+  },
+  {
+   "id": "pas-interrumpida",
+   "track": "A",
+   "title": "Acción en curso + interrupción",
+   "summary": "The action in progress takes estaba + gerundio (or the imperfecto); the event that interrupts it takes the indefinido: Estaba aparcando cuando tuve un accidente."
+  },
+  {
+   "id": "pas-habito",
+   "track": "A",
+   "title": "Hábitos frente a hechos únicos",
+   "summary": "Repeated past habits (cada día, siempre, los domingos, antes) → imperfecto. One single occasion (un día, aquel sábado) → indefinido."
+  },
+  {
+   "id": "pas-significado",
+   "track": "A",
+   "title": "Verbos que cambian: supe / sabía, tuve que / tenía que",
+   "summary": "supe = I found out, sabía = I knew. conocí = I met, conocía = I knew (someone). tuve que = I had to (and did), tenía que = I was supposed to. pude = I managed to."
+  },
+  {
+   "id": "pas-perfecto-es",
+   "track": "A",
+   "title": "Perfecto o indefinido (España)",
+   "summary": "In Spain: a period that is still open (hoy, esta mañana, este año, ya, todavía no, nunca) → perfecto. A closed one (ayer, el lunes pasado, en 2023, hace dos años) → indefinido."
+  },
+  {
+   "id": "pas-hace-que",
+   "track": "A",
+   "title": "Hace … que / desde hace",
+   "summary": "Hace + time + que + indefinido for a finished event (Hace cuatro años que aprobé). Present + desde hace for something still true (Conduzco desde hace cuatro años)."
+  },
+  {
+   "id": "pas-pluscuam",
+   "track": "A",
+   "title": "¿Pluscuamperfecto o no?",
+   "summary": "había + participle only for something earlier than another past event (Cuando llegué, el tren ya había salido). A simple sequence of events stays in the indefinido."
+  },
+  {
+   "id": "pas-formas",
+   "track": "A",
+   "title": "Formas irregulares del indefinido",
+   "summary": "tuve, estuve, hice, fui, pedí / pidió, supe, pude, quise, dije, conduje, puse, vine: irregular stems take no accent."
+  },
+  {
+   "id": "pas-historias",
+   "track": "A",
+   "title": "Historias (todos los pasados)",
+   "summary": "Short anecdotes that mix every past tense, like the anecdote paragraph of your email."
+  },
+  {
+   "id": "subj-recomendar",
+   "track": "B",
+   "title": "Te recomiendo / aconsejo que + subjuntivo",
+   "summary": "recomendar, aconsejar and sugerir + que + present subjunctive: te recomiendo que conduzcas (conducir → conduzco → conduzcas)."
+  },
+  {
+   "id": "subj-esperar",
+   "track": "B",
+   "title": "Espero que / ojalá / ¡que…!",
+   "summary": "espero que, ojalá and ¡que…! + subjunctive for wishes. Same subject → infinitive: espero verte pronto."
+  },
+  {
+   "id": "subj-quizas",
+   "track": "B",
+   "title": "Quizás, tal vez, a lo mejor",
+   "summary": "quizás and tal vez take the subjunctive or the indicative. a lo mejor only takes the indicative: a lo mejor vamos."
+  },
+  {
+   "id": "yo-que-tu",
+   "track": "B",
+   "title": "Yo que tú + condicional",
+   "summary": "Yo que tú / Yo en tu lugar + conditional answers «¿Qué harías tú?» directly: Yo que tú, haría una clase de autopista."
+  },
+  {
+   "id": "consejo-estructuras",
+   "track": "B",
+   "title": "Deberías, lo mejor es que, ¿por qué no…?",
+   "summary": "deberías + infinitive; lo mejor es que / es buena idea que + subjunctive; es buena idea + infinitive (no para); ¿por qué no + present?"
+  },
+  {
+   "id": "antes-de",
+   "track": "B",
+   "title": "Antes de / para + infinitivo o subjuntivo",
+   "summary": "Same subject → antes de / después de / para + infinitive (antes de irte). Different subject → antes de que / para que + subjunctive (antes de que te vayas)."
+  },
+  {
+   "id": "frases-correo",
+   "track": "B",
+   "title": "Frases del correo informal",
+   "summary": "Ready-made lines: Acabo de leer tu correo, Me alegro mucho de que…, me alegro de haberlo hecho, como si fuera ayer, Ya me contarás, ¡Que te vaya genial!"
+  },
+  {
+   "id": "mis-frases",
+   "track": "mis",
+   "title": "Tus frases del correo a Nuria",
+   "summary": "Your own sentences from Texto 2, to fix one by one until they stick."
+  },
+  {
+   "id": "frase-propia",
+   "track": "prod",
+   "title": "Frase propia",
+   "summary": "Answer a friend in 1–3 sentences using the target structures, then compare with the model."
+  }
+ ],
+ "sourceErrors": [
+  {
+   "id": "E1",
+   "wrote": "Hace cuatro años desde he aprobado mi examen",
+   "correct": "Hace cuatro años que aprobé mi examen",
+   "why": "hace + time + que + indefinido"
+  },
+  {
+   "id": "E2",
+   "wrote": "Tenía que intentar cuatro veces",
+   "correct": "Tuve que intentarlo cuatro veces",
+   "why": "a counted, finished event → indefinido"
+  },
+  {
+   "id": "E3",
+   "wrote": "había suspendido completamente hasta mi última intenta",
+   "correct": "suspendí completamente hasta el último intento",
+   "why": "a simple sequence → indefinido, not pluscuamperfecto"
+  },
+  {
+   "id": "E4",
+   "wrote": "aparcaba cuando tuve un accidente",
+   "correct": "estaba aparcando cuando tuve un accidente",
+   "why": "action in progress + interruption"
+  },
+  {
+   "id": "E5",
+   "wrote": "Cuando aprobé de mi prueba, pide un lección",
+   "correct": "Cuando aprobé, pedí una clase",
+   "why": "pedir → pedí (yo); aprobar takes no de"
+  },
+  {
+   "id": "E6",
+   "wrote": "estoy contento que lo hice",
+   "correct": "me alegro de haberlo hecho",
+   "why": "me alegro de + infinitivo compuesto"
+  },
+  {
+   "id": "E7",
+   "wrote": "recuerdo la ansiedad como pasé ayer",
+   "correct": "recuerdo la ansiedad como si fuera ayer",
+   "why": "como si + imperfecto de subjuntivo (set phrase)"
+  },
+  {
+   "id": "E8",
+   "wrote": "te recomiendo que mandes lentamente",
+   "correct": "te recomiendo que conduzcas despacio",
+   "why": "recomendar que + subjuntivo; mandar = to send"
+  },
+  {
+   "id": "E9",
+   "wrote": "quizás acampes en las playas",
+   "correct": "quizás podáis acampar en la playa",
+   "why": "quizás + subjuntivo, and the right verb"
+  },
+  {
+   "id": "E10",
+   "wrote": "es una buena idea para hacer una clase… antes te vas",
+   "correct": "es buena idea hacer una clase… antes de irte",
+   "why": "es buena idea + infinitivo; antes de + infinitivo"
+  },
+  {
+   "id": "E11",
+   "wrote": "(no answer to «¿Qué harías tú?»)",
+   "correct": "Yo que tú, haría…",
+   "why": "Yo que tú + condicional"
+  },
+  {
+   "id": "E12",
+   "wrote": "Una nota de cuidado: …",
+   "correct": "Un consejo: … / Acabo de leer tu correo…",
+   "why": "natural email phrases"
+  }
+ ],
+ "items": [
+  {
+   "id": "tg-f-001",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "A counted number of times (tres veces) makes it a finished, bounded event → indefinido.",
+   "contrast": "Ese día tenía que estar en clase a las ocho, pero llegué tarde.",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "sourceError": "E2",
+   "prompt": "Para sacarme el carné ___ (tener, yo) que repetir el examen práctico tres veces.",
+   "answers": [
+    "tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-002",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "toda una semana is a closed period, even though «enfermo» sounds like a description → indefinido.",
+   "contrast": "Estaba enfermo cuando me llamaste (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "El año pasado ___ enfermo toda una semana y no fui a clase.",
+   "options": [
+    "estuve",
+    "estaba",
+    "he estado"
+   ],
+   "answers": [
+    "estuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-003",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "A measured, finished period (cinco años, de 1990 a 1995) → indefinido.",
+   "contrast": "Cuando yo nací, mis abuelos vivían en Londres (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "Mis abuelos ___ en Londres cinco años, de 1990 a 1995.",
+   "options": [
+    "vivieron",
+    "vivían",
+    "han vivido"
+   ],
+   "answers": [
+    "vivieron"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-004",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "cuatro veces counts the events → indefinido.",
+   "contrast": "Antes la llamaba todos los días (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Ayer ___ (llamar, yo) a Nuria cuatro veces, pero no contestó.",
+   "answers": [
+    "llamé"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-005",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "How long something lasted, as a finished whole → indefinido.",
+   "contrast": "La reunión duraba ya tres horas cuando alguien abrió la ventana (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "La reunión ___ tres horas y salimos agotados.",
+   "options": [
+    "duró",
+    "duraba",
+    "ha durado"
+   ],
+   "answers": [
+    "duró"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-006",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "You actually tried four times: a finished, counted event → tuve que.",
+   "contrast": "Tenía que estudiar, pero me fui al cine (I was supposed to).",
+   "subPoint": "pas-acotado",
+   "sourceError": "E2",
+   "prompt": "Tenía que intentarlo cuatro veces antes de aprobar.",
+   "errorIndex": 0,
+   "answers": [
+    "Tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-007",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "En 2022 + a closed duration (seis meses) → indefinido.",
+   "contrast": "En 2022 trabajaba en un hotel (background to another event).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "En 2022 ___ (trabajar, yo) seis meses en un hotel de Málaga.",
+   "answers": [
+    "trabajé"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-008",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "dos veces counts the events → indefinido, even inside «cuando era estudiante».",
+   "contrast": "Cuando era estudiante, compartía piso con tres chicas (description).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Cuando era estudiante, ___ de piso dos veces en un solo año.",
+   "options": [
+    "cambié",
+    "cambiaba",
+    "he cambiado"
+   ],
+   "answers": [
+    "cambié"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-009",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hasta las dos closes the period → indefinido.",
+   "contrast": "A las dos todavía estábamos en el bar (background at that moment).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "Anoche ___ (estar, nosotros) en el bar hasta las dos de la mañana.",
+   "answers": [
+    "estuvimos"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-010",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "A sequence of finished events → indefinido.",
+   "contrast": "Normalmente iba andando (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Esperé el autobús media hora y al final ___ andando.",
+   "options": [
+    "fui",
+    "iba",
+    "he ido"
+   ],
+   "answers": [
+    "fui"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-011",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "An overall verdict on a finished event → indefinido.",
+   "contrast": "El estadio era enorme (description).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "El concierto ___ (ser) increíble; lo recordaré siempre.",
+   "answers": [
+    "fue"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-012",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "todo el verano de 2019: a closed period → indefinido.",
+   "contrast": "Aquel verano trabajaba de camarera y por eso no vino a la playa (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "Mi hermana ___ de camarera todo el verano de 2019.",
+   "options": [
+    "trabajó",
+    "trabajaba",
+    "ha trabajado"
+   ],
+   "answers": [
+    "trabajó"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-013",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "dos veces + el curso pasado → finished, counted events → indefinido.",
+   "contrast": "Antes suspendía siempre los exámenes de matemáticas (habit).",
+   "subPoint": "pas-acotado",
+   "prompt": "El curso pasado suspendía el examen dos veces.",
+   "errorIndex": 3,
+   "answers": [
+    "suspendí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-014",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "tres días counts the occasions → indefinido.",
+   "contrast": "Antes iba al gimnasio tres días a la semana (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "La semana pasada ___ (ir, yo) al gimnasio tres días.",
+   "answers": [
+    "fui"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-015",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "Finished events within a closed trip → indefinido.",
+   "contrast": "Cuando vivía en Roma, visitaba un museo cada domingo (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Estuve en Roma una semana y ___ todos los museos.",
+   "options": [
+    "visité",
+    "visitaba",
+    "he visitado"
+   ],
+   "answers": [
+    "visité"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-016",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Its whole length, as a finished fact → indefinido.",
+   "contrast": "La película duraba tres horas, así que compramos palomitas (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "La película ___ (durar) casi tres horas, pero no me aburrí.",
+   "answers": [
+    "duró"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-017",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "A closed period in the past (de 2018 a 2020) → indefinido.",
+   "contrast": "¿Cuánto tiempo llevas en Sevilla? (still now)",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "—¿Cuánto tiempo ___ en Irlanda? —Dos años, de 2018 a 2020.",
+   "options": [
+    "estuviste",
+    "estabas",
+    "has estado"
+   ],
+   "answers": [
+    "estuviste"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-018",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "los diez días: the whole closed period → indefinido.",
+   "contrast": "Cuando salimos del hotel, llovía (background).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-acotado",
+   "prompt": "Nunca olvidaré aquel viaje: ___ (llover) los diez días.",
+   "answers": [
+    "llovió"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-019",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "One finished event with a measured length → indefinido.",
+   "contrast": "Antes me costaba mucho aparcar (habit / general difficulty).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Me ___ dos horas encontrar aparcamiento en el centro.",
+   "options": [
+    "costó",
+    "costaba",
+    "ha costado"
+   ],
+   "answers": [
+    "costó"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-020",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "y luego… : the next event in a sequence → indefinido.",
+   "contrast": "Siempre nos íbamos a dormir tardísimo (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-acotado",
+   "prompt": "Hablamos por teléfono un buen rato y luego ___ a dormir.",
+   "options": [
+    "nos fuimos",
+    "nos íbamos",
+    "nos hemos ido"
+   ],
+   "answers": [
+    "nos fuimos"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-021",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "The action in progress → estaba + gerundio (or imperfecto); the call interrupts it → indefinido.",
+   "contrast": "Crucé la calle y me llamó mi madre (one event after another).",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Ayer ___ (cruzar, yo) la calle cuando me llamó mi madre.",
+   "answers": [
+    "estaba cruzando",
+    "cruzaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-022",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "mientras + action in progress → imperfecto (or estaba + gerundio).",
+   "contrast": "Cenamos y luego se fue la luz.",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Mientras ___ (cenar, nosotros), se fue la luz.",
+   "answers": [
+    "cenábamos",
+    "estábamos cenando"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-023",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "The interrupting event → indefinido.",
+   "contrast": "El teléfono sonaba sin parar (background).",
+   "why": "completed-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Estaba duchándome cuando ___ el timbre.",
+   "options": [
+    "sonó",
+    "sonaba",
+    "ha sonado"
+   ],
+   "answers": [
+    "sonó"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-024",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "What was going on when you arrived → estaba + gerundio (or imperfecto).",
+   "contrast": "Cuando llegaste, hablé con mi jefe (after you arrived).",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Cuando llegaste, yo ___ (hablar) por teléfono con mi jefe.",
+   "answers": [
+    "estaba hablando",
+    "hablaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-025",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "The event that happened during the run → indefinido.",
+   "contrast": "Mientras corría, escuchaba música (two backgrounds).",
+   "why": "completed-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Me ___ el móvil mientras corría por el parque.",
+   "options": [
+    "robaron",
+    "robaban",
+    "han robado"
+   ],
+   "answers": [
+    "robaron"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-026",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "The interruption is a single event → indefinido.",
+   "contrast": "Estaba durmiendo cuando llamó el cartero.",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Estaba durmiendo cuando llamaba el cartero.",
+   "errorIndex": 3,
+   "answers": [
+    "llamó"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-027",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "The background action in progress → imperfecto or estaba + gerundio.",
+   "contrast": "Conduje dos horas y luego empezó a nevar (sequence).",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "___ (Conducir, yo) por la autopista cuando empezó a nevar.",
+   "answers": [
+    "Conducía",
+    "Estaba conduciendo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-028",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "cuando + action in progress at that moment → imperfecto.",
+   "contrast": "Cuando salí de casa, llamé a Marta (after leaving).",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Cuando ___ de casa, me encontré con Marta en la puerta.",
+   "options": [
+    "salía",
+    "saldré",
+    "salga"
+   ],
+   "answers": [
+    "salía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-029",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "de repente + the interrupting event → indefinido.",
+   "contrast": "Mientras veíamos la serie, oíamos a los vecinos (background).",
+   "why": "completed-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Estábamos viendo una serie cuando de repente ___ (oír, nosotros) un ruido muy fuerte.",
+   "answers": [
+    "oímos"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-030",
+   "type": "transform",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Action in progress (estaba aparcando) + interruption (tuve un accidente).",
+   "contrast": "Aparqué y luego tuve un accidente (sequence).",
+   "subPoint": "pas-interrumpida",
+   "sourceError": "E4",
+   "instruction": "Une las dos frases con «cuando». La primera acción estaba en curso.",
+   "prompt": "Yo aparcaba. / Tuve un accidente.",
+   "answers": [
+    "Estaba aparcando cuando tuve un accidente.",
+    "Aparcaba cuando tuve un accidente."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-031",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "The lesson was in progress when the director came in → imperfecto.",
+   "contrast": "El profesor explicó la lección y luego entró el director.",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "El profesor ___ la lección cuando entró el director.",
+   "options": [
+    "explicaba",
+    "explicó",
+    "ha explicado"
+   ],
+   "answers": [
+    "explicaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-032",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "mientras + action in progress → imperfecto (or estaba + gerundio).",
+   "contrast": "Subí las escaleras y se me cayó el café.",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Se me cayó el café mientras ___ (subir, yo) las escaleras.",
+   "answers": [
+    "subía",
+    "estaba subiendo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-033",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "An action in progress interrupted by another → estaba + gerundio, not estuve.",
+   "contrast": "Estuve paseando al perro dos horas (closed period).",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Cuando estuve paseando al perro, empezó a llover.",
+   "errorIndex": 1,
+   "answers": [
+    "estaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-034",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "The background situation when the event happened → imperfecto.",
+   "contrast": "Trabajé en una librería dos años (closed period).",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "Nos conocimos en 2020. Yo ___ en una librería y él entró a comprar un libro.",
+   "options": [
+    "trabajaba",
+    "trabajé",
+    "he trabajado"
+   ],
+   "answers": [
+    "trabajaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-035",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "What were you doing at that moment → imperfecto (or estabas haciendo).",
+   "contrast": "¿Qué hiciste después de la llamada?",
+   "why": "interrupted-action",
+   "subPoint": "pas-interrumpida",
+   "prompt": "¿Qué ___ (hacer, tú) cuando te llamé? No contestaste.",
+   "answers": [
+    "hacías",
+    "estabas haciendo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-036",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "todos los sábados → a repeated habit → imperfecto.",
+   "contrast": "Un sábado jugué contra el equipo de mi primo (one occasion).",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "De pequeño ___ al fútbol todos los sábados.",
+   "options": [
+    "jugaba",
+    "jugué",
+    "he jugado"
+   ],
+   "answers": [
+    "jugaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-037",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "cada día → habit → imperfecto (ir: iba).",
+   "contrast": "Un día fui en bici.",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "Cuando vivía en Madrid, ___ (ir, yo) al trabajo en metro cada día.",
+   "answers": [
+    "iba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-038",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "Un sábado = one occasion → indefinido.",
+   "contrast": "Los sábados jugaba al fútbol (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-habito",
+   "prompt": "Un sábado ___ al fútbol con mi padre y marqué un gol.",
+   "options": [
+    "jugué",
+    "jugaba",
+    "he jugado"
+   ],
+   "answers": [
+    "jugué"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-039",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "A daily routine, even as a sequence → imperfecto.",
+   "contrast": "Ese día me levanté, desayuné y fui al trabajo (one day).",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "Cada día me levantaba, ___ (desayunar) y luego iba al trabajo.",
+   "answers": [
+    "desayunaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-040",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "antes + todos los veranos → habit → imperfecto.",
+   "contrast": "El verano pasado fui a la playa con mis primos.",
+   "subPoint": "pas-habito",
+   "prompt": "Antes fui a la playa todos los veranos con mis primos.",
+   "errorIndex": 1,
+   "answers": [
+    "iba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-041",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "siempre → habit → imperfecto.",
+   "contrast": "El primer día me senté en la primera fila.",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "En el colegio siempre ___ (sentarse, yo) en la última fila.",
+   "answers": [
+    "me sentaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-042",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "aquel día, por primera vez → a single event → indefinido.",
+   "contrast": "Normalmente iba en autobús (habit).",
+   "why": "completed-action",
+   "subPoint": "pas-habito",
+   "prompt": "Aquel día, por primera vez, ___ en coche al trabajo.",
+   "options": [
+    "fui",
+    "iba",
+    "he ido"
+   ],
+   "answers": [
+    "fui"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-043",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "los domingos → habit → imperfecto.",
+   "contrast": "El domingo pasado nos prepararon paella.",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "Los domingos mis abuelos nos ___ (preparar) paella.",
+   "answers": [
+    "preparaban"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-044",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "antes (a past habit, against now) → imperfecto.",
+   "contrast": "Lo dejé hace dos años (event).",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "Antes ___ mucho, pero lo dejé hace dos años.",
+   "options": [
+    "fumaba",
+    "fumé",
+    "he fumado"
+   ],
+   "answers": [
+    "fumaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-045",
+   "type": "transform",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "A childhood habit → imperfecto (ir: íbamos).",
+   "contrast": "Aquel verano fuimos a Portugal.",
+   "subPoint": "pas-habito",
+   "instruction": "Cambia al pasado: es un hábito de tu infancia.",
+   "prompt": "Cada verano vamos al pueblo de mi madre.",
+   "answers": [
+    "Cada verano íbamos al pueblo de mi madre."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-046",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "a menudo → habit → imperfecto.",
+   "contrast": "Anoche nos quedamos estudiando hasta tarde.",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "A menudo ___ (quedarse, nosotros) estudiando en la biblioteca hasta tarde.",
+   "answers": [
+    "nos quedábamos"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-047",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "siempre → habit → imperfecto.",
+   "contrast": "Una noche nos contó una historia de miedo.",
+   "why": "habit",
+   "subPoint": "pas-habito",
+   "prompt": "Mi abuela siempre nos ___ cuentos antes de dormir.",
+   "options": [
+    "contaba",
+    "contó",
+    "ha contado"
+   ],
+   "answers": [
+    "contaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-048",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "sabía = I knew (a state). supe = I found out (an event).",
+   "contrast": "Lo supe ayer, cuando me llamó.",
+   "subPoint": "pas-significado",
+   "prompt": "No ___ que Nuria tenía carné hasta que me lo dijo su hermano.",
+   "options": [
+    "sabía",
+    "supe"
+   ],
+   "answers": [
+    "sabía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-049",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "supe = I found out, a single moment → indefinido.",
+   "contrast": "Ya lo sabía (I already knew).",
+   "subPoint": "pas-significado",
+   "prompt": "Lo ___ ayer por la tarde, cuando me llamó Nuria.",
+   "options": [
+    "supe",
+    "sabía"
+   ],
+   "answers": [
+    "supe"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-050",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "conocí = I met (an event).",
+   "contrast": "Ya la conocía del colegio (I knew her).",
+   "subPoint": "pas-significado",
+   "prompt": "A Marta la ___ en una fiesta en 2021; ahora es mi mejor amiga.",
+   "options": [
+    "conocí",
+    "conocía"
+   ],
+   "answers": [
+    "conocí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-051",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "conocía = I already knew her (a state).",
+   "contrast": "La conocí en el trabajo (I met her).",
+   "subPoint": "pas-significado",
+   "prompt": "Ya ___ a Marta cuando empezamos a trabajar juntos.",
+   "options": [
+    "conocía",
+    "conocí"
+   ],
+   "answers": [
+    "conocía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-052",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "tuve que = I had to, and I did it. A finished, counted event.",
+   "contrast": "Tenía que estudiar, pero me fui al cine.",
+   "subPoint": "pas-significado",
+   "sourceError": "E2",
+   "prompt": "Para aprobar ___ que intentarlo cuatro veces.",
+   "options": [
+    "tuve",
+    "tenía"
+   ],
+   "answers": [
+    "tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-053",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "tenía que = I was supposed to (and the sentence says I didn't).",
+   "contrast": "Tuve que estudiar toda la tarde (and I did).",
+   "subPoint": "pas-significado",
+   "prompt": "Esa tarde ___ que estudiar, pero me fui al cine.",
+   "options": [
+    "tenía",
+    "tuve"
+   ],
+   "answers": [
+    "tenía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-054",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "pude = I managed to (a result).",
+   "contrast": "Antes podía abrir esa puerta sin llave (ability, background).",
+   "subPoint": "pas-significado",
+   "prompt": "Al final ___ abrir la puerta con un cuchillo.",
+   "options": [
+    "pude",
+    "podía"
+   ],
+   "answers": [
+    "pude"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-055",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "quería = I wanted to (a state); the plan didn't happen.",
+   "contrast": "Quise abrir la ventana, pero no pude (I tried).",
+   "subPoint": "pas-significado",
+   "prompt": "___ ir a la fiesta, pero estaba demasiado cansado.",
+   "options": [
+    "Quería",
+    "Quise"
+   ],
+   "answers": [
+    "Quería"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-056",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "An ability in the past (background) → sabía.",
+   "contrast": "Supe nadar a los siete años (I learned then).",
+   "subPoint": "pas-significado",
+   "prompt": "Cuando era pequeño, ___ nadar muy bien.",
+   "options": [
+    "sabía",
+    "supe"
+   ],
+   "answers": [
+    "sabía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-057",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "She found out at one moment → supo (indefinido).",
+   "contrast": "Mi madre ya sabía la noticia.",
+   "subPoint": "pas-significado",
+   "prompt": "Mi madre ___ (saber) la noticia por la radio aquella misma mañana.",
+   "answers": [
+    "supo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-058",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "Where did you meet → a single event → conociste.",
+   "contrast": "¿Conocías a alguien en Sevilla antes de venir?",
+   "subPoint": "pas-significado",
+   "prompt": "¿Dónde ___ (conocer, tú) a tu pareja? —En la autoescuela, hace tres años.",
+   "answers": [
+    "conociste"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-059",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "You actually had to walk back → tuve que.",
+   "contrast": "Tenía que volver pronto (I was supposed to).",
+   "subPoint": "pas-significado",
+   "prompt": "Perdí el último autobús y ___ (tener, yo) que volver andando.",
+   "answers": [
+    "tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-060",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "pude = I managed to (it happened).",
+   "contrast": "Antes podía convencerla de cualquier cosa (general ability).",
+   "subPoint": "pas-significado",
+   "prompt": "Insistí mucho y al final ___ convencerla: vino con nosotros.",
+   "options": [
+    "pude",
+    "podía"
+   ],
+   "answers": [
+    "pude"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-061",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "The moment I found out → supe.",
+   "contrast": "Sabía que conducía mal (I knew).",
+   "subPoint": "pas-significado",
+   "prompt": "Cuando ___ (saber, yo) lo del accidente, fui corriendo al hospital.",
+   "answers": [
+    "supe"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-062",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "antes … ahora: a past routine → tenía que (imperfecto).",
+   "contrast": "Ayer tuve que coger dos autobuses.",
+   "subPoint": "pas-significado",
+   "prompt": "Antes ___ que coger dos autobuses para ir a clase; ahora voy andando.",
+   "options": [
+    "tenía",
+    "tuve"
+   ],
+   "answers": [
+    "tenía"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-063",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "In Spain, esta mañana is a period that hasn't finished → pretérito perfecto.",
+   "contrast": "Ayer fui a la autoescuela.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Esta mañana ___ (ir, yo) a la autoescuela a pedir una clase de autopista.",
+   "answers": [
+    "he ido"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-064",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "ayer is a closed period → indefinido.",
+   "contrast": "Esta mañana he ido a la autoescuela.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Ayer ___ (ir, yo) a la autoescuela a pedir una clase de autopista.",
+   "answers": [
+    "fui"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-065",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hoy → perfecto in Spain.",
+   "contrast": "Ayer me levanté muy tarde.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Hoy ___ muy tarde porque no ha sonado el despertador.",
+   "options": [
+    "me he levantado",
+    "me levanté",
+    "me levantaba"
+   ],
+   "answers": [
+    "me he levantado"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-066",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "el lunes pasado → closed → indefinido.",
+   "contrast": "Esta semana he aprobado el teórico.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "El lunes pasado ___ el examen teórico.",
+   "options": [
+    "aprobé",
+    "he aprobado",
+    "aprobaba"
+   ],
+   "answers": [
+    "aprobé"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-067",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "este año is still open → perfecto.",
+   "contrast": "El año pasado leí cinco novelas.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Este año ___ (leer, yo) más novelas en español que nunca.",
+   "answers": [
+    "he leído"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-068",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "ya (up to now) → perfecto.",
+   "contrast": "Le escribí el domingo.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "—¿Ya ___ a Nuria? —Sí, le he contestado hace un rato.",
+   "options": [
+    "le has escrito",
+    "le escribiste",
+    "le escribías"
+   ],
+   "answers": [
+    "le has escrito"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-069",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "esta semana is still open → perfecto in Spain.",
+   "contrast": "La semana pasada estudié mucho.",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Esta semana estudié mucho para el examen.",
+   "errorIndex": 2,
+   "answers": [
+    "he estudiado"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-070",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "ayer → indefinido, never perfecto.",
+   "contrast": "Hoy he quedado con Nuria.",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Ayer he quedado con Nuria para tomar un café.",
+   "errorIndex": 1,
+   "answers": [
+    "quedé"
+   ],
+   "errorLength": 2,
+   "unit": 2
+  },
+  {
+   "id": "tg-f-071",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "A year in the past → indefinido (sacar → saqué).",
+   "contrast": "Este año me he sacado el carné.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "En 2023 ___ (sacarse, yo) el carné de conducir.",
+   "answers": [
+    "me saqué"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-072",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "alguna vez = life experience up to now → perfecto.",
+   "contrast": "Conduje por la izquierda en Londres en 2019.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "¿___ alguna vez por la izquierda, como en Inglaterra?",
+   "options": [
+    "Has conducido",
+    "Condujiste",
+    "Conducías"
+   ],
+   "answers": [
+    "Has conducido"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-073",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "esta tarde (today) → perfecto (ver → visto).",
+   "contrast": "El viernes vimos una película.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Esta tarde ___ (ver, nosotros) una película muy buena en el cine.",
+   "answers": [
+    "hemos visto"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-074",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hace + time (ago) → indefinido.",
+   "contrast": "Este año he venido tres veces.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Hace dos años ___ a Sevilla por primera vez.",
+   "options": [
+    "vine",
+    "he venido",
+    "venía"
+   ],
+   "answers": [
+    "vine"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-075",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "todavía no → perfecto.",
+   "contrast": "Los recibí ayer.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Todavía no ___ (recibir, yo) los resultados del examen.",
+   "answers": [
+    "he recibido"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-076",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "anoche → closed → indefinido.",
+   "contrast": "Esta noche he dormido fatal (said the same morning).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Anoche ___ muy mal: había mucho ruido en la calle.",
+   "options": [
+    "dormí",
+    "he dormido",
+    "dormía"
+   ],
+   "answers": [
+    "dormí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-077",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "este fin de semana (just ending, still «this») → perfecto (hacer → hecho).",
+   "contrast": "El fin de semana pasado hizo frío.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Este fin de semana ___ (hacer) un tiempo estupendo.",
+   "answers": [
+    "ha hecho"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-078",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hoy → perfecto in Spain.",
+   "contrast": "Ayer tuve una reunión muy larga.",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Hoy tuve una reunión muy larga con mi jefa.",
+   "errorIndex": 1,
+   "answers": [
+    "he tenido"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-079",
+   "type": "choice",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "el verano pasado → closed → indefinido.",
+   "contrast": "Este verano he ido a Portugal.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "El verano pasado ___ a Portugal con mis amigos.",
+   "options": [
+    "fui",
+    "he ido",
+    "iba"
+   ],
+   "answers": [
+    "fui"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-080",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "últimamente (up to now) → perfecto.",
+   "contrast": "La semana pasada dormí muy poco.",
+   "why": "time-marker-open",
+   "subPoint": "pas-perfecto-es",
+   "prompt": "Últimamente ___ (dormir, yo) muy poco por los nervios del examen.",
+   "answers": [
+    "he dormido"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-081",
+   "type": "transform",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hoy → perfecto (he comido).",
+   "contrast": "Ayer comí…",
+   "subPoint": "pas-perfecto-es",
+   "instruction": "Cambia «ayer» por «hoy» y adapta el verbo.",
+   "prompt": "Ayer comí con mis compañeros de clase.",
+   "answers": [
+    "Hoy he comido con mis compañeros de clase."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-082",
+   "type": "transform",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "el martes pasado → indefinido (hablé).",
+   "contrast": "Esta mañana he hablado…",
+   "subPoint": "pas-perfecto-es",
+   "instruction": "Cambia «esta mañana» por «el martes pasado» y adapta el verbo.",
+   "prompt": "Esta mañana he hablado con la profesora.",
+   "answers": [
+    "El martes pasado hablé con la profesora."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-083",
+   "type": "transform",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "Hace + time + que + indefinido for a finished event. Never «desde he aprobado».",
+   "contrast": "Conduzco desde hace cuatro años (still true now).",
+   "subPoint": "pas-hace-que",
+   "sourceError": "E1",
+   "instruction": "Reescribe la frase empezando con «Hace…».",
+   "prompt": "Aprobé el examen hace cuatro años.",
+   "answers": [
+    "Hace cuatro años que aprobé el examen."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-084",
+   "type": "gap",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "A finished event + hace … que → indefinido.",
+   "contrast": "Vivo en Sevilla desde hace dos años (still true).",
+   "why": "time-marker-closed",
+   "subPoint": "pas-hace-que",
+   "prompt": "Hace dos años que ___ (mudarse, yo) a Sevilla.",
+   "answers": [
+    "me mudé"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-085",
+   "type": "choice",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "Present + desde hace + amount of time (still true now).",
+   "contrast": "Me mudé a Sevilla hace dos años.",
+   "subPoint": "pas-hace-que",
+   "prompt": "Vivo en Sevilla ___ dos años.",
+   "options": [
+    "desde hace",
+    "hace",
+    "desde"
+   ],
+   "answers": [
+    "desde hace"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-086",
+   "type": "choice",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "Hace + time + que + indefinido.",
+   "contrast": "Doy clases de conducir desde hace tres meses.",
+   "subPoint": "pas-hace-que",
+   "prompt": "___ tres meses que empecé las clases de conducir.",
+   "options": [
+    "Hace",
+    "Desde hace",
+    "Desde"
+   ],
+   "answers": [
+    "Hace"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-087",
+   "type": "gap",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "desde hace + amount of time; desde alone goes with a date (desde 2016).",
+   "contrast": "Conozco a Nuria desde 2016.",
+   "subPoint": "pas-hace-que",
+   "prompt": "Conozco a Nuria desde ___ diez años.",
+   "answers": [
+    "hace"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-088",
+   "type": "transform",
+   "grammarPoint": "desde-hace",
+   "difficulty": 2,
+   "feedback": "Present + desde hace + time: still true now.",
+   "contrast": "Empecé a estudiar español hace un año.",
+   "subPoint": "pas-hace-que",
+   "instruction": "Reescribe con «desde hace».",
+   "prompt": "Hace un año que estudio español.",
+   "answers": [
+    "Estudio español desde hace un año."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-089",
+   "type": "choice",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "A finished event + hace (ago).",
+   "contrast": "Tiene el carné desde hace un mes.",
+   "subPoint": "pas-hace-que",
+   "prompt": "Mi hermano se sacó el carné ___.",
+   "options": [
+    "hace un mes",
+    "desde hace un mes",
+    "desde un mes"
+   ],
+   "answers": [
+    "hace un mes"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-090",
+   "type": "error",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "With an amount of time you need desde hace.",
+   "contrast": "Trabajo aquí desde 2023.",
+   "subPoint": "pas-hace-que",
+   "prompt": "Trabajo en este hotel desde tres años.",
+   "errorIndex": 4,
+   "answers": [
+    "desde hace"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-091",
+   "type": "gap",
+   "grammarPoint": "desde-hace",
+   "difficulty": 2,
+   "feedback": "Still true now (I haven't seen them for a long time) → present.",
+   "contrast": "Hace un mes que vi a mis primos (one event).",
+   "subPoint": "pas-hace-que",
+   "prompt": "Hace mucho tiempo que no ___ (ver, yo) a mis primos de Granada.",
+   "answers": [
+    "veo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-092",
+   "type": "transform",
+   "grammarPoint": "desde-hace",
+   "difficulty": 1,
+   "feedback": "Hace + time + que + indefinido.",
+   "contrast": "Nos conocemos desde hace seis años.",
+   "subPoint": "pas-hace-que",
+   "instruction": "Reescribe la frase empezando con «Hace…».",
+   "prompt": "Nos conocimos hace seis años.",
+   "answers": [
+    "Hace seis años que nos conocimos."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-093",
+   "type": "choice",
+   "grammarPoint": "desde-hace",
+   "difficulty": 2,
+   "feedback": "Getting the licence was one finished event → indefinido.",
+   "contrast": "¿Desde cuándo tienes carné?",
+   "subPoint": "pas-hace-que",
+   "prompt": "—¿Cuánto tiempo hace que ___ el carné? —Cuatro años.",
+   "options": [
+    "te sacaste",
+    "te sacas",
+    "te sacabas"
+   ],
+   "answers": [
+    "te sacaste"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-094",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "The train left before I arrived → pluscuamperfecto.",
+   "contrast": "Cuando llegué, el tren salió (it left after I arrived).",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Cuando llegué a la estación, el tren ya ___.",
+   "options": [
+    "había salido",
+    "salió",
+    "ha salido"
+   ],
+   "answers": [
+    "había salido"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-095",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "The next event in the sequence → indefinido.",
+   "contrast": "Ya había suspendido tres veces cuando aprobé.",
+   "why": "completed-action",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Suspendí tres veces y al final ___ a la cuarta.",
+   "options": [
+    "aprobé",
+    "había aprobado",
+    "aprobaba"
+   ],
+   "answers": [
+    "aprobé"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-096",
+   "type": "gap",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "Earlier than «no pude entrar» → pluscuamperfecto.",
+   "contrast": "Me dejé las llaves y luego no pude entrar.",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "No pude entrar porque ___ (dejarse, yo) las llaves en la oficina.",
+   "answers": [
+    "me había dejado"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-097",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "A plain sequence → indefinido.",
+   "contrast": "Cuando me levanté, mi compañera ya se había ido.",
+   "why": "completed-action",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Me levanté, me duché y ___ a clase.",
+   "options": [
+    "fui",
+    "había ido",
+    "iba"
+   ],
+   "answers": [
+    "fui"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-098",
+   "type": "gap",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "Never before that past moment → pluscuamperfecto.",
+   "contrast": "Nunca he visto la nieve (up to now).",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Nunca ___ (ver, yo) el mar hasta que fui a Cádiz con veinte años.",
+   "answers": [
+    "había visto"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-099",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "ya + earlier than another past event → pluscuamperfecto.",
+   "contrast": "Llegamos y la película empezó.",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Cuando llegamos al cine, la película ya ___.",
+   "options": [
+    "había empezado",
+    "empezó",
+    "ha empezado"
+   ],
+   "answers": [
+    "había empezado"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-100",
+   "type": "error",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "A simple sequence (y después) → indefinido.",
+   "contrast": "El sábado, antes de cenar, ya había ido a la playa.",
+   "subPoint": "pas-pluscuam",
+   "prompt": "El sábado había ido a la playa y después cenamos en el puerto.",
+   "errorIndex": 2,
+   "answers": [
+    "fui"
+   ],
+   "errorLength": 2,
+   "unit": 8
+  },
+  {
+   "id": "tg-f-101",
+   "type": "gap",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "Reported speech about something earlier: me dijo que había aprobado.",
+   "contrast": "Me dijo: «Has aprobado».",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "El examinador me dijo que ___ (aprobar, yo). ¡No me lo creía!",
+   "answers": [
+    "había aprobado"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-102",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "She left before my call → pluscuamperfecto.",
+   "contrast": "Llamé a Nuria y salió de casa.",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Llamé a Nuria, pero ya ___ de casa.",
+   "options": [
+    "había salido",
+    "salió",
+    "ha salido"
+   ],
+   "answers": [
+    "había salido"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-103",
+   "type": "choice",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 1,
+   "feedback": "primero … luego: a sequence → indefinido.",
+   "contrast": "Cuando empecé las prácticas, ya había estudiado la teoría.",
+   "why": "completed-action",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Primero estudié la teoría y luego ___ las clases prácticas.",
+   "options": [
+    "empecé",
+    "había empezado",
+    "empezaba"
+   ],
+   "answers": [
+    "empecé"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-104",
+   "type": "gap",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "nunca antes (before that past moment) → pluscuamperfecto.",
+   "contrast": "Nunca he conducido por la autopista (up to now).",
+   "why": "prior-past",
+   "subPoint": "pas-pluscuam",
+   "prompt": "Estaba nervioso porque nunca antes ___ (conducir, yo) solo por la autopista.",
+   "answers": [
+    "había conducido"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-105",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "tener → tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron (no accents).",
+   "contrast": "Imperfecto: tenía",
+   "subPoint": "pas-formas",
+   "verb": "tener",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-106",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "estar → estuve, estuviste, estuvo…",
+   "contrast": "Imperfecto: estaba",
+   "subPoint": "pas-formas",
+   "verb": "estar",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "estuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-107",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "hacer → hice, hiciste, hizo (z!), hicimos…",
+   "contrast": "Imperfecto: hacía",
+   "subPoint": "pas-formas",
+   "verb": "hacer",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "hice"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-108",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "pedir → pedí, pediste, pidió, pedimos, pedisteis, pidieron. Only él and ellos change e → i.",
+   "contrast": "Presente: pido",
+   "subPoint": "pas-formas",
+   "sourceError": "E5",
+   "verb": "pedir",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "pedí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-109",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "pedir → pidió (e → i in él / ellos).",
+   "contrast": "yo: pedí",
+   "subPoint": "pas-formas",
+   "verb": "pedir",
+   "person": "él / ella",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "pidió"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-110",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "saber → supe, supiste, supo… (= I found out).",
+   "contrast": "Imperfecto: sabía",
+   "subPoint": "pas-formas",
+   "verb": "saber",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "supe"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-111",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "poder → pude, pudiste, pudo…",
+   "contrast": "Imperfecto: podía",
+   "subPoint": "pas-formas",
+   "verb": "poder",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "pude"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-112",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "querer → quise, quisiste, quiso…",
+   "contrast": "Imperfecto: quería",
+   "subPoint": "pas-formas",
+   "verb": "querer",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "quise"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-113",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "decir → dije, dijiste, dijo, dijimos, dijisteis, dijeron (no i in -eron).",
+   "contrast": "Imperfecto: decía",
+   "subPoint": "pas-formas",
+   "verb": "decir",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "dije"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-114",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "conducir → conduje, condujiste, condujo, condujimos, condujisteis, condujeron.",
+   "contrast": "Presente: conduzco",
+   "subPoint": "pas-formas",
+   "verb": "conducir",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "conduje"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-115",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Stems in j take -eron: condujeron, dijeron, trajeron.",
+   "contrast": "yo: conduje",
+   "subPoint": "pas-formas",
+   "verb": "conducir",
+   "person": "ellos / ellas",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "condujeron"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-116",
+   "type": "conjugate",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "venir → vine, viniste, vino…",
+   "contrast": "Imperfecto: venía",
+   "subPoint": "pas-formas",
+   "verb": "venir",
+   "person": "yo",
+   "tense": "pretérito indefinido",
+   "answers": [
+    "vine"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-117",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "pedir in yo is regular in the indefinido: pedí (not «pide», which is present él / ella).",
+   "contrast": "Él pidió una clase.",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "sourceError": "E5",
+   "prompt": "Cuando aprobé, ___ (pedir, yo) una clase de autopista.",
+   "answers": [
+    "pedí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-118",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "conducir → conduje (irregular stem, no accent).",
+   "contrast": "Antes conducía con instructor.",
+   "why": "time-marker-closed",
+   "subPoint": "pas-formas",
+   "prompt": "Ayer ___ (conducir, yo) por primera vez sin instructor.",
+   "answers": [
+    "conduje"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-119",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "conducir → condujo.",
+   "contrast": "yo: conduje",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "prompt": "Nuria ___ (conducir) hasta Cádiz ella sola.",
+   "answers": [
+    "condujo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-120",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "venir → vinieron.",
+   "contrast": "Imperfecto: venían",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "prompt": "Mis padres ___ (venir) a verme en Navidad.",
+   "answers": [
+    "vinieron"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-121",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "decir → dijimos.",
+   "contrast": "Presente: decimos",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "prompt": "Le ___ (decir, nosotros) la verdad a la profesora.",
+   "answers": [
+    "dijimos"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-122",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "poder → pude (no accent).",
+   "contrast": "Imperfecto: podía",
+   "why": "time-marker-closed",
+   "subPoint": "pas-formas",
+   "prompt": "Anoche no ___ (poder, yo) dormir por los nervios.",
+   "answers": [
+    "pude"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-123",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "pedir → pidió (e → i in él).",
+   "contrast": "yo: pedí",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "prompt": "El examinador me ___ (pedir) el carné de identidad.",
+   "answers": [
+    "pidió"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-124",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "poner → puse, pusiste, puso…",
+   "contrast": "Imperfecto: ponías",
+   "why": "completed-action",
+   "subPoint": "pas-formas",
+   "prompt": "¿Dónde ___ (poner, tú) las llaves del coche?",
+   "answers": [
+    "pusiste"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-125",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Scene and feelings → imperfecto; events and the interruption → indefinido.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "La primera vez que conduje sola",
+   "text": "Hace un mes que {{1}} (sacarse, yo) el carné. La primera vez que {{2}} (conducir) sola, {{3}} (estar) muy nerviosa. {{4}} (Ser) un domingo por la mañana y casi no {{5}} (haber) tráfico. Mientras {{6}} (buscar) aparcamiento cerca de casa de mi hermana, un coche {{7}} (salir) de repente de un garaje y {{8}} (tener, yo) que frenar muy fuerte. No {{9}} (pasar) nada, pero desde ese día conduzco mucho más despacio.",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "me saqué"
+     ],
+     "why": "time-marker-closed",
+     "feedback": "Hace + time + que → indefinido."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "conduje"
+     ],
+     "why": "completed-action",
+     "feedback": "A single event (la primera vez)."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "estaba"
+     ],
+     "why": "background-description",
+     "feedback": "How I felt → imperfecto."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "Era"
+     ],
+     "why": "background-description",
+     "feedback": "Setting the scene."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "había"
+     ],
+     "why": "background-description",
+     "feedback": "Description."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "buscaba",
+      "estaba buscando"
+     ],
+     "why": "interrupted-action",
+     "feedback": "mientras + action in progress."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "salió"
+     ],
+     "why": "completed-action",
+     "feedback": "The interrupting event."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "tuve"
+     ],
+     "why": "completed-action",
+     "feedback": "I had to, and I did → tuve que."
+    },
+    {
+     "n": 9,
+     "answers": [
+      "pasó"
+     ],
+     "why": "completed-action",
+     "feedback": "The outcome."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-126",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "The open frame (este fin de semana, hoy) → perfecto; the narrated events → indefinido; weather → imperfecto.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "Un fin de semana en Granada",
+   "text": "(Es domingo por la noche.) Este fin de semana {{1}} (estar, yo) en Granada con mi compañera de piso. El sábado {{2}} (coger, nosotras) el tren de las ocho. Cuando {{3}} (llegar), {{4}} (hacer) un frío horrible, así que {{5}} (entrar) en una cafetería a desayunar. Por la tarde {{6}} (visitar) la Alhambra: nunca {{7}} (ver) nada tan bonito. Hoy {{8}} (volver) a Sevilla muy cansadas, pero muy contentas.",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "he estado"
+     ],
+     "why": "time-marker-open",
+     "feedback": "este fin de semana (still «this») → perfecto."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "cogimos"
+     ],
+     "why": "time-marker-closed",
+     "feedback": "El sábado → a specific day, narrated → indefinido."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "llegamos"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "hacía"
+     ],
+     "why": "background-description",
+     "feedback": "Weather → imperfecto."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "entramos"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "visitamos"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "había visto",
+      "he visto"
+     ],
+     "why": "prior-past",
+     "feedback": "Never before that moment → había visto (or never in my life → he visto)."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "hemos vuelto"
+     ],
+     "why": "time-marker-open",
+     "feedback": "hoy → perfecto."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-127",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Habits and description → imperfecto; the closed period and the events of that night → indefinido.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "Mi primer trabajo",
+   "text": "Mi primer trabajo lo {{1}} (conseguir, yo) en un restaurante de la costa, el verano que {{2}} (cumplir) dieciocho años. {{3}} (Trabajar) de camarero tres meses. Todos los días {{4}} (empezar) a las once y {{5}} (terminar) a la una de la madrugada. El dueño {{6}} (ser) muy exigente, pero justo. Una noche, mientras {{7}} (llevar) cuatro platos a la vez, {{8}} (tropezar) y {{9}} (tirar) una paella entera al suelo. Todos los clientes {{10}} (aplaudir).",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "conseguí"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "cumplí"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "Trabajé"
+     ],
+     "why": "time-marker-closed",
+     "feedback": "tres meses: a closed period → indefinido."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "empezaba"
+     ],
+     "why": "habit",
+     "feedback": "Todos los días → habit."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "terminaba"
+     ],
+     "why": "habit",
+     "feedback": "Habit."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "era"
+     ],
+     "why": "background-description",
+     "feedback": "Description."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "llevaba",
+      "estaba llevando"
+     ],
+     "why": "interrupted-action",
+     "feedback": "mientras + action in progress."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "tropecé"
+     ],
+     "why": "completed-action",
+     "feedback": "Event (z → c before e)."
+    },
+    {
+     "n": 9,
+     "answers": [
+      "tiré"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 10,
+     "answers": [
+      "aplaudieron"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-128",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "States and what was going on → imperfecto; events → indefinido. Watch sabía vs conocí.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "La entrevista",
+   "text": "El martes pasado {{1}} (tener, yo) una entrevista de trabajo. {{2}} (Saber) que la empresa {{3}} (estar) lejos, así que {{4}} (salir) de casa con una hora de margen. Mientras {{5}} (esperar) el autobús, {{6}} (empezar) a llover muchísimo. Cuando por fin {{7}} (llegar), {{8}} (estar) empapado. Allí {{9}} (conocer) a la directora, que me {{10}} (ofrecer) una toalla y un café. Me dieron el trabajo.",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "tuve"
+     ],
+     "why": "time-marker-closed",
+     "feedback": "El martes pasado → indefinido."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "Sabía"
+     ],
+     "why": "background-description",
+     "feedback": "sabía = I knew (state)."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "estaba"
+     ],
+     "why": "background-description",
+     "feedback": "Description."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "salí"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "esperaba",
+      "estaba esperando"
+     ],
+     "why": "interrupted-action",
+     "feedback": "mientras + action in progress."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "empezó"
+     ],
+     "why": "completed-action",
+     "feedback": "The interruption."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "llegué"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "estaba"
+     ],
+     "why": "background-description",
+     "feedback": "My state at that moment."
+    },
+    {
+     "n": 9,
+     "answers": [
+      "conocí"
+     ],
+     "why": "completed-action",
+     "feedback": "conocí = I met."
+    },
+    {
+     "n": 10,
+     "answers": [
+      "ofreció"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-129",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Childhood habits → imperfecto; the one year that was different → indefinido.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "Las Navidades de mi infancia",
+   "text": "Cuando {{1}} (ser, yo) pequeño, las Navidades siempre {{2}} (ser) en casa de mis abuelos. Toda la familia {{3}} (reunirse) allí y mi abuela {{4}} (cocinar) durante días. Los niños {{5}} (jugar) en el patio hasta la hora de cenar. Pero un año todo {{6}} (cambiar): mi abuelo {{7}} (ponerse) enfermo y {{8}} (celebrar, nosotros) la Nochebuena en el hospital. Aun así, {{9}} (ser) una noche muy bonita.",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "era"
+     ],
+     "why": "background-description",
+     "feedback": "A stage of life."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "eran"
+     ],
+     "why": "habit",
+     "feedback": "siempre → habit."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "se reunía"
+     ],
+     "why": "habit",
+     "feedback": "Habit (toda la familia = singular)."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "cocinaba"
+     ],
+     "why": "habit",
+     "feedback": "Habit."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "jugaban"
+     ],
+     "why": "habit",
+     "feedback": "Habit."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "cambió"
+     ],
+     "why": "completed-action",
+     "feedback": "un año → one event."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "se puso"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "celebramos"
+     ],
+     "why": "completed-action",
+     "feedback": "Event."
+    },
+    {
+     "n": 9,
+     "answers": [
+      "fue"
+     ],
+     "why": "completed-action",
+     "feedback": "A verdict on that one night."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-130",
+   "type": "cloze",
+   "grammarPoint": "past-review",
+   "difficulty": 3,
+   "feedback": "Today and up to now → perfecto; the earlier attempts → indefinido.",
+   "subPoint": "pas-historias",
+   "unit": 2,
+   "title": "Un mensaje de Nuria",
+   "text": "¡Hola! Te escribo porque hoy por fin {{1}} (aprobar, yo) el examen práctico. Lo {{2}} (intentar) cuatro veces en total. La primera vez {{3}} (suspender) por no mirar por el espejo, y la segunda me {{4}} (poner) tan nerviosa que se me {{5}} (calar) el coche tres veces. Esta mañana, en cambio, {{6}} (estar) muy tranquila. Hace un rato {{7}} (llamar) a mis padres y {{8}} (llorar, ellos) de alegría.",
+   "gaps": [
+    {
+     "n": 1,
+     "answers": [
+      "he aprobado"
+     ],
+     "why": "time-marker-open",
+     "feedback": "hoy → perfecto."
+    },
+    {
+     "n": 2,
+     "answers": [
+      "he intentado"
+     ],
+     "why": "time-marker-open",
+     "feedback": "Up to now (en total, today's count) → perfecto."
+    },
+    {
+     "n": 3,
+     "answers": [
+      "suspendí"
+     ],
+     "why": "time-marker-closed",
+     "feedback": "La primera vez: a closed past occasion → indefinido."
+    },
+    {
+     "n": 4,
+     "answers": [
+      "puse"
+     ],
+     "why": "completed-action",
+     "feedback": "Event (me puse nerviosa)."
+    },
+    {
+     "n": 5,
+     "answers": [
+      "caló"
+     ],
+     "why": "completed-action",
+     "feedback": "Event (se me caló el coche)."
+    },
+    {
+     "n": 6,
+     "answers": [
+      "he estado"
+     ],
+     "why": "time-marker-open",
+     "feedback": "esta mañana → perfecto."
+    },
+    {
+     "n": 7,
+     "answers": [
+      "he llamado",
+      "llamé"
+     ],
+     "why": "time-marker-open",
+     "feedback": "hace un rato (today) → perfecto, though llamé is also heard."
+    },
+    {
+     "n": 8,
+     "answers": [
+      "han llorado",
+      "lloraron"
+     ],
+     "why": "time-marker-open",
+     "feedback": "Same recent moment → perfecto (or lloraron)."
+    }
+   ]
+  },
+  {
+   "id": "tg-f-131",
+   "type": "transform",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "recomendar que + subjuntivo: conducir → conduzco → conduzcas. Mandar means to send or to order, not to drive.",
+   "contrast": "Te recomiendo conducir despacio (also fine, more general).",
+   "subPoint": "subj-recomendar",
+   "sourceError": "E8",
+   "instruction": "Da el consejo con «te recomiendo que».",
+   "prompt": "Tu amiga va a conducir sola por primera vez. (conducir despacio)",
+   "answers": [
+    "Te recomiendo que conduzcas despacio."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-132",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "recomendar que + subjuntivo. conducir → conduzco → conduzcas.",
+   "contrast": "Conduces muy bien (indicative: a fact).",
+   "subPoint": "subj-recomendar",
+   "sourceError": "E8",
+   "prompt": "Te recomiendo que ___ (conducir) despacio las primeras semanas.",
+   "answers": [
+    "conduzcas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-133",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "aconsejar que + subjuntivo. hacer → hago → hagas.",
+   "contrast": "Haces bien en preguntar.",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te aconsejo que ___ (hacer) una clase de autopista antes de irte.",
+   "answers": [
+    "hagas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-134",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar que + subjuntivo, vosotros: salir → salgo → salgáis.",
+   "contrast": "Siempre salís tarde (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Os recomiendo que ___ (salir) temprano para evitar el tráfico.",
+   "answers": [
+    "salgáis"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-135",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "sugerir que + subjuntivo (usted): pedir → pida.",
+   "contrast": "Siempre pide cita (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Le sugiero que ___ (pedir) una cita con antelación.",
+   "answers": [
+    "pida"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-136",
+   "type": "choice",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "recomendar que + subjuntivo: ir → vayas.",
+   "contrast": "Siempre vas con cuidado (indicative: a fact).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo que ___ con cuidado por la sierra.",
+   "options": [
+    "vayas",
+    "vas",
+    "irás"
+   ],
+   "answers": [
+    "vayas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-137",
+   "type": "error",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "In Spain «to drive» is conducir (manejar is Latin American; mandar = to send). recomendar que + subjuntivo → conduzcas.",
+   "contrast": "Mándame un mensaje cuando llegues.",
+   "subPoint": "subj-recomendar",
+   "sourceError": "E8",
+   "prompt": "Te recomiendo que mandes despacio las primeras semanas.",
+   "errorIndex": 3,
+   "answers": [
+    "conduzcas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-138",
+   "type": "error",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "aconsejar que + subjuntivo: tener → tengas.",
+   "contrast": "Tienes mucha paciencia (a fact).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te aconsejo que tienes paciencia con el GPS.",
+   "errorIndex": 3,
+   "answers": [
+    "tengas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-139",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "Negative advice is still subjuntivo: poner → pongas.",
+   "contrast": "No pongas la música alta (negative command, same form).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo que no ___ (poner) la música muy alta mientras conduces.",
+   "answers": [
+    "pongas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-140",
+   "type": "choice",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar + infinitive also works (general advice). With que you need the subjuntivo: que reserves.",
+   "contrast": "Te recomiendo que reserves el camping.",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo ___ el camping con tiempo.",
+   "options": [
+    "reservar",
+    "que reservas",
+    "reserves"
+   ],
+   "answers": [
+    "reservar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-141",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "aconsejar que + subjuntivo: aprender → aprendas.",
+   "contrast": "Siempre te aprendes las rutas (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te aconsejo que te ___ (aprender) bien la ruta antes de salir.",
+   "answers": [
+    "aprendas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-142",
+   "type": "transform",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "aconsejar que + subjuntivo: dormir → duermas (o → ue).",
+   "contrast": "Duermes poco (indicative).",
+   "subPoint": "subj-recomendar",
+   "instruction": "Da el consejo con «te aconsejo que».",
+   "prompt": "Nuria: «Estoy muy nerviosa antes del examen.» (dormir bien la noche anterior)",
+   "answers": [
+    "Te aconsejo que duermas bien la noche anterior."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-143",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "recomendar que + subjuntivo: -ar → -e: lleves.",
+   "contrast": "Siempre llevas agua (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo que ___ (llevar) siempre agua en el coche en verano.",
+   "answers": [
+    "lleves"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-144",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "aconsejar que + subjuntivo, vosotros: ir → vayáis.",
+   "contrast": "Vais a Cádiz cada verano (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Os aconsejo que ___ (ir) a Cádiz en junio, porque en agosto hay demasiada gente.",
+   "answers": [
+    "vayáis"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-145",
+   "type": "choice",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "sugerir que + subjuntivo.",
+   "contrast": "Siempre llevas el carné (a fact).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te sugiero que ___ el carné siempre contigo.",
+   "options": [
+    "lleves",
+    "llevas",
+    "llevarás"
+   ],
+   "answers": [
+    "lleves"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-146",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "recomendar que + subjuntivo: descansar → descanses.",
+   "contrast": "Descansas poco.",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo que ___ (descansar) cada dos horas en los viajes largos.",
+   "answers": [
+    "descanses"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-147",
+   "type": "transform",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar que + subjuntivo: venir → vengo → vengas.",
+   "contrast": "Vienes en agosto (a fact).",
+   "subPoint": "subj-recomendar",
+   "instruction": "Da el consejo con «te recomiendo que».",
+   "prompt": "Tu amigo quiere venir a Sevilla en agosto. (venir en primavera)",
+   "answers": [
+    "Te recomiendo que vengas en primavera."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-148",
+   "type": "error",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar que + subjuntivo, vosotros: visitar → visitéis.",
+   "contrast": "Visitáis el centro (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Os recomiendo que visitáis el centro a pie.",
+   "errorIndex": 3,
+   "answers": [
+    "visitéis"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-149",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "Negative advice + subjuntivo: conduzcas.",
+   "contrast": "No conduzcas de noche (negative command, same form).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te aconsejo que no ___ (conducir) de noche hasta que tengas más experiencia.",
+   "answers": [
+    "conduzcas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-150",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar a alguien que + subjuntivo (ella): reserve.",
+   "contrast": "Nuria reserva siempre tarde.",
+   "subPoint": "subj-recomendar",
+   "prompt": "Le recomiendo a Nuria que ___ (reservar) el camping con tiempo.",
+   "answers": [
+    "reserve"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-151",
+   "type": "gap",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "empezar → empiece → empieces (e → ie, and z → c before e).",
+   "contrast": "Empiezas mañana (indicative).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Te recomiendo que ___ (empezar) con rutas cortas.",
+   "answers": [
+    "empieces"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-152",
+   "type": "choice",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "recomendar + infinitive is always safe, even in the past.",
+   "contrast": "Me recomienda que practique más (present + subjuntivo).",
+   "subPoint": "subj-recomendar",
+   "prompt": "Mi profesora me recomendó ___ más por la ciudad.",
+   "options": [
+    "practicar",
+    "que practico",
+    "que practicaba"
+   ],
+   "answers": [
+    "practicar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-153",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo (a different person): escribas.",
+   "contrast": "Espero escribirte pronto (same person → infinitive).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que me ___ (escribir) pronto contándome el viaje.",
+   "answers": [
+    "escribas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-154",
+   "type": "choice",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "Same subject (I hope / I see) → espero + infinitive.",
+   "contrast": "Espero que nos veamos pronto (different subject).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero ___ pronto.",
+   "options": [
+    "verte",
+    "que te vea",
+    "que te veo"
+   ],
+   "answers": [
+    "verte"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-155",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo, vosotros: paséis.",
+   "contrast": "Siempre lo pasáis genial (indicative).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que lo ___ (pasar, vosotros) genial en la playa.",
+   "answers": [
+    "paséis"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-156",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "ojalá + subjuntivo: hacer → haga.",
+   "contrast": "Hace buen tiempo (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "¡Ojalá ___ (hacer) buen tiempo en vuestro viaje!",
+   "answers": [
+    "haga"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-157",
+   "type": "choice",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo: ir → vaya.",
+   "contrast": "Os va muy bien (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que os ___ muy bien el viaje.",
+   "options": [
+    "vaya",
+    "va",
+    "irá"
+   ],
+   "answers": [
+    "vaya"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-158",
+   "type": "error",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo: tener → tengas.",
+   "contrast": "Tienes un buen coche (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que tienes un buen viaje.",
+   "errorIndex": 2,
+   "answers": [
+    "tengas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-159",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "¡Que + subjuntivo! for a wish: vaya.",
+   "contrast": "Te va bien (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "¡Que te ___ (ir) muy bien en el examen!",
+   "answers": [
+    "vaya"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-160",
+   "type": "choice",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "Same subject (I hope / I pass) → infinitive.",
+   "contrast": "Espero que apruebes (different subject).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero ___ el examen a la primera.",
+   "options": [
+    "aprobar",
+    "que apruebe",
+    "que apruebo"
+   ],
+   "answers": [
+    "aprobar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-161",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 2,
+   "feedback": "espero que + subjuntivo: poder → pueda.",
+   "contrast": "Nuria puede venir (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que Nuria ___ (poder) venir a Sevilla en verano.",
+   "answers": [
+    "pueda"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-162",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "ojalá + subjuntivo: aprobar → apruebe (o → ue).",
+   "contrast": "Apruebo (indicative).",
+   "subPoint": "subj-esperar",
+   "prompt": "¡Ojalá ___ (aprobar, yo) el examen del 18 de enero!",
+   "answers": [
+    "apruebe"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-163",
+   "type": "transform",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 2,
+   "feedback": "espero que + subjuntivo: divertirse → os divirtáis (vosotros).",
+   "contrast": "Os divertís mucho (indicative).",
+   "subPoint": "subj-esperar",
+   "instruction": "Expresa el deseo con «espero que».",
+   "prompt": "Tus amigos se van de viaje. (divertirse mucho)",
+   "answers": [
+    "Espero que os divirtáis mucho.",
+    "Espero que se diviertan mucho."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-164",
+   "type": "error",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo: disfrutar → disfrutes.",
+   "contrast": "Disfrutas mucho (a fact).",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que disfrutas mucho del viaje.",
+   "errorIndex": 2,
+   "answers": [
+    "disfrutes"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-165",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "¡Que + subjuntivo!: tener → tengáis.",
+   "contrast": "Tenéis buen coche (indicative).",
+   "subPoint": "subj-esperar",
+   "prompt": "¡Que ___ (tener, vosotros) buen viaje!",
+   "answers": [
+    "tengáis"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-166",
+   "type": "choice",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "espero que + subjuntivo. And mandar = to send (the right use).",
+   "contrast": "Siempre me mandas fotos.",
+   "subPoint": "subj-esperar",
+   "prompt": "Espero que me ___ fotos de la playa.",
+   "options": [
+    "mandes",
+    "mandas",
+    "mandarás"
+   ],
+   "answers": [
+    "mandes"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-167",
+   "type": "gap",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "quizás takes the subjunctive (more doubt) or the indicative, so both are right.",
+   "contrast": "A lo mejor podéis acampar (a lo mejor: indicative only).",
+   "subPoint": "subj-quizas",
+   "sourceError": "E9",
+   "prompt": "Ahora que tenéis coche, quizás ___ (poder, vosotros) acampar en la costa.",
+   "answers": [
+    "podáis",
+    "podéis"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-168",
+   "type": "choice",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 1,
+   "feedback": "a lo mejor only takes the indicative.",
+   "contrast": "Quizás vayamos a la playa.",
+   "subPoint": "subj-quizas",
+   "prompt": "A lo mejor ___ a la playa este fin de semana.",
+   "options": [
+    "vamos",
+    "vayamos",
+    "ir"
+   ],
+   "answers": [
+    "vamos"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-169",
+   "type": "gap",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 1,
+   "feedback": "tal vez + subjuntivo or indicative: both are right.",
+   "contrast": "A lo mejor llueve.",
+   "subPoint": "subj-quizas",
+   "prompt": "Tal vez ___ (llover) mañana; no sé si ir a la playa.",
+   "answers": [
+    "llueva",
+    "llueve"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-170",
+   "type": "error",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 1,
+   "feedback": "a lo mejor never takes the subjunctive.",
+   "contrast": "Quizás vengan mis primos.",
+   "subPoint": "subj-quizas",
+   "prompt": "A lo mejor vengan mis primos en Semana Santa.",
+   "errorIndex": 3,
+   "answers": [
+    "vienen"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-171",
+   "type": "gap",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "quizás + subjuntivo or indicative.",
+   "contrast": "A lo mejor es mejor salir temprano.",
+   "subPoint": "subj-quizas",
+   "prompt": "Quizás ___ (ser) mejor salir temprano para evitar el calor.",
+   "answers": [
+    "sea",
+    "es"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-172",
+   "type": "choice",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 1,
+   "feedback": "A guess about now + indicative (está) → a lo mejor.",
+   "contrast": "Ojalá esté en la autoescuela (a wish, subjuntivo).",
+   "subPoint": "subj-quizas",
+   "prompt": "No sé dónde está Nuria. ___ está en la autoescuela.",
+   "options": [
+    "A lo mejor",
+    "Ojalá",
+    "Espero que"
+   ],
+   "answers": [
+    "A lo mejor"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-173",
+   "type": "error",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 1,
+   "feedback": "a lo mejor + indicative.",
+   "contrast": "Quizás tengas razón.",
+   "subPoint": "subj-quizas",
+   "prompt": "A lo mejor tengas razón.",
+   "errorIndex": 3,
+   "answers": [
+    "tienes"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-174",
+   "type": "gap",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "quizás + subjuntivo or indicative.",
+   "contrast": "A lo mejor hacemos la ruta.",
+   "subPoint": "subj-quizas",
+   "prompt": "Quizás ___ (hacer, nosotros) la ruta por Portugal este verano.",
+   "answers": [
+    "hagamos",
+    "hacemos"
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-175",
+   "type": "transform",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "a lo mejor + indicative: vamos.",
+   "contrast": "Quizás vayamos…",
+   "subPoint": "subj-quizas",
+   "instruction": "Reescribe con «a lo mejor».",
+   "prompt": "Quizás vayamos a Cádiz el domingo.",
+   "answers": [
+    "A lo mejor vamos a Cádiz el domingo."
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-176",
+   "type": "transform",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "quizás + subjuntivo: se compre.",
+   "contrast": "A lo mejor se compra un coche.",
+   "subPoint": "subj-quizas",
+   "instruction": "Reescribe con «quizás» y el verbo en subjuntivo.",
+   "prompt": "A lo mejor Nuria se compra un coche.",
+   "answers": [
+    "Quizás Nuria se compre un coche.",
+    "Quizá Nuria se compre un coche."
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-177",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú + condicional answers «¿Qué harías tú?» directly. hacer → haría.",
+   "contrast": "Te recomiendo que hagas una clase.",
+   "subPoint": "yo-que-tu",
+   "sourceError": "E11",
+   "prompt": "Yo que tú, ___ (hacer) una clase de autopista antes de irte.",
+   "answers": [
+    "haría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-178",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú + condicional: conducir → conduciría (regular).",
+   "contrast": "No conduzcas de noche.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, no ___ (conducir) de noche las primeras semanas.",
+   "answers": [
+    "conduciría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-179",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "salir → saldría (irregular stem saldr-).",
+   "contrast": "Sal temprano.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo en tu lugar, ___ (salir) muy temprano para evitar el tráfico.",
+   "answers": [
+    "saldría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-180",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "ir → iría (regular in the conditional).",
+   "contrast": "Ve primero a Cádiz.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, ___ (ir) primero a Cádiz y luego a Huelva.",
+   "answers": [
+    "iría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-181",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "decir → diría (irregular stem dir-).",
+   "contrast": "Díselo a tus padres.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, se lo ___ (decir) a tus padres.",
+   "answers": [
+    "diría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-182",
+   "type": "choice",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú + condicional.",
+   "contrast": "Te recomiendo que reserves.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, ___ el camping con antelación.",
+   "options": [
+    "reservaría",
+    "reservaré",
+    "reserve"
+   ],
+   "answers": [
+    "reservaría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-183",
+   "type": "error",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú needs the conditional: llevaría.",
+   "contrast": "Siempre llevo agua (a fact about me).",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, llevo siempre una botella de agua en el coche.",
+   "errorIndex": 3,
+   "answers": [
+    "llevaría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-184",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "The question your friend asks: ¿Qué harías tú? (condicional).",
+   "contrast": "Yo que tú, haría…",
+   "subPoint": "yo-que-tu",
+   "prompt": "¿Qué ___ (hacer) tú en mi lugar?",
+   "answers": [
+    "harías"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-185",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "poner → pondría (irregular stem pondr-).",
+   "contrast": "No pongas la música alta.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, no ___ (poner) la música tan alta; necesitas concentrarte.",
+   "answers": [
+    "pondría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-186",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "tener → tendría (irregular stem tendr-).",
+   "contrast": "Ten cuidado en las rotondas.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo en tu lugar, ___ (tener) más cuidado en las rotondas.",
+   "answers": [
+    "tendría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-187",
+   "type": "transform",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional: iría.",
+   "contrast": "Te recomiendo que vayas por la costa.",
+   "subPoint": "yo-que-tu",
+   "sourceError": "E11",
+   "instruction": "Responde a «¿Qué harías tú?» con «Yo que tú» + condicional.",
+   "prompt": "Nuria: «No sé si ir por la autopista o por la carretera de la costa.» (ir por la costa)",
+   "answers": [
+    "Yo que tú, iría por la costa."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-188",
+   "type": "transform",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional; the pronoun goes before: me compraría.",
+   "contrast": "Cómprate uno de segunda mano.",
+   "subPoint": "yo-que-tu",
+   "instruction": "Responde con «Yo que tú» + condicional.",
+   "prompt": "Tu amigo: «¿Me compro un coche nuevo o uno de segunda mano?» (comprarse uno de segunda mano)",
+   "answers": [
+    "Yo que tú, me compraría uno de segunda mano."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-189",
+   "type": "transform",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional: me acostaría.",
+   "contrast": "Acuéstate pronto.",
+   "subPoint": "yo-que-tu",
+   "instruction": "Responde con «Yo que tú» + condicional.",
+   "prompt": "Tu compañera: «Estoy agotada y mañana tengo el examen.» (acostarse pronto)",
+   "answers": [
+    "Yo que tú, me acostaría pronto."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-190",
+   "type": "choice",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú + condicional.",
+   "contrast": "Te aconsejo que vayas en septiembre.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, ___ a la playa en septiembre: hay menos gente.",
+   "options": [
+    "iría",
+    "iré",
+    "vaya"
+   ],
+   "answers": [
+    "iría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-191",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "venir → vendría (irregular stem vendr-).",
+   "contrast": "Ven en tren.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, ___ (venir) en tren; aparcar en el centro es imposible.",
+   "answers": [
+    "vendría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-192",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "decir → diría.",
+   "contrast": "No digas nada todavía.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo en tu lugar, no ___ (decir) nada todavía.",
+   "answers": [
+    "diría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-193",
+   "type": "error",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "Yo que tú + condicional (haría), not the future (haré).",
+   "contrast": "Mañana haré la ruta (a plan).",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, haré la ruta en dos días.",
+   "errorIndex": 3,
+   "answers": [
+    "haría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-194",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "dormir → dormiría (regular in the conditional).",
+   "contrast": "Duerme la siesta.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Deberías descansar. Yo que tú, ___ (dormir) la siesta antes de salir.",
+   "answers": [
+    "dormiría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-195",
+   "type": "gap",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "preguntar → preguntaría.",
+   "contrast": "Pregúntale al profesor.",
+   "subPoint": "yo-que-tu",
+   "prompt": "Yo que tú, le ___ (preguntar) al profesor de la autoescuela.",
+   "answers": [
+    "preguntaría"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-196",
+   "type": "choice",
+   "grammarPoint": "condicional",
+   "difficulty": 1,
+   "feedback": "A conditional question gets a conditional answer: Yo que tú, haría… The other two have mistakes (que hagas; es buena idea hacer).",
+   "contrast": "¿Qué harías tú? → Yo que tú, …",
+   "subPoint": "yo-que-tu",
+   "sourceError": "E11",
+   "prompt": "Nuria pregunta: «¿Qué harías tú?». ¿Cuál es la respuesta más directa?",
+   "options": [
+    "Yo que tú, haría una clase de autopista.",
+    "Te recomiendo que haces una clase.",
+    "Es buena idea para hacer una clase."
+   ],
+   "answers": [
+    "Yo que tú, haría una clase de autopista."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-197",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "deberías + infinitive.",
+   "contrast": "Te recomiendo que hagas…",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Deberías ___ (hacer) una clase de autopista antes del viaje.",
+   "answers": [
+    "hacer"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-198",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "es buena idea + infinitive (general advice).",
+   "contrast": "Es buena idea que revises el coche.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Es buena idea ___ el coche antes de un viaje largo.",
+   "options": [
+    "revisar",
+    "para revisar",
+    "que revisar"
+   ],
+   "answers": [
+    "revisar"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-199",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "es buena idea que + subjuntivo.",
+   "contrast": "Es buena idea revisar el coche.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Es buena idea que ___ el coche antes de salir.",
+   "options": [
+    "revises",
+    "revisas",
+    "revisar"
+   ],
+   "answers": [
+    "revises"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-200",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "lo mejor es que + subjuntivo: salgáis.",
+   "contrast": "Lo mejor es salir temprano (general).",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Lo mejor es que ___ (salir, vosotros) temprano.",
+   "answers": [
+    "salgáis"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-201",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "¿Por qué no + present indicative? (a friendly suggestion).",
+   "contrast": "Te aconsejo que llames a la autoescuela.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "¿Por qué no ___ (llamar, tú) a la autoescuela y preguntas?",
+   "answers": [
+    "llamas"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-202",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "¿Por qué no + present indicative?",
+   "contrast": "Te recomiendo que pidas una clase más.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "¿Por qué no ___ una clase más?",
+   "options": [
+    "pides",
+    "pidas",
+    "pedir"
+   ],
+   "answers": [
+    "pides"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-203",
+   "type": "error",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "deberías + infinitive, never que.",
+   "contrast": "Es importante que descanses.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Deberías que descanses más antes del examen.",
+   "errorIndex": 1,
+   "answers": [
+    "descansar"
+   ],
+   "errorLength": 2,
+   "unit": 6
+  },
+  {
+   "id": "tg-f-204",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "no deberías + infinitive.",
+   "contrast": "Te aconsejo que no conduzcas cansada.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "No deberías ___ (conducir) cuando estás cansada.",
+   "answers": [
+    "conducir"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-205",
+   "type": "transform",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "deberías + infinitive.",
+   "contrast": "Te recomiendo que vayas despacio.",
+   "subPoint": "consejo-estructuras",
+   "instruction": "Reescribe el consejo con «deberías».",
+   "prompt": "Te recomiendo que vayas despacio.",
+   "answers": [
+    "Deberías ir despacio."
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-206",
+   "type": "transform",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "¿Por qué no + present indicative?",
+   "contrast": "Te recomiendo que pruebes…",
+   "subPoint": "consejo-estructuras",
+   "instruction": "Reescribe el consejo con «¿Por qué no…?».",
+   "prompt": "Te recomiendo que pruebes la ruta por la costa.",
+   "answers": [
+    "¿Por qué no pruebas la ruta por la costa?"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-207",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "lo mejor es + infinitive (general).",
+   "contrast": "Lo mejor es que reserves con tiempo.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Lo mejor es ___ con tiempo.",
+   "options": [
+    "reservar",
+    "que reservar",
+    "reservas"
+   ],
+   "answers": [
+    "reservar"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-208",
+   "type": "error",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "lo mejor es que + subjuntivo: salgáis.",
+   "contrast": "Siempre salís antes de las ocho (a fact).",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Lo mejor es que salís antes de las ocho.",
+   "errorIndex": 4,
+   "answers": [
+    "salgáis"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-209",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "After «Un consejo:» a tú command works well: tener → ten.",
+   "contrast": "Te aconsejo que tengas cuidado.",
+   "subPoint": "consejo-estructuras",
+   "sourceError": "E12",
+   "prompt": "Un consejo: ___ (tener, tú) mucho cuidado con las motos.",
+   "answers": [
+    "ten"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-210",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "es importante que + subjuntivo.",
+   "contrast": "Es importante mirar los espejos (general).",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Es importante que ___ los espejos antes de cambiar de carril.",
+   "options": [
+    "mires",
+    "miras",
+    "mirar"
+   ],
+   "answers": [
+    "mires"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-211",
+   "type": "gap",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "es mejor + infinitive (general).",
+   "contrast": "Es mejor que pares cada dos horas.",
+   "subPoint": "consejo-estructuras",
+   "prompt": "Es mejor ___ (parar) cada dos horas.",
+   "answers": [
+    "parar"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-212",
+   "type": "choice",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 1,
+   "feedback": "«Un consejo:» is how a Spaniard introduces advice. «Una nota de cuidado» is a translation of English.",
+   "contrast": "Te doy un consejo: …",
+   "subPoint": "consejo-estructuras",
+   "sourceError": "E12",
+   "prompt": "¿Qué frase suena natural en un correo informal?",
+   "options": [
+    "Un consejo: conduce despacio.",
+    "Una nota de cuidado: conduce despacio.",
+    "Un cuidado: conduce despacio."
+   ],
+   "answers": [
+    "Un consejo: conduce despacio."
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-213",
+   "type": "transform",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "lo mejor es que + subjuntivo: hables.",
+   "contrast": "Deberías hablar…",
+   "subPoint": "consejo-estructuras",
+   "instruction": "Reescribe el consejo con «lo mejor es que».",
+   "prompt": "Deberías hablar con tu profesor.",
+   "answers": [
+    "Lo mejor es que hables con tu profesor."
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-214",
+   "type": "gap",
+   "grammarPoint": "para-inf",
+   "difficulty": 1,
+   "feedback": "antes de + infinitive. You need de.",
+   "contrast": "Antes de que te vayas (different subject).",
+   "subPoint": "antes-de",
+   "sourceError": "E10",
+   "prompt": "Haz una clase de autopista antes ___ irte.",
+   "answers": [
+    "de"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-215",
+   "type": "gap",
+   "grammarPoint": "cuando-subjuntivo",
+   "difficulty": 2,
+   "feedback": "Different subjects (I call, you leave) → antes de que + subjuntivo.",
+   "contrast": "Te llamo antes de salir (I call before I leave).",
+   "subPoint": "antes-de",
+   "prompt": "Te llamo antes de que ___ (salir, tú) de casa.",
+   "answers": [
+    "salgas"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-216",
+   "type": "choice",
+   "grammarPoint": "para-inf",
+   "difficulty": 1,
+   "feedback": "Same subject → antes de + infinitive.",
+   "contrast": "Revisa las ruedas antes de que salgamos.",
+   "subPoint": "antes-de",
+   "prompt": "Revisa las ruedas antes ___.",
+   "options": [
+    "de salir",
+    "de que sales",
+    "que salir"
+   ],
+   "answers": [
+    "de salir"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-217",
+   "type": "gap",
+   "grammarPoint": "cuando-subjuntivo",
+   "difficulty": 2,
+   "feedback": "antes de que + subjuntivo: empiece.",
+   "contrast": "Antes de empezar, respira.",
+   "subPoint": "antes-de",
+   "prompt": "Mándame un mensaje antes de que ___ (empezar) el examen.",
+   "answers": [
+    "empiece"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-218",
+   "type": "gap",
+   "grammarPoint": "para-inf",
+   "difficulty": 1,
+   "feedback": "después de + infinitive.",
+   "contrast": "Cuando aprobé, pedí una clase.",
+   "subPoint": "antes-de",
+   "prompt": "Después de ___ (aprobar, yo), pedí una clase de autopista.",
+   "answers": [
+    "aprobar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-219",
+   "type": "choice",
+   "grammarPoint": "para-inf",
+   "difficulty": 2,
+   "feedback": "Different subjects (I lend, you get lost) → para que + subjuntivo.",
+   "contrast": "Lo uso para no perderme (same subject).",
+   "subPoint": "antes-de",
+   "prompt": "Te dejo mi GPS para que no ___.",
+   "options": [
+    "te pierdas",
+    "te pierdes",
+    "perderte"
+   ],
+   "answers": [
+    "te pierdas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-220",
+   "type": "choice",
+   "grammarPoint": "para-inf",
+   "difficulty": 1,
+   "feedback": "Same subject → para + infinitive.",
+   "contrast": "Te ayudo para que apruebes.",
+   "subPoint": "antes-de",
+   "prompt": "Estudio mucho para ___ el examen a la primera.",
+   "options": [
+    "aprobar",
+    "que apruebe",
+    "que apruebo"
+   ],
+   "answers": [
+    "aprobar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-221",
+   "type": "error",
+   "grammarPoint": "para-inf",
+   "difficulty": 2,
+   "feedback": "Same subject → antes de + infinitive, without que.",
+   "contrast": "Antes de que salgas, mira el tiempo.",
+   "subPoint": "antes-de",
+   "prompt": "Antes de que salir mira el tiempo.",
+   "errorIndex": 2,
+   "answers": [
+    "salir"
+   ],
+   "errorLength": 2,
+   "unit": 0
+  },
+  {
+   "id": "tg-f-222",
+   "type": "gap",
+   "grammarPoint": "cuando-subjuntivo",
+   "difficulty": 2,
+   "feedback": "Different subjects → antes de que + subjuntivo: os vayáis.",
+   "contrast": "Antes de irme, os doy el mapa.",
+   "subPoint": "antes-de",
+   "prompt": "Antes de que ___ (irse, vosotros), os doy el mapa.",
+   "answers": [
+    "os vayáis"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-223",
+   "type": "gap",
+   "grammarPoint": "para-inf",
+   "difficulty": 2,
+   "feedback": "para que + subjuntivo: entender → entiendas.",
+   "contrast": "Lo leo dos veces para entenderlo.",
+   "subPoint": "antes-de",
+   "prompt": "Te lo explico para que lo ___ (entender, tú) bien.",
+   "answers": [
+    "entiendas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-224",
+   "type": "choice",
+   "grammarPoint": "para-inf",
+   "difficulty": 1,
+   "feedback": "Same subject → antes de + infinitive.",
+   "contrast": "Ponte el cinturón antes de que arranque el coche.",
+   "subPoint": "antes-de",
+   "prompt": "Ponte el cinturón antes de ___.",
+   "options": [
+    "arrancar",
+    "que arrancas",
+    "arranques"
+   ],
+   "answers": [
+    "arrancar"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-225",
+   "type": "gap",
+   "grammarPoint": "cuando-subjuntivo",
+   "difficulty": 1,
+   "feedback": "cuando + future idea → subjuntivo: llegues.",
+   "contrast": "Cuando llego a casa, siempre te llamo (habit → indicative).",
+   "subPoint": "antes-de",
+   "prompt": "Cuando ___ (llegar, tú) a Cádiz, llámame.",
+   "answers": [
+    "llegues"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-226",
+   "type": "choice",
+   "grammarPoint": "cuando-subjuntivo",
+   "difficulty": 2,
+   "feedback": "Different subjects → antes de que + subjuntivo.",
+   "contrast": "Quiero practicar antes de empezar el viaje.",
+   "subPoint": "antes-de",
+   "prompt": "Quiero practicar más antes de que ___ el viaje.",
+   "options": [
+    "empiece",
+    "empieza",
+    "empezar"
+   ],
+   "answers": [
+    "empiece"
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-227",
+   "type": "gap",
+   "grammarPoint": "perifrasis-tiempo",
+   "difficulty": 1,
+   "feedback": "acabar de + infinitive = to have just done something. A perfect email opener.",
+   "contrast": "Acabo de llegar a casa.",
+   "subPoint": "frases-correo",
+   "sourceError": "E12",
+   "prompt": "___ (Acabar, yo) de leer tu correo y me ha hecho mucha ilusión.",
+   "answers": [
+    "Acabo"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-228",
+   "type": "choice",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 2,
+   "feedback": "me alegro de que + subjuntivo.",
+   "contrast": "Me alegro de saberlo (same subject → infinitive).",
+   "subPoint": "frases-correo",
+   "prompt": "Me alegro mucho de que ya ___ carné.",
+   "options": [
+    "tengas",
+    "tienes",
+    "tener"
+   ],
+   "answers": [
+    "tengas"
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-229",
+   "type": "gap",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 2,
+   "feedback": "me alegro de + haber + participle for something already done: haberlo hecho.",
+   "contrast": "Me alegro de hacerlo (now).",
+   "subPoint": "frases-correo",
+   "sourceError": "E6",
+   "prompt": "Pedí una clase así y me alegro de ___ (hacerlo).",
+   "answers": [
+    "haberlo hecho"
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-230",
+   "type": "gap",
+   "grammarPoint": "recursos-anecdota",
+   "difficulty": 3,
+   "feedback": "como si + imperfecto de subjuntivo: como si fuera ayer. Learn it as a set phrase.",
+   "contrast": "Me acuerdo como si fuera ayer.",
+   "subPoint": "frases-correo",
+   "sourceError": "E7",
+   "prompt": "Recuerdo los nervios del examen como si ___ (ser) ayer.",
+   "answers": [
+    "fuera",
+    "fuese"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-231",
+   "type": "match",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 1,
+   "feedback": "Opening, reacting, asking for news, wishing and signing off: one line for each part of the email.",
+   "subPoint": "frases-correo",
+   "instruction": "Relaciona cada principio con su final.",
+   "pairs": [
+    {
+     "left": "Acabo de leer",
+     "right": "tu correo y me ha encantado."
+    },
+    {
+     "left": "Me alegro mucho de que",
+     "right": "estés tan contenta."
+    },
+    {
+     "left": "Ya me",
+     "right": "contarás qué tal el viaje."
+    },
+    {
+     "left": "¡Que te",
+     "right": "vaya genial!"
+    },
+    {
+     "left": "Un abrazo",
+     "right": "muy fuerte,"
+    }
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-232",
+   "type": "choice",
+   "grammarPoint": "recursos-anecdota",
+   "difficulty": 1,
+   "feedback": "Informal email → Ya me contarás / Un abrazo. Atentamente is for formal letters.",
+   "contrast": "Escríbeme pronto. Un beso,",
+   "subPoint": "frases-correo",
+   "prompt": "¿Qué despedida va bien en un correo a una amiga?",
+   "options": [
+    "Ya me contarás. Un abrazo,",
+    "Atentamente,",
+    "Le saluda cordialmente,"
+   ],
+   "answers": [
+    "Ya me contarás. Un abrazo,"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-233",
+   "type": "gap",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 1,
+   "feedback": "contento de + infinitive. Even better: Me alegro mucho de saberlo.",
+   "contrast": "Estoy contento de que hayas aprobado.",
+   "subPoint": "frases-correo",
+   "prompt": "Estoy muy contento ___ saber lo de tu carné.",
+   "answers": [
+    "de"
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-234",
+   "type": "error",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 1,
+   "feedback": "alegrarse de que: you need de.",
+   "contrast": "Me alegro de verte.",
+   "subPoint": "frases-correo",
+   "prompt": "Me alegro que estés tan contenta.",
+   "errorIndex": 2,
+   "answers": [
+    "de que"
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-235",
+   "type": "choice",
+   "grammarPoint": "recursos-anecdota",
+   "difficulty": 2,
+   "feedback": "como si + imperfecto de subjuntivo = as if.",
+   "contrast": "Lo recuerdo como si fuera ayer.",
+   "subPoint": "frases-correo",
+   "sourceError": "E7",
+   "prompt": "Recuerdo aquel día ___ fuera ayer.",
+   "options": [
+    "como si",
+    "como",
+    "cuando"
+   ],
+   "answers": [
+    "como si"
+   ],
+   "unit": 8
+  },
+  {
+   "id": "tg-f-236",
+   "type": "gap",
+   "grammarPoint": "que-subj-deseos",
+   "difficulty": 1,
+   "feedback": "¡Que + subjuntivo! for a wish: pases.",
+   "contrast": "Lo pasas genial (a fact).",
+   "subPoint": "frases-correo",
+   "prompt": "¡Que lo ___ (pasar, tú) genial en el viaje!",
+   "answers": [
+    "pases"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-237",
+   "type": "transform",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 2,
+   "feedback": "me alegro de + haber + participle.",
+   "contrast": "Me alegro de que lo hayas hecho (different subject).",
+   "subPoint": "frases-correo",
+   "sourceError": "E6",
+   "instruction": "Di lo mismo de forma natural, con «me alegro de».",
+   "prompt": "Estoy contento porque lo hice.",
+   "answers": [
+    "Me alegro de haberlo hecho."
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-238",
+   "type": "choice",
+   "grammarPoint": "perifrasis-tiempo",
+   "difficulty": 1,
+   "feedback": "Acabo de leer tu correo is the opener in your teacher's guide.",
+   "contrast": "¡Qué alegría recibir tu correo!",
+   "subPoint": "frases-correo",
+   "sourceError": "E12",
+   "prompt": "¿Cómo empiezas la respuesta al correo de una amiga?",
+   "options": [
+    "Acabo de leer tu correo y…",
+    "Te escribo para quejarme de…",
+    "Estimada señora:"
+   ],
+   "answers": [
+    "Acabo de leer tu correo y…"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-239",
+   "type": "gap",
+   "grammarPoint": "futuro-simple",
+   "difficulty": 1,
+   "feedback": "Ya me contarás = let me know how it goes (future).",
+   "contrast": "Cuéntame qué tal el viaje.",
+   "subPoint": "frases-correo",
+   "prompt": "Ya me ___ (contar, tú) qué tal el viaje.",
+   "answers": [
+    "contarás"
+   ],
+   "unit": 3
+  },
+  {
+   "id": "tg-f-240",
+   "type": "error",
+   "grammarPoint": "desde-hace",
+   "difficulty": 2,
+   "feedback": "Hace + time + que + indefinido.",
+   "contrast": "Tengo el carné desde hace cuatro años.",
+   "subPoint": "mis-frases",
+   "sourceError": "E1",
+   "prompt": "Hace cuatro años desde he aprobado mi examen práctico.",
+   "errorIndex": 3,
+   "answers": [
+    "que aprobé"
+   ],
+   "errorLength": 3,
+   "unit": 2
+  },
+  {
+   "id": "tg-f-241",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "A finished, counted event → tuve que.",
+   "contrast": "Tenía que estudiar, pero no lo hice.",
+   "subPoint": "mis-frases",
+   "sourceError": "E2",
+   "prompt": "Tenía que intentarlo cuatro veces.",
+   "errorIndex": 0,
+   "answers": [
+    "Tuve"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-242",
+   "type": "error",
+   "grammarPoint": "pluscuamperfecto",
+   "difficulty": 2,
+   "feedback": "Same past, simple sequence → indefinido.",
+   "contrast": "Ya había suspendido tres veces cuando aprobé.",
+   "subPoint": "mis-frases",
+   "sourceError": "E3",
+   "prompt": "Tuve que intentarlo cuatro veces y había suspendido completamente hasta el último intento.",
+   "errorIndex": 6,
+   "answers": [
+    "suspendí"
+   ],
+   "errorLength": 2,
+   "unit": 8
+  },
+  {
+   "id": "tg-f-243",
+   "type": "gap",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "Action in progress (estaba aparcando) interrupted by the accident (tuve).",
+   "contrast": "Aparqué y luego tuve un accidente (sequence).",
+   "subPoint": "mis-frases",
+   "sourceError": "E4",
+   "prompt": "Dos días después de sacarme el carné, ___ (aparcar, yo) cuando tuve un accidente.",
+   "answers": [
+    "estaba aparcando",
+    "aparcaba"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-244",
+   "type": "error",
+   "grammarPoint": "past-review",
+   "difficulty": 1,
+   "feedback": "yo + indefinido: pedí. «pide» is the present (él / ella).",
+   "contrast": "El examinador me pidió el carné.",
+   "subPoint": "mis-frases",
+   "sourceError": "E5",
+   "prompt": "Cuando aprobé, pide una clase de autopista.",
+   "errorIndex": 2,
+   "answers": [
+    "pedí"
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-245",
+   "type": "transform",
+   "grammarPoint": "verbos-sentimiento",
+   "difficulty": 2,
+   "feedback": "me alegro de + haber + participle.",
+   "contrast": "Me alegro de que lo hayas hecho.",
+   "subPoint": "mis-frases",
+   "sourceError": "E6",
+   "instruction": "Corrige tu frase.",
+   "prompt": "Pedí una clase así y estoy contento que lo hice.",
+   "answers": [
+    "Pedí una clase así y me alegro de haberlo hecho."
+   ],
+   "unit": 9
+  },
+  {
+   "id": "tg-f-246",
+   "type": "error",
+   "grammarPoint": "recursos-anecdota",
+   "difficulty": 2,
+   "feedback": "como si + imperfecto de subjuntivo: como si fuera ayer.",
+   "contrast": "Lo recuerdo como si fuera ayer.",
+   "subPoint": "mis-frases",
+   "sourceError": "E7",
+   "prompt": "Recuerdo la ansiedad como pasé ayer.",
+   "errorIndex": 3,
+   "answers": [
+    "como si fuera",
+    "como si fuese"
+   ],
+   "errorLength": 2,
+   "unit": 8
+  },
+  {
+   "id": "tg-f-247",
+   "type": "error",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 1,
+   "feedback": "conducir (Spain) → que conduzcas. mandar = to send.",
+   "contrast": "Mándame un mensaje.",
+   "subPoint": "mis-frases",
+   "sourceError": "E8",
+   "prompt": "Te recomiendo que mandes despacio las primeras veces.",
+   "errorIndex": 3,
+   "answers": [
+    "conduzcas"
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-248",
+   "type": "transform",
+   "grammarPoint": "hipotesis-ind-subj",
+   "difficulty": 2,
+   "feedback": "quizás + poder in the subjunctive (podáis) or indicative (podéis) + infinitive. Nuria and her boyfriend → vosotros.",
+   "contrast": "A lo mejor podéis acampar.",
+   "subPoint": "mis-frases",
+   "sourceError": "E9",
+   "instruction": "Corrige tu frase: Nuria se va con su novio y quieres sugerir una posibilidad con «quizás» + poder.",
+   "prompt": "Ahora que puedes conducir, quizás acampes en las playas.",
+   "answers": [
+    "Ahora que puedes conducir, quizás podáis acampar en la playa.",
+    "Ahora que puedes conducir, quizás podáis acampar en las playas.",
+    "Ahora que puedes conducir, quizá podáis acampar en la playa.",
+    "Ahora que puedes conducir, quizá podáis acampar en las playas.",
+    "Ahora que puedes conducir, quizás podéis acampar en la playa.",
+    "Ahora que puedes conducir, quizás podéis acampar en las playas."
+   ],
+   "unit": 12
+  },
+  {
+   "id": "tg-f-249",
+   "type": "error",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "es buena idea + infinitive, without para.",
+   "contrast": "Es buena idea que hagas una clase.",
+   "subPoint": "mis-frases",
+   "sourceError": "E10",
+   "prompt": "Creo que es una buena idea para hacer una clase de autopista.",
+   "errorIndex": 6,
+   "answers": [
+    "hacer"
+   ],
+   "errorLength": 2,
+   "unit": 6
+  },
+  {
+   "id": "tg-f-250",
+   "type": "error",
+   "grammarPoint": "para-inf",
+   "difficulty": 2,
+   "feedback": "antes de + infinitive: antes de irte.",
+   "contrast": "Antes de que te vayas…",
+   "subPoint": "mis-frases",
+   "sourceError": "E10",
+   "prompt": "Es buena idea hacer una clase antes te vas de viaje.",
+   "errorIndex": 7,
+   "answers": [
+    "de irte"
+   ],
+   "errorLength": 2,
+   "unit": 0
+  },
+  {
+   "id": "tg-f-251",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Answer ¿Qué harías tú? with Yo que tú + condicional, then add a second piece of advice with te recomiendo que + subjuntivo.",
+   "subPoint": "frase-propia",
+   "sourceError": "E11",
+   "instruction": "Contesta a Nuria en 1–3 frases.",
+   "prompt": "Nuria: «¡Por fin tengo el carné! Este verano quiero hacer la ruta de la costa con mi novio. ¿Qué harías tú?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "te recomiendo / aconsejo / sugiero que + subjuntivo",
+     "pattern": "(te|os) (recomiendo|aconsejo|sugiero) que\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    }
+   ],
+   "answers": [
+    "Yo que tú, haría una clase de autopista antes de irte. Te recomiendo que conduzcas despacio las primeras semanas."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-252",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional, a reason (porque…), and a wish with espero que + subjuntivo.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Marcos en 1–3 frases.",
+   "prompt": "Marcos: «Me han ofrecido un trabajo en Madrid, pero me encanta vivir en Sevilla. ¿Qué harías tú en mi lugar?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "espero que / ojalá / ¡que…! + subjuntivo",
+     "pattern": "(espero que|ojal[áa]|¡que)\\s+((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    }
+   ],
+   "answers": [
+    "Yo que tú, aceptaría el trabajo, porque es una gran oportunidad. Espero que te vaya muy bien."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-253",
+   "type": "produce",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "Advice with te aconsejo que + subjuntivo, then a short anecdote with cuando + indefinido.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Lucía en 1–3 frases.",
+   "prompt": "Lucía: «Mañana tengo el examen práctico de conducir y estoy nerviosísima. ¿Algún consejo?»",
+   "targets": [
+    {
+     "label": "te recomiendo / aconsejo / sugiero que + subjuntivo",
+     "pattern": "(te|os) (recomiendo|aconsejo|sugiero) que\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    },
+    {
+     "label": "una anécdota: cuando + indefinido",
+     "pattern": "cuando\\s+(yo\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+[éí](?=[\\s.,;:!?)]|$)"
+    }
+   ],
+   "answers": [
+    "Te aconsejo que duermas bien esta noche. Cuando yo me examiné, desayuné tranquilamente y llegué con tiempo."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-254",
+   "type": "produce",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "Two different structures: Yo que tú + condicional and deberías + infinitive.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Pablo en 1–3 frases.",
+   "prompt": "Pablo: «Mi compañero de piso nunca limpia la cocina. ¿Qué hago?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "deberías + infinitivo",
+     "pattern": "deber[íi]as\\s+(no\\s+)?\\S+(ar|er|ir)(te|lo|la|le|les|los|las)?\\b"
+    }
+   ],
+   "answers": [
+    "Yo que tú, hablaría con él tranquilamente. Deberías proponer un horario de limpieza."
+   ],
+   "unit": 6
+  },
+  {
+   "id": "tg-f-255",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional, and antes de + infinitive.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Ana en 1–3 frases.",
+   "prompt": "Ana: «Quiero aprender a conducir, pero me da miedo. ¿Qué harías tú?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "antes de + infinitivo",
+     "pattern": "antes de\\s+\\S*(ar|er|ir)(te|se|lo|la|me|nos|os)?\\b"
+    }
+   ],
+   "answers": [
+    "Yo que tú, empezaría con un buen profesor. Practica en calles tranquilas antes de ir por la autopista."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-256",
+   "type": "produce",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "te recomiendo que + subjuntivo with a reason, and Yo que tú + condicional.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Tom en 1–3 frases.",
+   "prompt": "Tom: «Voy a pasar una semana en Sevilla en agosto. ¿Algún consejo?»",
+   "targets": [
+    {
+     "label": "te recomiendo / aconsejo / sugiero que + subjuntivo",
+     "pattern": "(te|os) (recomiendo|aconsejo|sugiero) que\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    },
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    }
+   ],
+   "answers": [
+    "Te recomiendo que salgas por la mañana temprano, porque hace muchísimo calor. Yo que tú, visitaría el Alcázar."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-257",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional and deberías + infinitive.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Carmen en 1–3 frases.",
+   "prompt": "Carmen: «Tengo dos pisos para elegir: uno céntrico pero pequeño y otro grande pero lejos. ¿Cuál elegirías?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "deberías + infinitivo",
+     "pattern": "deber[íi]as\\s+(no\\s+)?\\S+(ar|er|ir)(te|lo|la|le|les|los|las)?\\b"
+    }
+   ],
+   "answers": [
+    "Yo que tú, elegiría el piso céntrico. Deberías pensar en cuánto tiempo pasarías en el autobús."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-258",
+   "type": "produce",
+   "grammarPoint": "past-review",
+   "difficulty": 2,
+   "feedback": "A mini anecdote in the indefinido (una vez me perdí…), then advice with te aconsejo que + subjuntivo.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Nuria en 1–3 frases.",
+   "prompt": "Nuria: «Ayer me perdí con el GPS y llegué tardísimo. ¿Te ha pasado alguna vez?»",
+   "targets": [
+    {
+     "label": "una anécdota: una vez + indefinido",
+     "pattern": "una vez,?\\s+(yo\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+[éí](?=[\\s.,;:!?)]|$)"
+    },
+    {
+     "label": "te recomiendo / aconsejo / sugiero que + subjuntivo",
+     "pattern": "(te|os) (recomiendo|aconsejo|sugiero) que\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    }
+   ],
+   "answers": [
+    "Sí, una vez me perdí en Málaga y tardé dos horas en llegar. Te aconsejo que mires la ruta antes de salir."
+   ],
+   "unit": 2
+  },
+  {
+   "id": "tg-f-259",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional (with le before the verb) and espero que + subjuntivo.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Javi en 1–3 frases.",
+   "prompt": "Javi: «Quiero regalarle algo especial a mi novia por su cumpleaños. ¿Qué le regalarías tú?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "espero que / ojalá / ¡que…! + subjuntivo",
+     "pattern": "(espero que|ojal[áa]|¡que)\\s+((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    }
+   ],
+   "answers": [
+    "Yo que tú, le regalaría un fin de semana en Cádiz. Espero que le guste mucho."
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-260",
+   "type": "produce",
+   "grammarPoint": "sugerir-recomendar-quejarse-proponer",
+   "difficulty": 2,
+   "feedback": "Comfort, advice with te recomiendo que + subjuntivo, and a wish with espero que + subjuntivo.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Sara en 1–3 frases.",
+   "prompt": "Sara: «Suspendí el examen teórico por dos puntos. Estoy fatal.»",
+   "targets": [
+    {
+     "label": "te recomiendo / aconsejo / sugiero que + subjuntivo",
+     "pattern": "(te|os) (recomiendo|aconsejo|sugiero) que\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    },
+    {
+     "label": "espero que / ojalá / ¡que…! + subjuntivo",
+     "pattern": "(espero que|ojal[áa]|¡que)\\s+((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+"
+    }
+   ],
+   "answers": [
+    "Lo siento mucho. Te recomiendo que hagas muchos test esta semana. Espero que lo apruebes la próxima vez."
+   ],
+   "unit": 0
+  },
+  {
+   "id": "tg-f-261",
+   "type": "produce",
+   "grammarPoint": "condicional",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional, antes de + infinitive and a ¡Que…! wish.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Luis en 1–3 frases.",
+   "prompt": "Luis: «Quiero hacer el Camino de Santiago en bici este verano, pero nunca he hecho un viaje tan largo.»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "antes de + infinitivo",
+     "pattern": "antes de\\s+\\S*(ar|er|ir)(te|se|lo|la|me|nos|os)?\\b"
+    }
+   ],
+   "answers": [
+    "Yo que tú, haría unas rutas cortas antes de salir. ¡Que lo pases genial!"
+   ],
+   "unit": 11
+  },
+  {
+   "id": "tg-f-262",
+   "type": "produce",
+   "grammarPoint": "deberian-habria-que",
+   "difficulty": 2,
+   "feedback": "Yo que tú + condicional (les haría caso) and deberías + infinitive.",
+   "subPoint": "frase-propia",
+   "instruction": "Contesta a Nuria en 1–3 frases.",
+   "prompt": "Nuria: «Mis padres dicen que no debería conducir de noche todavía. ¿Tú qué piensas?»",
+   "targets": [
+    {
+     "label": "Yo que tú / Yo en tu lugar + condicional",
+     "pattern": "yo (que t[úu]|en tu lugar),?\\s+(no\\s+)?((me|te|se|lo|la|le|les|los|las|nos|os)\\s+)*\\S+r[íi]a(s|n|mos)?\\b"
+    },
+    {
+     "label": "deberías + infinitivo",
+     "pattern": "deber[íi]as\\s+(no\\s+)?\\S+(ar|er|ir)(te|lo|la|le|les|los|las)?\\b"
+    }
+   ],
+   "answers": [
+    "Yo que tú, les haría caso unas semanas. Deberías practicar de día hasta sentirte segura."
+   ],
+   "unit": 6
+  }
+ ]
+}
