@@ -10,7 +10,7 @@ import { checkAnswer, type CheckResult } from '../lib/answer';
 import { WHY_LABELS, TYPE_LABELS, gpById, unitLabel, bookRefFor, isOrtografia } from '../lib/content';
 import type { Attempt } from '../lib/db';
 import { useApp, navigate } from '../state';
-import { produceHits, trackOf, subPointById, dayKey } from '../lib/targeted';
+import { produceHits, trackOf, subPointById, sourceErrorById, dayKey } from '../lib/targeted';
 import { masteryBySubPoint } from '../lib/stats';
 import { BookRef, Speak } from '../components/common';
 
@@ -390,6 +390,7 @@ export function Drill({ spec }: { spec: SessionSpec }) {
       {phase === 'feedback' && outcome && (
         <>
           <Feedback item={item} results={results} />
+          {item.subPoint === 'mis-frases' && item.sourceError && <EmailNote id={item.sourceError} />}
           <BookRef {...(book ?? {})} />
           <div class="sticky-actions">
             {!outcome.correct && !outcome.overridden && item.type !== 'produce' && (
@@ -562,6 +563,24 @@ function WhyStep({
           Ver corrección
         </button>
       </div>
+    </div>
+  );
+}
+
+/** For «Tus frases»: what Adam wrote in the email, the correction, and why. */
+function EmailNote({ id }: { id: string }) {
+  const e = sourceErrorById.get(id);
+  if (!e) return null;
+  return (
+    <div class="card email-note">
+      <p class="small muted">En tu correo escribiste:</p>
+      <p>
+        <s>{e.wrote}</s>
+      </p>
+      <p>
+        → <b>{e.correct}</b>
+      </p>
+      <p class="small">{e.explain}</p>
     </div>
   );
 }
