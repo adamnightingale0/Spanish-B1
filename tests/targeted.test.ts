@@ -162,3 +162,12 @@ describe('Banco de frases', () => {
     expect(a.unit).toBe(-1);
   });
 });
+
+describe('Email error explanations', () => {
+  it('every email error explains why the original was wrong', () => {
+    for (const e of targeted.sourceErrors) expect(e.explain.length, e.id).toBeGreaterThan(80);
+  });
+  it('every «Tus frases» sentence points to an error with an explanation', () => {
+    for (const m of misItems) expect(targeted.sourceErrors.some((e) => e.id === m.sourceError), m.id).toBe(true);
+  });
+});

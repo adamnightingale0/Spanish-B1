@@ -47,6 +47,7 @@ export const REVIEW_CAP = 6;
 export const LEITNER_DAYS = [1, 3, 7];
 
 export const subPointById = new Map(targeted.subPoints.map((s) => [s.id, s]));
+export const sourceErrorById = new Map(targeted.sourceErrors.map((e) => [e.id, e]));
 export const trackOf = (i: Pick<DrillItem, 'subPoint'>): Track | 'mis' | 'prod' | undefined => subPointById.get(i.subPoint ?? '')?.track;
 export const TRACK_A = targeted.subPoints.filter((s) => s.track === 'A');
 export const TRACK_B = targeted.subPoints.filter((s) => s.track === 'B');

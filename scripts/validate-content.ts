@@ -193,6 +193,7 @@ if (tg) {
   const errs = new Set(tg.sourceErrors.map((e) => e.id));
   if (subs.size !== tg.subPoints.length) errors.push('targeted: duplicate subPoint ids');
   if (errs.size !== tg.sourceErrors.length) errors.push('targeted: duplicate sourceError ids');
+  for (const e of tg.sourceErrors) if (!tg.items.some((i) => i.subPoint === 'mis-frases' && i.sourceError === e.id) && !['E11', 'E12'].includes(e.id)) warn.push(`targeted: ${e.id} has no «Tus frases» item, so its explanation only shows on the page`);
   for (const i of tg.items) {
     if (!i.id.startsWith('tg-')) errors.push(`targeted: ${i.id} must start with tg-`);
     if (!i.subPoint || !subs.has(i.subPoint)) errors.push(`targeted: ${i.id} unknown subPoint ${i.subPoint}`);

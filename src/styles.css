@@ -335,3 +335,5 @@ select.gap-btn { width: auto; max-width: 9em; min-height: 34px; padding: 2px 6px
 textarea.produce-input { width: 100%; font-size: 18px !important; line-height: 1.4; resize: vertical; }
 .target-list { list-style: none; padding: 0; margin: 8px 0; }
 .target-list li { padding: 2px 0; }
+.email-note { border-left: 3px solid var(--accent); margin-top: 10px; }
+.email-note p { margin: 4px 0; }
