@@ -177,17 +177,9 @@ The app estimates each skill and each grammar point from everything you do, and 
 - **Weekly check:** each Sunday, a 15-minute mini mock (one task of each written-exam format) updates the estimates and adds a point to a trend line. From mid-December, the check is a full timed written mock every 2 weeks.
 - **Unit coverage:** the exam draws on several of the 12 units, but not all of them, so review is spread across all 12. Any unit with no practice for 10 days gets moved up in the review queue.
 
-### 10. My book viewer (your own PDF, stored only on the phone)
+### 10. Book page references
 
-This opens your own copy of *Aula Internacional Plus 3* at the page a `bookRef` points to. The PDF goes into the repo, and can be used in the content packs or the build.
-
-- **Loading:** Settings has a "Load my book (PDF)" option that uses a file input. The PDF is saved as a Blob in IndexedDB, with `navigator.storage.persist()`. Show its size and give a "Remove book" button. Export/import of progress never includes the PDF.
-- **Make the file smaller first (on the laptop):** the current file is 133 MB and 307 pages, scanned with an OCR layer. Before loading it, compress it with Ghostscript (`-dPDFSETTINGS=/ebook`, about 150 dpi) to aim for 30–50 MB. That makes loading faster, uses less storage and makes pages appear quicker.
-- **Rendering:** use `pdfjs-dist` with its worker bundled for offline use. Render **one page at a time**, on demand, and keep only the current page and the next and previous pages in memory. Cap the canvas at devicePixelRatio 2 and free canvases when leaving a page, because Safari has a canvas memory limit that crashes viewers that render too much at once.
-- **Page numbers:** store the printed page numbers in `bookRef`, and convert them using a `pageOffset` setting. The PDF index looks like printed page + 1, so the default is 1, but check it in Settings with a "Does page 10 show Unit 1?" test.
-- **Viewer controls:** full screen, with swipe for the next or previous page, pinch and double-tap to zoom, a page-number box to jump to a page, a unit list to jump to a unit's first page, and a fixed "← Back to drill" button that returns to the exact item you came from.
-- **Entry points:** "📖 Book: p. 28 · Más ejercicios p. 186" links on unit detail screens and in drill feedback. If no PDF is loaded, the links show the page numbers only, so they still work with the printed book.
-- *Check:* with the compressed PDF loaded in airplane mode, a `bookRef` link shows the right page in under 2 seconds on the iPhone, and 20 page swipes in a row don't crash the app.
+The in-app PDF book viewer was removed in December 2026. Unit detail screens and drill feedback show "📖 Libro: p. 28 · Más ejercicios p. 186" as plain text, for use with the printed book.
 
 ## Curriculum map (Aula Internacional Plus 3)
 
@@ -326,7 +318,7 @@ There are six phases, ordered by the exam calendar: the written exam on 18 Janua
    - The drill engine with gap, choice, conjugate and cloze, plus the "Why?" step and the accent bar; the past tenses focus pack (Phase-1 target).
    - *Check:* install to the Home Screen, switch on airplane mode, finish a 20-item drill, close the app, reopen it: progress is kept.
 2. **Vocabulary SRS + all units** (target: late November)
-   - FSRS flashcards, the Units screen with "class is here" (unit 2), packs u01–u12 + `programa`, all remaining drill types, Weak spots, the Home "Today's session" builder, the grammar mastery model, error-pattern tagging, and the grammar part of the placement check (module 9), and the My book viewer (module 10).
+   - FSRS flashcards, the Units screen with "class is here" (unit 2), packs u01–u12 + `programa`, all remaining drill types, Weak spots, the Home "Today's session" builder, the grammar mastery model, error-pattern tagging, the grammar part of the placement check (module 9), and the book page references (module 10).
    - *Check:* `validate-content` passes; every grammar point has at least 6 items; cards due tomorrow appear tomorrow.
 3. **Reading + listening trainers** (target: early December)
    - The three reading formats and three listening formats, with exam timing, the play-twice rule, and highlighting of the evidence sentence.

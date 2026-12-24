@@ -22,7 +22,7 @@ An offline-first iPhone PWA for the University of Seville Instituto de Idiomas B
 - Mastery weighted towards recent answers (an answer counts half after 7 days); fewer than 5 attempts = "not enough data"
 - Error-pattern tagging (e.g. `indefinido→imperfecto`, `ser→estar`, accent only) and the top 5 confusions on Progress with a "Practicar" button
 - Placement check (~40 items from all units), offered on first run and repeatable from Progress
-- My book viewer: load your own PDF in Settings (stored only on the phone, never exported), one page rendered at a time, swipe, double-tap and pinch zoom, page box, unit list, page-offset check, and 📖 links that open over a drill and return to the same item
+- 📖 page references to the printed book on unit pages and in drill feedback
 
 ## What's in Phase 3
 
@@ -74,7 +74,7 @@ npm run validate-content  # zod schemas + cross-pack checks (also runs in build/
 npm run gen:conjugations  # regenerate pt-conj-* items from the verb table
 npm run build             # validate + typecheck + build to dist/
 node tests/e2e/smoke.mjs http://localhost:4173/   # Playwright smoke test (iPhone viewport) against `npm run preview`
-node tests/e2e/phase2.mjs http://localhost:4173/ some.pdf   # vocab, new drill types, book viewer offline
+node tests/e2e/phase2.mjs http://localhost:4173/   # vocab, new drill types, book page references
 python3 -I scripts/build-vocab.py   # rebuild content/vocab from scripts/vocab-src
 python3 -I scripts/build-skills.py  # rebuild content/reading and content/listening
 python3 -I scripts/build-phrases.py # rebuild content/phrases/correo.json (phrase bank flashcards)

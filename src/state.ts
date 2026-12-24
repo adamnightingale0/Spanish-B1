@@ -12,10 +12,6 @@ export interface AppState {
   exams: ExamRecord[];
   addExam: (e: ExamRecord) => void;
   saveSrsRecord: (r: SrsRecord) => void;
-  hasBook: boolean;
-  setHasBook: (b: boolean) => void;
-  /** Opens the book viewer over the current screen (keeps a drill exactly where it was). */
-  openBook: (printedPage: number) => void;
   updateSettings: (patch: Partial<Settings>) => void;
   addAttempts: (a: Attempt[]) => void;
   replaceAttempt: (a: Attempt) => void;
