@@ -293,7 +293,7 @@ Claude Code writes all content at build time, one pack per session. A pack is co
 
 **Using the book as the basis (syllabus extraction step)**
 
-Before generating a unit's pack, Claude Code reads that unit from Adam's local copy of the book (the PDF, or the Markdown made from it). That copy lives **outside the repo**, for example in `C:\Users\adamn\OneDrive\Documents\Spanish B1\Aula Internacional Plus 3 (B1) (Difusión) (z-library.sk, 1lib.sk, z-lib.sk).pdf`. From it, Claude Code writes a brief to `syllabus/uNN.json` containing only:
+Before generating a unit's pack, Claude Code reads that unit from Adam's local copy of the book (the PDF, or the Markdown made from it). That copy lives **outside the repo**. From it, Claude Code writes a brief to `syllabus/uNN.json` containing only:
 
 - `grammarPoints[]`: the unit's grammar points, in the book's order, mapped to the `grammarPoint` ids
 - `targetWords[]`: individual words and short set phrases from the unit's vocabulary, each with its article
