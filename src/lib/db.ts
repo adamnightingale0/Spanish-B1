@@ -29,7 +29,6 @@ export interface Settings {
   ttsRate: number;
   lastBackup: number | null;
   firstRun: number;
-  pageOffset: number; // PDF page = printed page + pageOffset
   placementDone: number | null;
   conjBest: number; // best flashcard session score (irregular indefinido)
   targetedMix: 'auto' | 'pasados' | 'consejos' | 'mitad'; // Entreno dirigido balance
@@ -47,7 +46,6 @@ export const DEFAULT_SETTINGS: Settings = {
   ttsRate: 1,
   lastBackup: null,
   firstRun: Date.now(),
-  pageOffset: 1,
   placementDone: null,
   conjBest: 0,
   targetedMix: 'auto',
@@ -58,7 +56,6 @@ export const DEFAULT_SETTINGS: Settings = {
 const attemptsStore = createStore('b1-attempts', 'attempts');
 const metaStore = createStore('b1-meta', 'meta');
 const srsStore = createStore('b1-srs', 'srs');
-const bookStore = createStore('b1-book', 'book');
 const skillStore = createStore('b1-skills', 'results');
 const writingStore = createStore('b1-writing', 'drafts');
 const examStore = createStore('b1-exams', 'exams');
@@ -134,10 +131,14 @@ export async function loadSrs(): Promise<SrsRecord[]> {
 }
 export const saveSrs = (r: SrsRecord) => set(r.cardId, r, srsStore);
 
-/** The user's own book PDF, kept only on this device and never exported. */
-export const loadBook = () => get<Blob>('pdf', bookStore);
-export const saveBook = (b: Blob) => set('pdf', b, bookStore);
-export const removeBook = () => del('pdf', bookStore);
+/** The book viewer was removed; free the space its stored PDF still takes on this device. */
+export function deleteStoredBook() {
+  try {
+    indexedDB.deleteDatabase('b1-book');
+  } catch {
+    // Nothing stored, or storage is unavailable.
+  }
+}
 
 export async function loadSettings(): Promise<Settings> {
   const s = (await get<Partial<Settings>>('settings', metaStore)) ?? {};

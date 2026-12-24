@@ -1,8 +1,8 @@
-// Phase 2 browser check: vocab SRS, error/order/match drills, book viewer (offline, 20 page turns).
-// Run against `npm run preview`: node tests/e2e/phase2.mjs http://localhost:4173/ path/to/test.pdf [shotsDir]
+// Phase 2 browser check: vocab SRS, error/order/match drills, book page references.
+// Run against `npm run preview`: node tests/e2e/phase2.mjs http://localhost:4173/ [shotsDir]
 import { createRequire } from 'node:module';
 const { chromium, devices } = createRequire(import.meta.url)('playwright');
-const [url = 'http://localhost:4173/', pdf, shots] = process.argv.slice(2);
+const [url = 'http://localhost:4173/', shots] = process.argv.slice(2);
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
 const page = await ctx.newPage();
@@ -55,37 +55,13 @@ for (const [type, label] of [['error', 'Encontrar el error'], ['order', 'Ordenar
   await shot(`p2-${type}-feedback`);
 }
 
-// Book viewer
-if (pdf) {
-  await page.goto(url + '#/settings');
-  await page.setInputFiles('input[accept^="application/pdf"]', pdf);
-  await page.waitForSelector('text=Libro cargado');
-  await page.click('button:has-text("La página 10")');
-  await page.waitForSelector('.book-canvas', { timeout: 8000 });
-  await page.waitForFunction(() => !document.querySelector('.book-msg'), null, { timeout: 8000 });
-  await shot('p2-book');
-  const t0 = Date.now();
-  for (let i = 0; i < 20; i++) {
-    await page.click('button[aria-label="Página siguiente"]');
-    await page.waitForFunction(() => !document.querySelector('.book-msg'), null, { timeout: 8000 });
-  }
-  ok(true, `20 page turns without a crash (${Date.now() - t0} ms)`);
-  ok((await page.locator('.book-canvas').count()) === 1, 'only one canvas in the page at a time');
-  await page.click('.book-bar button >> nth=0');
-  // Offline: book link from a unit screen
-  await page.waitForFunction(() => navigator.serviceWorker?.controller != null, null, { timeout: 10000 }).catch(() => {});
-  await ctx.setOffline(true);
-  await page.goto(url + '#/units/2');
-  await page.reload();
-  await page.waitForSelector('.bookref-link');
-  const t1 = Date.now();
-  await page.locator('.bookref-link').first().click();
-  await page.waitForSelector('.book-canvas', { timeout: 8000 });
-  await page.waitForFunction(() => !document.querySelector('.book-msg'), null, { timeout: 8000 });
-  ok(Date.now() - t1 < 2000, `offline book link shows the page in ${Date.now() - t1} ms`);
-  await shot('p2-book-offline');
-  await ctx.setOffline(false);
-}
+// The book viewer is gone; page references stay as plain text
+await page.goto(url + '#/settings');
+await page.waitForSelector('text=Zona peligrosa');
+ok((await page.locator('text=Mi libro').count()) === 0, 'Settings has no book section');
+await page.goto(url + '#/units/2');
+await page.waitForSelector('text=📖 Libro: p. ');
+ok(true, 'unit page still shows the book page numbers');
 
 // Today's session starts with flashcards
 await page.goto(url + '#/home');
